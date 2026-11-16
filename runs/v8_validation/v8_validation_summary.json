@@ -1,0 +1,47 @@
+{
+    "total_images": 15,
+    "successful_requests": 15,
+    "failed_requests": 0,
+    "correct_predictions": 11,
+    "overall_accuracy_including_failures": 0.7333,
+    "accuracy_on_successful_requests": 0.7333,
+    "mean_success_latency_seconds": 7.203,
+    "median_success_latency_seconds": 6.845,
+    "confusion_matrix": {
+        "raised_object": {
+            "raised_object": 10,
+            "flat_marking": 0,
+            "uncertain": 0,
+            "failed": 0
+        },
+        "flat_marking": {
+            "raised_object": 2,
+            "flat_marking": 1,
+            "uncertain": 0,
+            "failed": 0
+        },
+        "uncertain": {
+            "raised_object": 2,
+            "flat_marking": 0,
+            "uncertain": 0,
+            "failed": 0
+        }
+    },
+    "per_class": {
+        "raised_object": {
+            "support": 10,
+            "correct": 10,
+            "recall": 1.0
+        },
+        "flat_marking": {
+            "support": 3,
+            "correct": 1,
+            "recall": 0.3333333333333333
+        },
+        "uncertain": {
+            "support": 2,
+            "correct": 0,
+            "recall": 0.0
+        }
+    }
+}

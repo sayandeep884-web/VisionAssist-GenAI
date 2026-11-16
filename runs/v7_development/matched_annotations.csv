@@ -1,0 +1,16 @@
+image,detection_index,object,instance_id,ground_truth,iou
+outdoor_02.jpg,1,person,1,uncertain,0.9999
+outdoor_02.jpg,2,person,2,uncertain,0.9999
+outdoor_02.jpg,3,car,1,not_path_obstacle,0.9998
+outdoor_02.jpg,4,airplane,1,potential_obstacle,1.0
+outdoor_04.jpg,1,car,1,not_path_obstacle,0.9999
+outdoor_04.jpg,2,person,1,potential_obstacle,0.9997
+outdoor_04.jpg,3,car,2,not_path_obstacle,0.9995
+outdoor_04.jpg,4,person,2,uncertain,0.9997
+outdoor_23.jpg,1,person,1,potential_obstacle,0.9999
+outdoor_23.jpg,2,skateboard,1,not_path_obstacle,1.0
+outdoor_27.jpg,1,potted plant,1,not_path_obstacle,0.9999
+outdoor_27.jpg,2,bicycle,1,not_path_obstacle,0.9999
+outdoor_27.jpg,3,person,1,uncertain,0.9997
+outdoor_27.jpg,4,potted plant,2,not_path_obstacle,0.9999
+outdoor_27.jpg,5,person,2,uncertain,0.9997

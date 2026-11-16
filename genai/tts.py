@@ -1,22 +1,46 @@
 import pyttsx3
+import time
 
 
 def speak(text):
+    print("\nTTS Benchmark")
+    print("-----------------------")
+    print("Speaking:")
+    print(text)
+
+    start = time.perf_counter()
+
+    # Create a fresh TTS engine for every speech
     engine = pyttsx3.init()
 
-    engine.setProperty("rate", 175)
+    engine.setProperty("rate", 200)
     engine.setProperty("volume", 1.0)
 
-    engine.say(text)
-    engine.runAndWait()
+    voices = engine.getProperty("voices")
 
-    engine.stop()
+    for voice in voices:
+        voice_name = voice.name.lower()
 
+        if (
+            "english" in voice_name
+            or "david" in voice_name
+            or "zira" in voice_name
+        ):
+            engine.setProperty("voice", voice.id)
+            print("Selected voice:", voice.name)
+            break
 
-if __name__ == "__main__":
-    test_text = "Obstacle on the left. Move right carefully."
+    try:
+        engine.say(text)
+        engine.runAndWait()
 
-    print("Speaking:")
-    print(test_text)
+    finally:
+        engine.stop()
+        del engine
 
-    speak(test_text)
+    speech_time = time.perf_counter() - start
+
+    print(f"Speech      : {speech_time:.3f} s")
+    print(f"TTS Total   : {speech_time:.3f} s")
+
+    return speech_time

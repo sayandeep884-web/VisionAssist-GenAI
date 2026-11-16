@@ -1,0 +1,2 @@
+image,detected_class,instance_id,actual_object,error_type
+outdoor_02.jpg,airplane,1,advertising banner,misclassification

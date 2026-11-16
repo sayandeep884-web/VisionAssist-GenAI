@@ -1,0 +1,16 @@
+[
+    {
+        "method": "baseline_only",
+        "images": 4,
+        "recall_030": 0.25,
+        "recall_050": 0.0,
+        "avg_best_iou": 0.1619454899274657
+    },
+    {
+        "method": "hybrid_4_1",
+        "images": 4,
+        "recall_030": 0.25,
+        "recall_050": 0.0,
+        "avg_best_iou": 0.149779977538586
+    }
+]

@@ -1,0 +1,8 @@
+image,object,scene_category,relevance_label,match_status,v3_prediction,confidence,normalized_depth,bottom_ratio,center_overlap
+000000255718.jpg,fire hydrant,outdoor_pavement,potential_obstacle,matched,candidate,0.6608436703681946,0.8552307351786921,0.9603,0.5473
+000000533206.jpg,sandwich,tabletop,not_path_obstacle,matched,candidate,0.721617579460144,0.9419333000886395,0.831,0.6703
+000000533206.jpg,knife,tabletop,not_path_obstacle,matched,candidate,0.5655087232589722,1.0,0.994,0.7197
+000000092177.jpg,cake,closeup,not_path_obstacle,matched,candidate,0.7475171685218811,1.0,0.9107,0.5643
+000000517687.jpg,cell phone,tabletop,not_path_obstacle,ambiguous,not_evaluated,,,,
+000000230008.jpg,motorcycle,roadside,uncertain,matched,candidate,0.9265150427818298,0.8579464556937341,0.9717,0.5007
+000000156372.jpg,chair,boat_deck,uncertain,matched,candidate,0.9063307046890259,0.7496394172439668,0.9961,0.6895

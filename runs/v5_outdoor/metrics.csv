@@ -1,0 +1,2 @@
+total_definite,TP,FP,TN,FN,abstain_positive,abstain_negative,covered,coverage,selective_accuracy,precision,recall,F1,ground_truth_uncertain
+97,0,0,0,0,13,84,0,0.0,,,0.0,,39

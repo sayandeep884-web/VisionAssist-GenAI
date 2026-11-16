@@ -1,0 +1,16 @@
+image,label,x1,y1,x2,y2
+validation_01.jpg,raised_object,1424,2016,2848,5288
+validation_02.jpg,raised_object,574,64,1934,2744
+validation_03.jpg,raised_object,555,1437,683,1821
+validation_04.jpg,raised_object,100,1198,4027,5907
+validation_05.jpg,raised_object,634,912,2568,2717
+validation_06.jpg,raised_object,1339,895,2523,3573
+validation_07.jpg,flat_marking,1236,2658,4194,5379
+validation_08.jpg,flat_marking,48,154,579,393
+validation_09.jpg,flat_marking,805,3473,2773,4972
+validation_10.jpg,raised_object,1559,3506,3577,6624
+validation_11.jpg,raised_object,1727,525,2328,1847
+validation_12.jpg,raised_object,1756,436,2760,2133
+validation_13.jpg,uncertain,914,2258,2081,3866
+validation_14.jpg,uncertain,142,2942,4032,4540
+validation_15.jpg,raised_object,55,734,2975,1955

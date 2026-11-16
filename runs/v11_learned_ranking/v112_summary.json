@@ -1,0 +1,262 @@
+{
+    "experiment": "V11.2 Feature Ablation",
+    "total_images": 20,
+    "total_proposals": 5048,
+    "top_k": 5,
+    "folds": 5,
+    "feature_sets": {
+        "all_features": [
+            "area_ratio",
+            "aspect_ratio",
+            "center_x",
+            "center_y",
+            "width_ratio",
+            "height_ratio",
+            "saliency",
+            "edge_density",
+            "contrast"
+        ],
+        "geometry_only": [
+            "area_ratio",
+            "aspect_ratio",
+            "center_x",
+            "center_y",
+            "width_ratio",
+            "height_ratio"
+        ],
+        "visual_only": [
+            "saliency",
+            "edge_density",
+            "contrast"
+        ],
+        "no_area_features": [
+            "aspect_ratio",
+            "center_x",
+            "center_y",
+            "saliency",
+            "edge_density",
+            "contrast"
+        ],
+        "compact_features": [
+            "area_ratio",
+            "center_x",
+            "center_y",
+            "saliency",
+            "edge_density"
+        ]
+    },
+    "results": [
+        {
+            "configuration": "all_features",
+            "features": 9,
+            "images": 20,
+            "matched_030": 11,
+            "matched_050": 5,
+            "recall_030": 0.55,
+            "recall_050": 0.25,
+            "average_best_iou": 0.34578015
+        },
+        {
+            "configuration": "geometry_only",
+            "features": 6,
+            "images": 20,
+            "matched_030": 11,
+            "matched_050": 2,
+            "recall_030": 0.55,
+            "recall_050": 0.1,
+            "average_best_iou": 0.32655405
+        },
+        {
+            "configuration": "visual_only",
+            "features": 3,
+            "images": 20,
+            "matched_030": 6,
+            "matched_050": 2,
+            "recall_030": 0.3,
+            "recall_050": 0.1,
+            "average_best_iou": 0.19123094999999998
+        },
+        {
+            "configuration": "no_area_features",
+            "features": 6,
+            "images": 20,
+            "matched_030": 14,
+            "matched_050": 3,
+            "recall_030": 0.7,
+            "recall_050": 0.15,
+            "average_best_iou": 0.3579152
+        },
+        {
+            "configuration": "compact_features",
+            "features": 5,
+            "images": 20,
+            "matched_030": 13,
+            "matched_050": 4,
+            "recall_030": 0.65,
+            "recall_050": 0.2,
+            "average_best_iou": 0.34575259999999997
+        }
+    ],
+    "category_results": [
+        {
+            "configuration": "all_features",
+            "category": "flat_marking",
+            "images": 5,
+            "matched_030": 0,
+            "matched_050": 0,
+            "average_best_iou": 0.1522882
+        },
+        {
+            "configuration": "all_features",
+            "category": "ground_hazard",
+            "images": 5,
+            "matched_030": 5,
+            "matched_050": 4,
+            "average_best_iou": 0.5879418
+        },
+        {
+            "configuration": "all_features",
+            "category": "raised_object",
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 1,
+            "average_best_iou": 0.3453278
+        },
+        {
+            "configuration": "all_features",
+            "category": "shadow",
+            "images": 5,
+            "matched_030": 2,
+            "matched_050": 0,
+            "average_best_iou": 0.2975628
+        },
+        {
+            "configuration": "compact_features",
+            "category": "flat_marking",
+            "images": 5,
+            "matched_030": 0,
+            "matched_050": 0,
+            "average_best_iou": 0.1731298
+        },
+        {
+            "configuration": "compact_features",
+            "category": "ground_hazard",
+            "images": 5,
+            "matched_030": 5,
+            "matched_050": 3,
+            "average_best_iou": 0.5126274
+        },
+        {
+            "configuration": "compact_features",
+            "category": "raised_object",
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 1,
+            "average_best_iou": 0.36113599999999996
+        },
+        {
+            "configuration": "compact_features",
+            "category": "shadow",
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 0,
+            "average_best_iou": 0.3361172
+        },
+        {
+            "configuration": "geometry_only",
+            "category": "flat_marking",
+            "images": 5,
+            "matched_030": 1,
+            "matched_050": 0,
+            "average_best_iou": 0.227779
+        },
+        {
+            "configuration": "geometry_only",
+            "category": "ground_hazard",
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 2,
+            "average_best_iou": 0.47754019999999997
+        },
+        {
+            "configuration": "geometry_only",
+            "category": "raised_object",
+            "images": 5,
+            "matched_030": 3,
+            "matched_050": 0,
+            "average_best_iou": 0.29322919999999997
+        },
+        {
+            "configuration": "geometry_only",
+            "category": "shadow",
+            "images": 5,
+            "matched_030": 3,
+            "matched_050": 0,
+            "average_best_iou": 0.30766780000000005
+        },
+        {
+            "configuration": "no_area_features",
+            "category": "flat_marking",
+            "images": 5,
+            "matched_030": 1,
+            "matched_050": 0,
+            "average_best_iou": 0.23934999999999995
+        },
+        {
+            "configuration": "no_area_features",
+            "category": "ground_hazard",
+            "images": 5,
+            "matched_030": 5,
+            "matched_050": 2,
+            "average_best_iou": 0.5047032
+        },
+        {
+            "configuration": "no_area_features",
+            "category": "raised_object",
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 1,
+            "average_best_iou": 0.33559400000000006
+        },
+        {
+            "configuration": "no_area_features",
+            "category": "shadow",
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 0,
+            "average_best_iou": 0.3520136
+        },
+        {
+            "configuration": "visual_only",
+            "category": "flat_marking",
+            "images": 5,
+            "matched_030": 0,
+            "matched_050": 0,
+            "average_best_iou": 0.086661
+        },
+        {
+            "configuration": "visual_only",
+            "category": "ground_hazard",
+            "images": 5,
+            "matched_030": 2,
+            "matched_050": 1,
+            "average_best_iou": 0.2872768
+        },
+        {
+            "configuration": "visual_only",
+            "category": "raised_object",
+            "images": 5,
+            "matched_030": 3,
+            "matched_050": 1,
+            "average_best_iou": 0.2690428
+        },
+        {
+            "configuration": "visual_only",
+            "category": "shadow",
+            "images": 5,
+            "matched_030": 1,
+            "matched_050": 0,
+            "average_best_iou": 0.1219432
+        }
+    ]
+}

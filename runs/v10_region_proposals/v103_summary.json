@@ -1,0 +1,137 @@
+{
+    "total_images": 20,
+    "budgets": [
+        5,
+        10,
+        20,
+        50,
+        100
+    ],
+    "ranking_methods": [
+        "largest_area",
+        "edge_density",
+        "hybrid"
+    ],
+    "results": [
+        {
+            "ranking": "largest_area",
+            "budget": 5,
+            "recall_030": 0.6,
+            "recall_050": 0.15,
+            "average_best_iou": 0.3526,
+            "average_selected_proposals": 5.0
+        },
+        {
+            "ranking": "largest_area",
+            "budget": 10,
+            "recall_030": 0.65,
+            "recall_050": 0.35,
+            "average_best_iou": 0.4031,
+            "average_selected_proposals": 10.0
+        },
+        {
+            "ranking": "largest_area",
+            "budget": 20,
+            "recall_030": 0.85,
+            "recall_050": 0.4,
+            "average_best_iou": 0.4625,
+            "average_selected_proposals": 20.0
+        },
+        {
+            "ranking": "largest_area",
+            "budget": 50,
+            "recall_030": 0.95,
+            "recall_050": 0.5,
+            "average_best_iou": 0.5019,
+            "average_selected_proposals": 50.0
+        },
+        {
+            "ranking": "largest_area",
+            "budget": 100,
+            "recall_030": 0.95,
+            "recall_050": 0.6,
+            "average_best_iou": 0.528,
+            "average_selected_proposals": 100.0
+        },
+        {
+            "ranking": "edge_density",
+            "budget": 5,
+            "recall_030": 0.05,
+            "recall_050": 0.0,
+            "average_best_iou": 0.0509,
+            "average_selected_proposals": 5.0
+        },
+        {
+            "ranking": "edge_density",
+            "budget": 10,
+            "recall_030": 0.05,
+            "recall_050": 0.0,
+            "average_best_iou": 0.062,
+            "average_selected_proposals": 10.0
+        },
+        {
+            "ranking": "edge_density",
+            "budget": 20,
+            "recall_030": 0.1,
+            "recall_050": 0.0,
+            "average_best_iou": 0.1053,
+            "average_selected_proposals": 20.0
+        },
+        {
+            "ranking": "edge_density",
+            "budget": 50,
+            "recall_030": 0.3,
+            "recall_050": 0.0,
+            "average_best_iou": 0.2069,
+            "average_selected_proposals": 50.0
+        },
+        {
+            "ranking": "edge_density",
+            "budget": 100,
+            "recall_030": 0.55,
+            "recall_050": 0.25,
+            "average_best_iou": 0.3659,
+            "average_selected_proposals": 100.0
+        },
+        {
+            "ranking": "hybrid",
+            "budget": 5,
+            "recall_030": 0.6,
+            "recall_050": 0.25,
+            "average_best_iou": 0.373,
+            "average_selected_proposals": 5.0
+        },
+        {
+            "ranking": "hybrid",
+            "budget": 10,
+            "recall_030": 0.65,
+            "recall_050": 0.4,
+            "average_best_iou": 0.409,
+            "average_selected_proposals": 10.0
+        },
+        {
+            "ranking": "hybrid",
+            "budget": 20,
+            "recall_030": 0.65,
+            "recall_050": 0.4,
+            "average_best_iou": 0.4314,
+            "average_selected_proposals": 20.0
+        },
+        {
+            "ranking": "hybrid",
+            "budget": 50,
+            "recall_030": 0.85,
+            "recall_050": 0.4,
+            "average_best_iou": 0.4622,
+            "average_selected_proposals": 50.0
+        },
+        {
+            "ranking": "hybrid",
+            "budget": 100,
+            "recall_030": 0.9,
+            "recall_050": 0.45,
+            "average_best_iou": 0.4769,
+            "average_selected_proposals": 100.0
+        }
+    ]
+}

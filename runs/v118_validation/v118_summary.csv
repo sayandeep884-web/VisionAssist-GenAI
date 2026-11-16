@@ -1,0 +1,3 @@
+method,images,recall_030,recall_050,avg_best_iou
+baseline_only,4,0.25,0.0,0.1619454899274657
+hybrid_4_1,4,0.25,0.0,0.149779977538586

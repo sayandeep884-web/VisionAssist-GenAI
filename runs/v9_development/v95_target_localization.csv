@@ -1,0 +1,9 @@
+image,ground_truth,configuration,prompt,status,description,done_reason,generated_tokens,latency
+v9_03.jpg,raised_object,original,What is the main visible feature on the ground in this image? Describe it briefly.,success,urn,stop,2,3.07
+v9_03.jpg,raised_object,outlined,What is inside the green rectangle? Describe the highlighted feature briefly.,empty_response,,stop,1,6.255
+v9_06.jpg,flat_marking,original,What is the main visible feature on the ground in this image? Describe it briefly.,success,"The main visible feature on the ground in this image is a crosswalk, with white lines marking the crosswalk area.",stop,26,2.775
+v9_06.jpg,flat_marking,outlined,What is inside the green rectangle? Describe the highlighted feature briefly.,empty_response,,stop,1,6.209
+v9_12.jpg,shadow,original,What is the main visible feature on the ground in this image? Describe it briefly.,success,urns on the sidewalk,stop,6,2.52
+v9_12.jpg,shadow,outlined,What is inside the green rectangle? Describe the highlighted feature briefly.,empty_response,,stop,1,6.256
+v9_17.jpg,ground_hazard,original,What is the main visible feature on the ground in this image? Describe it briefly.,success,"The main visible feature on the ground in this image is a puddle of water, which is surrounded by several large holes.",stop,26,2.962
+v9_17.jpg,ground_hazard,outlined,What is inside the green rectangle? Describe the highlighted feature briefly.,empty_response,,stop,1,6.358

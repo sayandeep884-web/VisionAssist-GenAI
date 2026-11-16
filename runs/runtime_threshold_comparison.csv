@@ -1,0 +1,201 @@
+image,threshold,detection_count,detected_objects,closest_object,closest_position,direction,urgency,reason,yolo_time
+000000005529.jpg,0.25,2,person:0.89; skis:0.34,skis,left,right,medium,skis detected on the left,0.1975
+000000005529.jpg,0.5,1,person:0.89,person,center,stop,medium,person detected ahead,0.0682
+000000021167.jpg,0.25,5,person:0.9; person:0.8; wine glass:0.76; tie:0.35; tie:0.32,person,right,left,high,person detected on the right,0.0744
+000000021167.jpg,0.5,3,person:0.9; person:0.8; wine glass:0.76,person,right,left,high,person detected on the right,0.0903
+000000022705.jpg,0.25,6,person:0.87; refrigerator:0.78; bowl:0.56; bottle:0.53; bottle:0.36; refrigerator:0.33,refrigerator,right,left,medium,refrigerator detected on the right,0.1276
+000000022705.jpg,0.5,4,person:0.87; refrigerator:0.78; bowl:0.56; bottle:0.53,person,center,stop,medium,person detected ahead,0.0905
+000000025228.jpg,0.25,2,person:0.79; surfboard:0.78,surfboard,center,stop,medium,surfboard detected ahead,0.1239
+000000025228.jpg,0.5,2,person:0.79; surfboard:0.78,surfboard,center,stop,medium,surfboard detected ahead,0.0861
+000000027620.jpg,0.25,6,chair:0.94; laptop:0.92; keyboard:0.85; mouse:0.55; cup:0.47; keyboard:0.3,keyboard,left,right,high,keyboard detected on the left,0.2011
+000000027620.jpg,0.5,4,chair:0.94; laptop:0.92; keyboard:0.85; mouse:0.55,chair,right,left,medium,chair detected on the right,0.1655
+000000027768.jpg,0.25,1,bus:0.9,bus,center,stop,medium,bus detected ahead,0.1755
+000000027768.jpg,0.5,1,bus:0.9,bus,center,stop,medium,bus detected ahead,0.2029
+000000039405.jpg,0.25,15,person:0.78; chair:0.58; chair:0.49; person:0.4; person:0.4; person:0.39; person:0.39; backpack:0.36; person:0.36; person:0.36; person:0.34; chair:0.34; tennis racket:0.34; tennis racket:0.33; person:0.25,person,left,right,medium,person detected on the left,0.0847
+000000039405.jpg,0.5,2,person:0.78; chair:0.58,chair,left,right,medium,chair detected on the left,0.1323
+000000041990.jpg,0.25,3,person:0.91; person:0.9; person:0.88,person,right,left,medium,person detected on the right,0.0609
+000000041990.jpg,0.5,3,person:0.91; person:0.9; person:0.88,person,right,left,medium,person detected on the right,0.06
+000000051738.jpg,0.25,2,bed:0.81; suitcase:0.37,bed,center,stop,high,bed detected ahead,0.0513
+000000051738.jpg,0.5,1,bed:0.81,bed,center,stop,high,bed detected ahead,0.0555
+000000061418.jpg,0.25,13,person:0.9; person:0.88; person:0.86; person:0.81; person:0.75; person:0.75; person:0.71; boat:0.65; chair:0.61; boat:0.49; person:0.39; person:0.37; person:0.37,person,right,left,medium,person detected on the right,0.0541
+000000061418.jpg,0.5,9,person:0.9; person:0.88; person:0.86; person:0.81; person:0.75; person:0.75; person:0.71; boat:0.65; chair:0.61,person,right,left,medium,person detected on the right,0.0604
+000000064898.jpg,0.25,4,surfboard:0.73; person:0.59; person:0.55; person:0.43,person,right,left,medium,person detected on the right,0.0523
+000000064898.jpg,0.5,3,surfboard:0.73; person:0.59; person:0.55,person,right,left,medium,person detected on the right,0.0539
+000000066771.jpg,0.25,14,person:0.93; person:0.89; cell phone:0.89; cup:0.8; cup:0.7; cup:0.62; cup:0.52; bowl:0.5; dining table:0.45; cup:0.36; cup:0.34; spoon:0.28; spoon:0.27; chair:0.27,cup,left,right,high,cup detected on the left,0.0531
+000000066771.jpg,0.5,7,person:0.93; person:0.89; cell phone:0.89; cup:0.8; cup:0.7; cup:0.62; cup:0.52,cup,left,right,high,cup detected on the left,0.0558
+000000075612.jpg,0.25,15,person:0.92; tv:0.86; person:0.78; person:0.75; person:0.71; person:0.62; person:0.57; person:0.45; person:0.44; chair:0.4; person:0.38; tv:0.36; person:0.33; person:0.28; remote:0.27,tv,right,left,high,tv detected on the right,0.0549
+000000075612.jpg,0.5,7,person:0.92; tv:0.86; person:0.78; person:0.75; person:0.71; person:0.62; person:0.57,tv,right,left,high,tv detected on the right,0.0544
+000000076731.jpg,0.25,2,laptop:0.61; dining table:0.3,dining table,center,stop,medium,dining table detected ahead,0.0929
+000000076731.jpg,0.5,1,laptop:0.61,laptop,center,stop,medium,laptop detected ahead,0.0539
+000000083531.jpg,0.25,17,hot dog:0.79; hot dog:0.71; hot dog:0.51; hot dog:0.46; hot dog:0.41; hot dog:0.35; hot dog:0.33; person:0.32; hot dog:0.31; hot dog:0.3; hot dog:0.28; hot dog:0.27; hot dog:0.27; hot dog:0.27; hot dog:0.26; hot dog:0.26; hot dog:0.25,hot dog,left,right,high,hot dog detected on the left,0.0848
+000000083531.jpg,0.5,3,hot dog:0.79; hot dog:0.71; hot dog:0.51,hot dog,left,right,high,hot dog detected on the left,0.0482
+000000088848.jpg,0.25,7,fire hydrant:0.94; fire hydrant:0.93; person:0.9; person:0.85; person:0.85; person:0.74; person:0.7,person,left,right,high,person detected on the left,0.0765
+000000088848.jpg,0.5,7,fire hydrant:0.94; fire hydrant:0.93; person:0.9; person:0.85; person:0.85; person:0.74; person:0.7,person,left,right,high,person detected on the left,0.077
+000000089648.jpg,0.25,18,person:0.88; person:0.85; person:0.84; person:0.84; person:0.75; person:0.7; person:0.66; laptop:0.65; person:0.58; laptop:0.44; laptop:0.44; chair:0.4; person:0.4; chair:0.4; person:0.39; book:0.34; laptop:0.34; chair:0.28,person,right,left,high,person detected on the right,0.0547
+000000089648.jpg,0.5,9,person:0.88; person:0.85; person:0.84; person:0.84; person:0.75; person:0.7; person:0.66; laptop:0.65; person:0.58,person,right,left,high,person detected on the right,0.0616
+000000092177.jpg,0.25,2,cake:0.75; cake:0.3,cake,center,stop,high,cake detected ahead,0.0749
+000000092177.jpg,0.5,1,cake:0.75,cake,center,stop,high,cake detected ahead,0.0729
+000000097278.jpg,0.25,2,person:0.92; snowboard:0.8,person,center,stop,medium,person detected ahead,0.115
+000000097278.jpg,0.5,2,person:0.92; snowboard:0.8,person,center,stop,medium,person detected ahead,0.0759
+000000098392.jpg,0.25,8,bus:0.92; car:0.91; clock:0.91; car:0.68; person:0.56; person:0.55; person:0.42; car:0.36,car,right,left,high,car detected on the right,0.0543
+000000098392.jpg,0.5,6,bus:0.92; car:0.91; clock:0.91; car:0.68; person:0.56; person:0.55,car,right,left,high,car detected on the right,0.058
+000000098520.jpg,0.25,2,airplane:0.87; truck:0.28,truck,left,right,low,truck detected on the left,0.0529
+000000098520.jpg,0.5,1,airplane:0.87,airplane,center,stop,low,airplane detected ahead,0.0566
+000000107554.jpg,0.25,0,,,,stop,high,path not verified - no objects detected,0.0591
+000000107554.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.0564
+000000121673.jpg,0.25,2,person:0.94; surfboard:0.78,surfboard,center,stop,medium,surfboard detected ahead,0.054
+000000121673.jpg,0.5,2,person:0.94; surfboard:0.78,surfboard,center,stop,medium,surfboard detected ahead,0.0568
+000000134322.jpg,0.25,11,kite:0.89; person:0.74; person:0.66; umbrella:0.61; umbrella:0.56; person:0.5; person:0.49; umbrella:0.48; person:0.37; person:0.34; person:0.29,person,left,right,medium,person detected on the left,0.0556
+000000134322.jpg,0.5,5,kite:0.89; person:0.74; person:0.66; umbrella:0.61; umbrella:0.56,person,left,right,low,person detected on the left,0.0544
+000000137727.jpg,0.25,10,suitcase:0.76; train:0.75; suitcase:0.63; person:0.55; suitcase:0.45; train:0.42; suitcase:0.42; backpack:0.35; truck:0.35; suitcase:0.29,backpack,right,left,low,backpack detected on the right,0.0829
+000000137727.jpg,0.5,4,suitcase:0.76; train:0.75; suitcase:0.63; person:0.55,suitcase,center,stop,low,suitcase detected ahead,0.0533
+000000150649.jpg,0.25,8,person:0.91; person:0.91; person:0.9; person:0.9; person:0.84; skateboard:0.46; skateboard:0.39; skateboard:0.28,skateboard,left,right,medium,skateboard detected on the left,0.055
+000000150649.jpg,0.5,5,person:0.91; person:0.91; person:0.9; person:0.9; person:0.84,person,right,left,medium,person detected on the right,0.0551
+000000154000.jpg,0.25,1,truck:0.9,truck,center,stop,medium,truck detected ahead,0.0579
+000000154000.jpg,0.5,1,truck:0.9,truck,center,stop,medium,truck detected ahead,0.0599
+000000156372.jpg,0.25,8,chair:0.91; backpack:0.53; boat:0.43; person:0.34; backpack:0.31; backpack:0.31; suitcase:0.3; person:0.26,suitcase,left,right,high,suitcase detected on the left,0.0648
+000000156372.jpg,0.5,2,chair:0.91; backpack:0.53,backpack,left,right,medium,backpack detected on the left,0.1374
+000000157138.jpg,0.25,4,fork:0.59; cake:0.57; dining table:0.52; spoon:0.48,spoon,center,stop,high,spoon detected ahead,0.0521
+000000157138.jpg,0.5,3,fork:0.59; cake:0.57; dining table:0.52,fork,center,stop,high,fork detected ahead,0.0544
+000000163562.jpg,0.25,2,frisbee:0.94; person:0.93,person,center,stop,high,person detected ahead,0.0511
+000000163562.jpg,0.5,2,frisbee:0.94; person:0.93,person,center,stop,high,person detected ahead,0.0531
+000000181666.jpg,0.25,13,sheep:0.77; person:0.71; sheep:0.67; sheep:0.64; person:0.58; sheep:0.55; sheep:0.54; sheep:0.43; sheep:0.38; person:0.37; sheep:0.34; sheep:0.32; sheep:0.26,sheep,right,left,high,sheep detected on the right,0.0497
+000000181666.jpg,0.5,7,sheep:0.77; person:0.71; sheep:0.67; sheep:0.64; person:0.58; sheep:0.55; sheep:0.54,sheep,right,left,high,sheep detected on the right,0.0531
+000000186632.jpg,0.25,7,tv:0.77; dining table:0.67; cup:0.61; cup:0.28; potted plant:0.28; cup:0.27; vase:0.26,dining table,center,stop,high,dining table detected ahead,0.0541
+000000186632.jpg,0.5,3,tv:0.77; dining table:0.67; cup:0.61,dining table,center,stop,high,dining table detected ahead,0.0565
+000000195754.jpg,0.25,4,couch:0.83; tv:0.79; clock:0.75; chair:0.56,chair,left,right,low,chair detected on the left,0.051
+000000195754.jpg,0.5,4,couch:0.83; tv:0.79; clock:0.75; chair:0.56,chair,left,right,low,chair detected on the left,0.0535
+000000197388.jpg,0.25,8,person:0.93; person:0.83; person:0.82; skis:0.78; person:0.63; person:0.61; skis:0.37; skis:0.3,skis,center,stop,medium,skis detected ahead,0.0514
+000000197388.jpg,0.5,6,person:0.93; person:0.83; person:0.82; skis:0.78; person:0.63; person:0.61,person,right,left,medium,person detected on the right,0.0511
+000000199236.jpg,0.25,18,horse:0.94; person:0.63; person:0.6; person:0.59; person:0.56; person:0.53; person:0.52; person:0.51; person:0.51; person:0.42; person:0.39; person:0.38; person:0.38; person:0.34; person:0.34; person:0.28; person:0.26; person:0.25,horse,center,stop,medium,horse detected ahead,0.0519
+000000199236.jpg,0.5,9,horse:0.94; person:0.63; person:0.6; person:0.59; person:0.56; person:0.53; person:0.52; person:0.51; person:0.51,horse,center,stop,medium,horse detected ahead,0.0543
+000000201775.jpg,0.25,3,toilet:0.92; toilet:0.92; sink:0.84,toilet,right,left,medium,toilet detected on the right,0.0917
+000000201775.jpg,0.5,3,toilet:0.92; toilet:0.92; sink:0.84,toilet,right,left,medium,toilet detected on the right,0.0608
+000000205647.jpg,0.25,1,truck:0.87,truck,center,stop,low,truck detected ahead,0.0542
+000000205647.jpg,0.5,1,truck:0.87,truck,center,stop,low,truck detected ahead,0.0609
+000000206411.jpg,0.25,2,toilet:0.86; person:0.66,person,left,right,high,person detected on the left,0.0581
+000000206411.jpg,0.5,2,toilet:0.86; person:0.66,person,left,right,high,person detected on the left,0.0583
+000000207306.jpg,0.25,6,teddy bear:0.9; person:0.53; person:0.52; bus:0.43; person:0.33; person:0.26,teddy bear,center,stop,high,teddy bear detected ahead,0.0588
+000000207306.jpg,0.5,3,teddy bear:0.9; person:0.53; person:0.52,teddy bear,center,stop,high,teddy bear detected ahead,0.0588
+000000210299.jpg,0.25,2,person:0.86; bicycle:0.72,person,left,right,medium,person detected on the left,0.0568
+000000210299.jpg,0.5,2,person:0.86; bicycle:0.72,person,left,right,medium,person detected on the left,0.0577
+000000214205.jpg,0.25,1,airplane:0.87,airplane,center,stop,medium,airplane detected ahead,0.0508
+000000214205.jpg,0.5,1,airplane:0.87,airplane,center,stop,medium,airplane detected ahead,0.0543
+000000215259.jpg,0.25,9,person:0.84; person:0.75; remote:0.41; couch:0.38; remote:0.33; remote:0.29; remote:0.29; remote:0.28; remote:0.26,person,right,left,medium,person detected on the right,0.0519
+000000215259.jpg,0.5,2,person:0.84; person:0.75,person,right,left,medium,person detected on the right,0.0584
+000000219440.jpg,0.25,4,cow:0.93; cow:0.86; cow:0.63; cow:0.63,cow,left,right,high,cow detected on the left,0.0548
+000000219440.jpg,0.5,4,cow:0.93; cow:0.86; cow:0.63; cow:0.63,cow,left,right,high,cow detected on the left,0.052
+000000219578.jpg,0.25,4,dog:0.67; couch:0.66; remote:0.46; cat:0.26,remote,right,left,high,remote detected on the right,0.0676
+000000219578.jpg,0.5,2,dog:0.67; couch:0.66,dog,center,stop,medium,dog detected ahead,0.0557
+000000230008.jpg,0.25,3,motorcycle:0.93; person:0.89; car:0.88,person,left,right,medium,person detected on the left,0.0481
+000000230008.jpg,0.5,3,motorcycle:0.93; person:0.89; car:0.88,person,left,right,medium,person detected on the left,0.0493
+000000230166.jpg,0.25,15,sheep:0.89; sheep:0.79; sheep:0.75; sheep:0.75; sheep:0.68; sheep:0.64; sheep:0.45; sheep:0.43; sheep:0.41; sheep:0.38; sheep:0.35; sheep:0.34; sheep:0.33; sheep:0.31; sheep:0.28,sheep,center,stop,medium,sheep detected ahead,0.056
+000000230166.jpg,0.5,6,sheep:0.89; sheep:0.79; sheep:0.75; sheep:0.75; sheep:0.68; sheep:0.64,sheep,center,stop,medium,sheep detected ahead,0.0561
+000000231549.jpg,0.25,2,bed:0.81; laptop:0.25,bed,center,stop,low,bed detected ahead,0.0539
+000000231549.jpg,0.5,1,bed:0.81,bed,center,stop,low,bed detected ahead,0.0645
+000000249180.jpg,0.25,2,person:0.81; person:0.81,person,left,right,medium,person detected on the left,0.1269
+000000249180.jpg,0.5,2,person:0.81; person:0.81,person,left,right,medium,person detected on the left,0.0654
+000000249643.jpg,0.25,2,train:0.93; train:0.39,train,center,stop,medium,train detected ahead,0.0554
+000000249643.jpg,0.5,1,train:0.93,train,center,stop,medium,train detected ahead,0.0559
+000000252294.jpg,0.25,2,person:0.47; bottle:0.27,person,center,stop,medium,person detected ahead,0.0575
+000000252294.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.0684
+000000252776.jpg,0.25,7,person:0.91; person:0.9; person:0.65; person:0.52; person:0.5; person:0.31; person:0.25,person,center,stop,high,person detected ahead,0.0521
+000000252776.jpg,0.5,4,person:0.91; person:0.9; person:0.65; person:0.52,person,center,stop,high,person detected ahead,0.0522
+000000255718.jpg,0.25,1,fire hydrant:0.66,fire hydrant,center,stop,medium,fire hydrant detected ahead,0.0558
+000000255718.jpg,0.5,1,fire hydrant:0.66,fire hydrant,center,stop,medium,fire hydrant detected ahead,0.0579
+000000260657.jpg,0.25,0,,,,stop,high,path not verified - no objects detected,0.0772
+000000260657.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.0481
+000000262938.jpg,0.25,3,teddy bear:0.39; teddy bear:0.35; teddy bear:0.3,teddy bear,center,stop,medium,teddy bear detected ahead,0.0558
+000000262938.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.0851
+000000263068.jpg,0.25,2,person:0.91; skateboard:0.65,skateboard,center,stop,low,skateboard detected ahead,0.054
+000000263068.jpg,0.5,2,person:0.91; skateboard:0.65,skateboard,center,stop,low,skateboard detected ahead,0.0682
+000000263299.jpg,0.25,2,train:0.45; clock:0.3,clock,left,right,medium,clock detected on the left,0.0632
+000000263299.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.0655
+000000274272.jpg,0.25,4,bus:0.78; car:0.77; car:0.59; person:0.31,car,left,right,medium,car detected on the left,0.0639
+000000274272.jpg,0.5,3,bus:0.78; car:0.77; car:0.59,car,left,right,medium,car detected on the left,0.0752
+000000278749.jpg,0.25,8,person:0.9; person:0.83; person:0.81; person:0.74; car:0.72; car:0.65; person:0.56; person:0.34,person,right,left,medium,person detected on the right,0.1457
+000000278749.jpg,0.5,7,person:0.9; person:0.83; person:0.81; person:0.74; car:0.72; car:0.65; person:0.56,person,right,left,medium,person detected on the right,0.0854
+000000297085.jpg,0.25,6,tv:0.73; tv:0.49; teddy bear:0.39; book:0.32; tv:0.32; couch:0.3,book,left,right,high,book detected on the left,0.0699
+000000297085.jpg,0.5,1,tv:0.73,tv,center,stop,low,tv detected ahead,0.0754
+000000297578.jpg,0.25,4,person:0.94; person:0.92; person:0.78; handbag:0.51,person,center,stop,medium,person detected ahead,0.063
+000000297578.jpg,0.5,4,person:0.94; person:0.92; person:0.78; handbag:0.51,person,center,stop,medium,person detected ahead,0.0641
+000000307145.jpg,0.25,3,microwave:0.46; oven:0.37; microwave:0.31,oven,right,left,low,oven detected on the right,0.0687
+000000307145.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.066
+000000319617.jpg,0.25,4,hot dog:0.95; cup:0.82; dining table:0.69; cup:0.36,cup,left,right,high,cup detected on the left,0.0631
+000000319617.jpg,0.5,3,hot dog:0.95; cup:0.82; dining table:0.69,hot dog,right,left,medium,hot dog detected on the right,0.0743
+000000322895.jpg,0.25,10,chair:0.86; tv:0.81; couch:0.75; chair:0.64; bowl:0.56; potted plant:0.53; chair:0.52; couch:0.5; chair:0.49; tv:0.35,couch,right,left,high,couch detected on the right,0.0615
+000000322895.jpg,0.5,7,chair:0.86; tv:0.81; couch:0.75; chair:0.64; bowl:0.56; potted plant:0.53; chair:0.52,couch,right,left,high,couch detected on the right,0.0636
+000000326128.jpg,0.25,3,person:0.86; snowboard:0.52; snowboard:0.4,snowboard,center,stop,medium,snowboard detected ahead,0.0582
+000000326128.jpg,0.5,2,person:0.86; snowboard:0.52,snowboard,center,stop,medium,snowboard detected ahead,0.059
+000000337055.jpg,0.25,2,suitcase:0.9; person:0.88,suitcase,right,left,high,suitcase detected on the right,0.0525
+000000337055.jpg,0.5,2,suitcase:0.9; person:0.88,suitcase,right,left,high,suitcase detected on the right,0.0541
+000000341681.jpg,0.25,3,person:0.92; sports ball:0.78; tennis racket:0.75,person,center,stop,low,person detected ahead,0.0495
+000000341681.jpg,0.5,3,person:0.92; sports ball:0.78; tennis racket:0.75,person,center,stop,low,person detected ahead,0.0521
+000000343803.jpg,0.25,1,person:0.94,person,center,stop,high,person detected ahead,0.0528
+000000343803.jpg,0.5,1,person:0.94,person,center,stop,high,person detected ahead,0.0565
+000000346638.jpg,0.25,4,keyboard:0.91; mouse:0.85; bottle:0.82; tv:0.79,mouse,left,right,high,mouse detected on the left,0.0533
+000000346638.jpg,0.5,4,keyboard:0.91; mouse:0.85; bottle:0.82; tv:0.79,mouse,left,right,high,mouse detected on the left,0.0569
+000000350833.jpg,0.25,4,sink:0.93; toilet:0.77; toilet:0.46; toilet:0.36,sink,left,right,high,sink detected on the left,0.055
+000000350833.jpg,0.5,2,sink:0.93; toilet:0.77,sink,left,right,high,sink detected on the left,0.0558
+000000358427.jpg,0.25,2,broccoli:0.5; fork:0.28,broccoli,right,left,medium,broccoli detected on the right,0.0556
+000000358427.jpg,0.5,1,broccoli:0.5,broccoli,right,left,medium,broccoli detected on the right,0.0573
+000000359833.jpg,0.25,7,apple:0.59; person:0.36; apple:0.36; apple:0.34; apple:0.29; apple:0.25; apple:0.25,apple,left,right,high,apple detected on the left,0.053
+000000359833.jpg,0.5,1,apple:0.59,apple,left,right,high,apple detected on the left,0.0537
+000000360137.jpg,0.25,3,umbrella:0.93; person:0.5; handbag:0.48,person,right,left,medium,person detected on the right,0.0901
+000000360137.jpg,0.5,1,umbrella:0.93,umbrella,right,left,medium,umbrella detected on the right,0.0724
+000000360325.jpg,0.25,10,sheep:0.81; sheep:0.77; sheep:0.72; sheep:0.6; sheep:0.55; sheep:0.54; sheep:0.5; sheep:0.42; sheep:0.38; sheep:0.29,sheep,left,right,high,sheep detected on the left,0.0602
+000000360325.jpg,0.5,7,sheep:0.81; sheep:0.77; sheep:0.72; sheep:0.6; sheep:0.55; sheep:0.54; sheep:0.5,sheep,left,right,high,sheep detected on the left,0.0618
+000000374551.jpg,0.25,1,bird:0.39,bird,center,stop,high,bird detected ahead,0.0551
+000000374551.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.0537
+000000378453.jpg,0.25,16,zebra:0.9; zebra:0.87; zebra:0.81; zebra:0.71; zebra:0.69; zebra:0.62; zebra:0.57; zebra:0.48; zebra:0.37; zebra:0.33; zebra:0.3; zebra:0.29; zebra:0.27; zebra:0.26; zebra:0.26; zebra:0.26,zebra,left,right,medium,zebra detected on the left,0.0587
+000000378453.jpg,0.5,7,zebra:0.9; zebra:0.87; zebra:0.81; zebra:0.71; zebra:0.69; zebra:0.62; zebra:0.57,zebra,left,right,medium,zebra detected on the left,0.0582
+000000397681.jpg,0.25,31,carrot:0.8; bowl:0.71; fork:0.66; carrot:0.64; bowl:0.62; carrot:0.53; orange:0.51; bowl:0.51; carrot:0.5; spoon:0.5; orange:0.49; orange:0.49; orange:0.47; carrot:0.44; carrot:0.43; orange:0.43; potted plant:0.42; bowl:0.34; carrot:0.33; carrot:0.33; carrot:0.33; carrot:0.32; bowl:0.3; carrot:0.3; carrot:0.3; carrot:0.29; orange:0.27; carrot:0.27; carrot:0.27; orange:0.26; carrot:0.25,potted plant,right,left,high,potted plant detected on the right,0.0839
+000000397681.jpg,0.5,9,carrot:0.8; bowl:0.71; fork:0.66; carrot:0.64; bowl:0.62; carrot:0.53; orange:0.51; bowl:0.51; carrot:0.5,orange,center,stop,high,orange detected ahead,0.0724
+000000400573.jpg,0.25,2,person:0.86; donut:0.63,donut,center,stop,high,donut detected ahead,0.0631
+000000400573.jpg,0.5,2,person:0.86; donut:0.63,donut,center,stop,high,donut detected ahead,0.0627
+000000401250.jpg,0.25,2,skis:0.91; person:0.8,skis,center,stop,low,skis detected ahead,0.0494
+000000401250.jpg,0.5,2,skis:0.91; person:0.8,skis,center,stop,low,skis detected ahead,0.0462
+000000426372.jpg,0.25,2,truck:0.9; truck:0.56,truck,center,stop,medium,truck detected ahead,0.0523
+000000426372.jpg,0.5,2,truck:0.9; truck:0.56,truck,center,stop,medium,truck detected ahead,0.0523
+000000430875.jpg,0.25,3,traffic light:0.83; traffic light:0.67; traffic light:0.51,traffic light,right,left,medium,traffic light detected on the right,0.053
+000000430875.jpg,0.5,3,traffic light:0.83; traffic light:0.67; traffic light:0.51,traffic light,right,left,medium,traffic light detected on the right,0.0555
+000000436883.jpg,0.25,5,bus:0.92; person:0.71; bus:0.68; car:0.55; person:0.37,car,right,left,medium,car detected on the right,0.0526
+000000436883.jpg,0.5,4,bus:0.92; person:0.71; bus:0.68; car:0.55,car,right,left,medium,car detected on the right,0.0545
+000000437351.jpg,0.25,5,suitcase:0.8; person:0.75; suitcase:0.62; suitcase:0.6; suitcase:0.32,person,left,right,medium,person detected on the left,0.074
+000000437351.jpg,0.5,4,suitcase:0.8; person:0.75; suitcase:0.62; suitcase:0.6,person,left,right,medium,person detected on the left,0.0575
+000000439994.jpg,0.25,3,person:0.9; person:0.79; person:0.64,person,right,left,medium,person detected on the right,0.066
+000000439994.jpg,0.5,3,person:0.9; person:0.79; person:0.64,person,right,left,medium,person detected on the right,0.0548
+000000473118.jpg,0.25,3,skateboard:0.86; person:0.83; bicycle:0.49,person,center,stop,medium,person detected ahead,0.0505
+000000473118.jpg,0.5,2,skateboard:0.86; person:0.83,person,center,stop,medium,person detected ahead,0.052
+000000477805.jpg,0.25,1,person:0.4,person,right,left,medium,person detected on the right,0.0496
+000000477805.jpg,0.5,0,,,,stop,high,path not verified - no objects detected,0.05
+000000507042.jpg,0.25,3,giraffe:0.86; giraffe:0.65; giraffe:0.36,giraffe,center,stop,medium,giraffe detected ahead,0.0509
+000000507042.jpg,0.5,2,giraffe:0.86; giraffe:0.65,giraffe,center,stop,medium,giraffe detected ahead,0.0543
+000000508730.jpg,0.25,3,person:0.94; person:0.89; teddy bear:0.75,person,left,right,high,person detected on the left,0.0577
+000000508730.jpg,0.5,3,person:0.94; person:0.89; teddy bear:0.75,person,left,right,high,person detected on the left,0.0586
+000000517056.jpg,0.25,8,person:0.92; person:0.9; cake:0.84; chair:0.74; car:0.53; dining table:0.52; dining table:0.38; cup:0.34,cake,center,stop,medium,cake detected ahead,0.0554
+000000517056.jpg,0.5,6,person:0.92; person:0.9; cake:0.84; chair:0.74; car:0.53; dining table:0.52,cake,center,stop,medium,cake detected ahead,0.0547
+000000517687.jpg,0.25,2,cell phone:0.93; cell phone:0.83,cell phone,center,stop,medium,cell phone detected ahead,0.0607
+000000517687.jpg,0.5,2,cell phone:0.93; cell phone:0.83,cell phone,center,stop,medium,cell phone detected ahead,0.0499
+000000523957.jpg,0.25,13,person:0.94; person:0.85; person:0.85; person:0.77; person:0.7; person:0.68; skateboard:0.67; person:0.53; person:0.52; person:0.42; person:0.41; person:0.41; person:0.35,skateboard,center,stop,low,skateboard detected ahead,0.0508
+000000523957.jpg,0.5,9,person:0.94; person:0.85; person:0.85; person:0.77; person:0.7; person:0.68; skateboard:0.67; person:0.53; person:0.52,skateboard,center,stop,low,skateboard detected ahead,0.0539
+000000529528.jpg,0.25,2,bowl:0.59; cup:0.27,bowl,left,right,high,bowl detected on the left,0.0565
+000000529528.jpg,0.5,1,bowl:0.59,bowl,left,right,high,bowl detected on the left,0.0795
+000000533145.jpg,0.25,1,laptop:0.75,laptop,right,left,low,laptop detected on the right,0.1387
+000000533145.jpg,0.5,1,laptop:0.75,laptop,right,left,low,laptop detected on the right,0.0584
+000000533206.jpg,0.25,8,wine glass:0.96; bowl:0.9; wine glass:0.83; bottle:0.76; sandwich:0.72; dining table:0.7; wine glass:0.69; knife:0.57,knife,center,stop,high,knife detected ahead,0.0524
+000000533206.jpg,0.5,8,wine glass:0.96; bowl:0.9; wine glass:0.83; bottle:0.76; sandwich:0.72; dining table:0.7; wine glass:0.69; knife:0.57,knife,center,stop,high,knife detected ahead,0.0525
+000000540414.jpg,0.25,20,person:0.87; person:0.86; person:0.81; person:0.72; person:0.68; person:0.67; person:0.64; person:0.63; person:0.61; umbrella:0.54; person:0.53; person:0.5; umbrella:0.49; bicycle:0.46; person:0.44; umbrella:0.43; umbrella:0.39; bottle:0.34; person:0.33; person:0.25,bottle,center,stop,high,bottle detected ahead,0.0553
+000000540414.jpg,0.5,11,person:0.87; person:0.86; person:0.81; person:0.72; person:0.68; person:0.67; person:0.64; person:0.63; person:0.61; umbrella:0.54; person:0.53,person,center,stop,high,person detected ahead,0.0652
+000000550714.jpg,0.25,5,person:0.83; banana:0.77; person:0.39; banana:0.32; banana:0.28,banana,right,left,high,banana detected on the right,0.0535
+000000550714.jpg,0.5,2,person:0.83; banana:0.77,banana,right,left,high,banana detected on the right,0.0549
+000000562243.jpg,0.25,3,tie:0.89; person:0.87; tie:0.32,tie,center,stop,high,tie detected ahead,0.0856
+000000562243.jpg,0.5,2,tie:0.89; person:0.87,tie,center,stop,high,tie detected ahead,0.0704
+000000563470.jpg,0.25,2,person:0.88; chair:0.85,person,left,right,medium,person detected on the left,0.0659
+000000563470.jpg,0.5,2,person:0.88; chair:0.85,person,left,right,medium,person detected on the left,0.0547
+000000573258.jpg,0.25,3,person:0.88; skis:0.74; backpack:0.52,person,left,right,medium,person detected on the left,0.0561
+000000573258.jpg,0.5,3,person:0.88; skis:0.74; backpack:0.52,person,left,right,medium,person detected on the left,0.0632
+000000575243.jpg,0.25,9,umbrella:0.82; car:0.81; person:0.67; traffic light:0.53; person:0.52; car:0.47; car:0.39; car:0.36; car:0.27,car,right,left,medium,car detected on the right,0.0512
+000000575243.jpg,0.5,5,umbrella:0.82; car:0.81; person:0.67; traffic light:0.53; person:0.52,car,right,left,medium,car detected on the right,0.0537
+000000580418.jpg,0.25,8,cow:0.92; cow:0.92; cow:0.89; car:0.68; car:0.63; car:0.55; car:0.31; car:0.29,cow,center,stop,high,cow detected ahead,0.0567
+000000580418.jpg,0.5,6,cow:0.92; cow:0.92; cow:0.89; car:0.68; car:0.63; car:0.55,cow,center,stop,high,cow detected ahead,0.0582

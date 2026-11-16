@@ -1,0 +1,16 @@
+image,object,instance_id,ground_truth,v6_prediction,v7_prediction,changed,corridor_overlap,bottom_center_inside
+outdoor_02.jpg,airplane,1,potential_obstacle,uncertain,uncertain,False,0.1863,True
+outdoor_02.jpg,car,1,not_path_obstacle,uncertain,not_path_obstacle,True,0.0,False
+outdoor_02.jpg,person,1,uncertain,uncertain,uncertain,False,0.2388,True
+outdoor_02.jpg,person,2,uncertain,uncertain,uncertain,False,0.1892,True
+outdoor_04.jpg,car,1,not_path_obstacle,uncertain,not_path_obstacle,True,0.0,False
+outdoor_04.jpg,car,2,not_path_obstacle,uncertain,not_path_obstacle,True,0.0,False
+outdoor_04.jpg,person,1,potential_obstacle,uncertain,uncertain,False,0.5875,True
+outdoor_04.jpg,person,2,uncertain,uncertain,uncertain,False,0.3331,True
+outdoor_23.jpg,person,1,potential_obstacle,uncertain,uncertain,False,0.5339,True
+outdoor_23.jpg,skateboard,1,not_path_obstacle,uncertain,uncertain,False,0.9793,True
+outdoor_27.jpg,bicycle,1,not_path_obstacle,potential_obstacle,not_path_obstacle,True,0.0316,False
+outdoor_27.jpg,person,1,uncertain,uncertain,uncertain,False,0.3207,True
+outdoor_27.jpg,person,2,uncertain,uncertain,uncertain,False,0.1683,True
+outdoor_27.jpg,potted plant,1,not_path_obstacle,uncertain,not_path_obstacle,True,0.0,False
+outdoor_27.jpg,potted plant,2,not_path_obstacle,uncertain,not_path_obstacle,True,0.0,False

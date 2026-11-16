@@ -1,0 +1,17 @@
+experiment,configuration,images,matched_030,matched_050,recall_030,recall_050,average_best_iou,improved,worse,unchanged,recovered_030,lost_030,recovered_050,lost_050,baseline_average_iou,hybrid_average_iou,average_iou_difference,method,avg_best_iou,image,category,oracle_id,oracle_iou,oracle_baseline_rank,oracle_rf_rank,baseline_best_iou,hybrid_best_iou,hybrid_selected_ids
+V11.4 Hybrid Selection,baseline_only,20.0,12.0,6.0,0.6,0.3,0.38542915,,,,,,,,,,,,,,,,,,,,,
+V11.4 Hybrid Selection,rf_only,20.0,14.0,3.0,0.7,0.15,0.3579152,,,,,,,,,,,,,,,,,,,,,
+V11.4 Hybrid Selection,hybrid_4_1,20.0,14.0,6.0,0.7,0.3,0.4040310999999999,,,,,,,,,,,,,,,,,,,,,
+V11.4 Hybrid Selection,hybrid_3_2,20.0,14.0,5.0,0.7,0.25,0.397335,,,,,,,,,,,,,,,,,,,,,
+V11.4 Hybrid Selection,hybrid_2_3,20.0,14.0,5.0,0.7,0.25,0.3971473,,,,,,,,,,,,,,,,,,,,,
+V11.4 Hybrid Selection,hybrid_1_4,20.0,14.0,5.0,0.7,0.25,0.398497,,,,,,,,,,,,,,,,,,,,,
+V11.5 Error Analysis,,20.0,,,,,,6.0,2.0,12.0,3.0,1.0,0.0,0.0,0.38542915,0.4040311,0.018601950000000006,,,,,,,,,,,
+V11.8 Independent Validation,,4.0,,,0.25,0.0,,,,,,,,,,,,baseline_only,0.1619454899274657,,,,,,,,,
+V11.8 Independent Validation,,4.0,,,0.25,0.0,,,,,,,,,,,,hybrid_4_1,0.149779977538586,,,,,,,,,
+V11.9 Ranking Diagnostic,,,,,,,,,,,,,,,,,,,,v118_001.jpg,ground_hazard,221.0,0.6568781183178902,29.0,4.0,0.09514702690972222,0.09514702690972222,"[0, 3, 4, 7, 8]"
+V11.9 Ranking Diagnostic,,,,,,,,,,,,,,,,,,,,v118_002.jpg,raised_object,1.0,0.44634263715110684,2.0,31.0,0.44634263715110684,0.44634263715110684,"[0, 1, 6, 3, 5]"
+V11.9 Ranking Diagnostic,,,,,,,,,,,,,,,,,,,,v118_003.jpg,flat_marking,108.0,0.22236770242947929,143.0,130.0,0.015800776261285773,0.015800776261285773,"[0, 9, 1, 3, 133]"
+V11.9 Ranking Diagnostic,,,,,,,,,,,,,,,,,,,,v118_004.jpg,shadow,242.0,0.5840093274788519,238.0,249.0,0.09049151938774798,0.04182946983222913,"[0, 6, 7, 9, 103]"
+V12.0 Diversity Hybrid,,20.0,,,0.6,0.3,,,,,,,,,,,,baseline_only,0.38542915,,,,,,,,,
+V12.0 Diversity Hybrid,,20.0,,,0.55,0.3,,,,,,,,,,,,diversity_rf_hybrid,0.38021384999999996,,,,,,,,,
+V12.0 Diversity Hybrid,,20.0,,,0.7,0.3,,,,,,,,,,,,hybrid_4_1,0.4040311,,,,,,,,,

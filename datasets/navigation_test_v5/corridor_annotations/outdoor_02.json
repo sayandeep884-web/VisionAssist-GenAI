@@ -1,0 +1,28 @@
+{
+    "image": "outdoor_02.jpg",
+    "image_width": 640,
+    "image_height": 640,
+    "annotation_type": "manual_walking_corridor",
+    "points": [
+        [
+            619,
+            634
+        ],
+        [
+            349,
+            108
+        ],
+        [
+            131,
+            104
+        ],
+        [
+            6,
+            125
+        ],
+        [
+            0,
+            634
+        ]
+    ]
+}

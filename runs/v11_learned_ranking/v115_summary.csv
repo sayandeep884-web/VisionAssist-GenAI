@@ -1,0 +1,2 @@
+images,improved,worse,unchanged,recovered_030,lost_030,recovered_050,lost_050,baseline_average_iou,hybrid_average_iou,average_iou_difference
+20,6,2,12,3,1,0,0,0.38542915,0.4040311,0.018601950000000006

@@ -1,0 +1,3 @@
+method,images,matched_030,matched_050,recall_030,recall_050,average_best_iou,average_selection_time
+top20_diversity,20,12,6,0.6,0.3,0.3854,0.0517
+fullpool_diversity,20,12,6,0.6,0.3,0.3854,0.1731

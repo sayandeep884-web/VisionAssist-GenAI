@@ -1,0 +1,4 @@
+method,images,recall_030,recall_050,avg_best_iou
+baseline_only,20,0.6,0.3,0.38542915
+diversity_rf_hybrid,20,0.55,0.3,0.38021384999999996
+hybrid_4_1,20,0.7,0.3,0.4040311

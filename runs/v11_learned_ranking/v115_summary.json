@@ -1,0 +1,67 @@
+{
+    "experiment": "V11.5 Hybrid Selection Error Analysis",
+    "comparison": "baseline_only vs hybrid_4_1",
+    "summary": {
+        "images": 20,
+        "improved": 6,
+        "worse": 2,
+        "unchanged": 12,
+        "recovered_030": 3,
+        "lost_030": 1,
+        "recovered_050": 0,
+        "lost_050": 0,
+        "baseline_average_iou": 0.38542915,
+        "hybrid_average_iou": 0.4040311,
+        "average_iou_difference": 0.018601950000000006
+    },
+    "categories": [
+        {
+            "category": "flat_marking",
+            "images": 5,
+            "improved": 2,
+            "worse": 1,
+            "unchanged": 2,
+            "baseline_average_iou": 0.282042,
+            "hybrid_average_iou": 0.286789,
+            "average_iou_difference": 0.004747000000000001,
+            "recovered_030": 0,
+            "lost_030": 1
+        },
+        {
+            "category": "ground_hazard",
+            "images": 5,
+            "improved": 1,
+            "worse": 1,
+            "unchanged": 3,
+            "baseline_average_iou": 0.5525610000000001,
+            "hybrid_average_iou": 0.5332142,
+            "average_iou_difference": -0.019346799999999987,
+            "recovered_030": 0,
+            "lost_030": 0
+        },
+        {
+            "category": "raised_object",
+            "images": 5,
+            "improved": 1,
+            "worse": 0,
+            "unchanged": 4,
+            "baseline_average_iou": 0.40691620000000006,
+            "hybrid_average_iou": 0.41684720000000003,
+            "average_iou_difference": 0.009931,
+            "recovered_030": 1,
+            "lost_030": 0
+        },
+        {
+            "category": "shadow",
+            "images": 5,
+            "improved": 2,
+            "worse": 0,
+            "unchanged": 3,
+            "baseline_average_iou": 0.30019739999999995,
+            "hybrid_average_iou": 0.379274,
+            "average_iou_difference": 0.07907660000000001,
+            "recovered_030": 2,
+            "lost_030": 0
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+[
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "prompt_type": "A_simple",
+        "prompt": "What is shown in this image? Describe the main object.",
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned in the center of the scene, with its sides facing the viewer. The floor appears to be made of tiles, and the cone is placed on a tile floor, which is likely in a room or a public space.",
+        "done_reason": "stop",
+        "generated_tokens": 66,
+        "latency": 3.753
+    },
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "prompt_type": "B_v92_original",
+        "prompt": "Describe the main visible subject in this image using one short sentence. Mention what it physically looks like. Do not classify it into predefined categories.",
+        "status": "success",
+        "description": "urn",
+        "done_reason": "stop",
+        "generated_tokens": 2,
+        "latency": 2.495
+    },
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "prompt_type": "C_ground_focused",
+        "prompt": "What is the main visible feature in this image? Describe its appearance and how it relates to the ground.",
+        "status": "success",
+        "description": "The main visible feature in this image is a stack of orange and white traffic cones placed on a tiled floor. The cones are positioned in a way that they are leaning against each other, creating a unique and interesting arrangement. The cones are not on a pedestal or pedestal base, but rather on the ground, which adds to the casual and informal setting of the scene.\n\nThe image does not provide any additional information about the surroundings or the purpose of the cones.",
+        "done_reason": "stop",
+        "generated_tokens": 98,
+        "latency": 3.605
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "prompt_type": "A_simple",
+        "prompt": "What is shown in this image? Describe the main object.",
+        "status": "success",
+        "description": "The image shows a street scene with a crosswalk in the foreground, where a pedestrian is waiting to cross the street. The crosswalk is marked with white lines, indicating a designated crossing area for pedestrians. The street is lined with buildings, and there are a few cars parked or driving along the road. One car is parked on the left side of the street, while another car is parked further back on the right side.\n\nIn addition to the cars, there are a few people visible in the scene. One person is standing near the crosswalk, and another person is walking on the",
+        "done_reason": "length",
+        "generated_tokens": 120,
+        "latency": 7.777
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "prompt_type": "B_v92_original",
+        "prompt": "Describe the main visible subject in this image using one short sentence. Mention what it physically looks like. Do not classify it into predefined categories.",
+        "status": "success",
+        "description": "urns on the sidewalk in front of a building.",
+        "done_reason": "stop",
+        "generated_tokens": 12,
+        "latency": 2.607
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "prompt_type": "C_ground_focused",
+        "prompt": "What is the main visible feature in this image? Describe its appearance and how it relates to the ground.",
+        "status": "success",
+        "description": "The main visible feature in this image is a crosswalk on a city street. The crosswalk is located in front of a row of buildings, including a store and a hotel. The street is empty, and there are no cars or pedestrians visible in the image. The crosswalk is a crucial element of the urban landscape, providing a safe crossing area for pedestrians and contributing to the overall organization and functionality of the city.",
+        "done_reason": "stop",
+        "generated_tokens": 86,
+        "latency": 3.523
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "prompt_type": "A_simple",
+        "prompt": "What is shown in this image? Describe the main object.",
+        "status": "success",
+        "description": "The image shows a brick walkway leading to a bridge over a river. The walkway is situated next to a body of water, and there are trees nearby. A street lamp is also present in the scene. The bridge spans across the river, providing a connection between two points. The overall scene is peaceful and serene, with the natural elements of the trees and the water complementing the brick walkway and the bridge.",
+        "done_reason": "stop",
+        "generated_tokens": 88,
+        "latency": 7.337
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "prompt_type": "B_v92_original",
+        "prompt": "Describe the main visible subject in this image using one short sentence. Mention what it physically looks like. Do not classify it into predefined categories.",
+        "status": "success",
+        "description": "urns on the sidewalk",
+        "done_reason": "stop",
+        "generated_tokens": 6,
+        "latency": 2.508
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "prompt_type": "C_ground_focused",
+        "prompt": "What is the main visible feature in this image? Describe its appearance and how it relates to the ground.",
+        "status": "success",
+        "description": "The main visible feature in this image is a brick walkway that leads to a bridge over a river. The walkway is located on a sidewalk, and the bridge spans the river, providing a connection between the two sides. The walkway is situated in a city setting, with buildings visible in the background. The image captures the walkway and the bridge, showcasing the urban landscape and the architectural elements that make up the city.",
+        "done_reason": "stop",
+        "generated_tokens": 88,
+        "latency": 3.552
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "prompt_type": "A_simple",
+        "prompt": "What is shown in this image? Describe the main object.",
+        "status": "success",
+        "description": "The image shows a road with multiple potholes and puddles, creating a muddy and uneven surface. The potholes are scattered throughout the road, with some larger ones and others smaller ones. The puddles are located in various spots along the road, adding to the overall muddy appearance. The scene conveys a sense of disrepair and potential danger for vehicles driving on the road.",
+        "done_reason": "stop",
+        "generated_tokens": 81,
+        "latency": 3.715
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "prompt_type": "B_v92_original",
+        "prompt": "Describe the main visible subject in this image using one short sentence. Mention what it physically looks like. Do not classify it into predefined categories.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "generated_tokens": 1,
+        "latency": 2.633
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "prompt_type": "C_ground_focused",
+        "prompt": "What is the main visible feature in this image? Describe its appearance and how it relates to the ground.",
+        "status": "success",
+        "description": "The main visible feature in this image is a puddle of water on a dirt road. The puddle is surrounded by several large holes in the ground, creating a muddy and uneven surface. The puddle is located in the center of the image, and the surrounding holes are scattered around it, indicating that the road has experienced some wear and tear. The overall scene conveys a sense of disrepair and neglect, as the road appears to be in poor condition.",
+        "done_reason": "stop",
+        "generated_tokens": 94,
+        "latency": 3.767
+    }
+]

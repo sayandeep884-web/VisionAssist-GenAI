@@ -76,11 +76,13 @@ def make_navigation_decision(detections, depth_map):
 
     if not detections:
         return {
-            "direction": "forward",
-            "urgency": "low",
-            "reason": "no obstacle detected",
-            "closest_object": None
-        }
+        "direction": "stop",
+        "urgency": "high",
+        "reason": "path not verified - no objects detected",
+        "closest_object": None,
+        "closest_detection": None,
+        "depth": None
+    }
 
     # Find the exact closest detection
     closest_object = find_closest_object(

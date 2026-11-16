@@ -1,6 +1,13 @@
 import cv2
 import time
-import pyttsx3
+import csv
+import json
+import os
+import tempfile
+import threading
+
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 
 from computer_vision.detector import detect_objects
 from computer_vision.midas_depth import estimate_depth
@@ -8,39 +15,342 @@ from computer_vision.density_checker import classify_scene
 from computer_vision.navigation import make_navigation_decision
 from computer_vision.alert_manager import AlertManager
 
-from genai.vlm import (
-    ask_vlm,
-    build_navigation_context,
-    get_safety_response,
-    validate_vlm_response
-)
+from genai.response_generator import generate_navigation_response
+from genai.moondream_analyzer import analyze_scene
+from genai.tts import speak
 
 
-# ---------------------------------------------------------
-# TEXT TO SPEECH
-# ---------------------------------------------------------
+# =====================================================
+# BACKGROUND MOONDREAM EXECUTOR
+# =====================================================
 
-def speak(text):
-    engine = pyttsx3.init()
+# Only one Moondream request at a time.
+moondream_executor = ThreadPoolExecutor(max_workers=1)
 
-    engine.setProperty("rate", 175)
-    engine.setProperty("volume", 1.0)
-
-    engine.say(text)
-    engine.runAndWait()
-
-    engine.stop()
+# Prevent simultaneous CSV read/write operations.
+csv_lock = threading.Lock()
 
 
-# ---------------------------------------------------------
-# ANALYZE IMAGE
-# ---------------------------------------------------------
+# =====================================================
+# SAVE EVALUATION RESULTS
+# =====================================================
+
+def log_evaluation(
+    detections,
+    navigation,
+    scene_info,
+    moondream_info,
+    response_metadata,
+    yolo_time,
+    midas_time,
+    scene_time,
+    moondream_time,
+    navigation_time,
+    qwen_time,
+    tts_time,
+    total_ai_time,
+    total_time
+):
+
+    csv_path = os.path.join(
+        "docs",
+        "evaluation_results_v2.csv"
+    )
+
+    os.makedirs("docs", exist_ok=True)
+
+    detection_data = []
+
+    for detection in detections:
+        detection_data.append({
+            "object": detection["object"],
+            "confidence": detection["confidence"],
+            "position": detection["position"]
+        })
+
+    fieldnames = [
+        "trial",
+        "timestamp",
+        "detections",
+        "direction",
+        "urgency",
+        "reason",
+        "scene_type",
+        "near_ratio",
+        "person_count",
+        "moondream_status",
+        "moondream_description",
+        "moondream_latency",
+        "qwen_status",
+        "fallback_used",
+        "yolo_time",
+        "midas_time",
+        "scene_time",
+        "navigation_time",
+        "moondream_time",
+        "qwen_time",
+        "tts_time",
+        "total_ai_time",
+        "total_time"
+    ]
+
+    row_timestamp = datetime.now().isoformat(
+        timespec="microseconds"
+    )
+
+    with csv_lock:
+
+        if os.path.exists(csv_path):
+
+            with open(
+                csv_path,
+                "r",
+                newline="",
+                encoding="utf-8"
+            ) as file:
+
+                trial_number = (
+                    sum(1 for _ in csv.DictReader(file)) + 1
+                )
+
+        else:
+            trial_number = 1
+
+        row = {
+            "trial": trial_number,
+            "timestamp": row_timestamp,
+            "detections": json.dumps(detection_data),
+
+            "direction": navigation["direction"],
+            "urgency": navigation["urgency"],
+            "reason": navigation["reason"],
+
+            "scene_type": scene_info["scene_type"],
+            "near_ratio": scene_info["near_ratio"],
+            "person_count": scene_info["person_count"],
+
+            # Moondream is still running in the background.
+            "moondream_status": moondream_info["status"],
+            "moondream_description": moondream_info["description"],
+            "moondream_latency": moondream_time,
+            
+            "qwen_status": response_metadata.get(
+                "qwen_status",
+                "unknown"
+            ),
+
+            "fallback_used": response_metadata.get(
+                "fallback_used",
+                "unknown"
+            ),
+
+            "yolo_time": round(yolo_time, 3),
+            "midas_time": round(midas_time, 3),
+            "scene_time": round(scene_time, 3),
+            "navigation_time": round(navigation_time, 3),
+
+            "moondream_time": moondream_time,
+
+            "qwen_time": round(qwen_time, 3),
+            "tts_time": round(tts_time, 3),
+            "total_ai_time": round(total_ai_time, 3),
+            "total_time": round(total_time, 3)
+        }
+
+        file_exists = os.path.exists(csv_path)
+
+        with open(
+            csv_path,
+            "a",
+            newline="",
+            encoding="utf-8"
+        ) as file:
+
+            writer = csv.DictWriter(
+                file,
+                fieldnames=fieldnames
+            )
+
+            if not file_exists:
+                writer.writeheader()
+
+            writer.writerow(row)
+
+    print(
+        f"\nEvaluation saved: Trial {trial_number}"
+    )
+
+    return row_timestamp
+
+
+# =====================================================
+# UPDATE MOONDREAM RESULTS IN CSV
+# =====================================================
+
+def update_moondream_log(row_timestamp, moondream_info):
+
+    csv_path = os.path.join(
+        "docs",
+        "evaluation_results_v2.csv"
+    )
+
+    temp_path = None
+
+    try:
+
+        with csv_lock:
+
+            if not os.path.exists(csv_path):
+                return
+
+            with open(
+                csv_path,
+                "r",
+                newline="",
+                encoding="utf-8"
+            ) as file:
+
+                reader = csv.DictReader(file)
+
+                fieldnames = reader.fieldnames
+                rows = list(reader)
+
+            updated = False
+
+            for row in rows:
+
+                if row["timestamp"] == row_timestamp:
+
+                    row["moondream_status"] = (
+                        moondream_info["status"]
+                    )
+
+                    row["moondream_description"] = (
+                        moondream_info["description"]
+                    )
+
+                    row["moondream_latency"] = round(
+                        moondream_info["latency"],
+                        3
+                    )
+
+                    row["moondream_time"] = round(
+                        moondream_info["latency"],
+                        3
+                    )
+
+                    updated = True
+                    break
+
+            if not updated:
+                print(
+                    "Could not find the CSV row for Moondream."
+                )
+                return
+
+            # Write updated CSV to a temporary file first.
+            with tempfile.NamedTemporaryFile(
+                mode="w",
+                newline="",
+                encoding="utf-8",
+                dir="docs",
+                delete=False,
+                suffix=".tmp"
+            ) as temp_file:
+
+                temp_path = temp_file.name
+
+                writer = csv.DictWriter(
+                    temp_file,
+                    fieldnames=fieldnames
+                )
+
+                writer.writeheader()
+                writer.writerows(rows)
+
+            os.replace(temp_path, csv_path)
+
+    except Exception as error:
+
+        print(
+            "\nCould not update Moondream CSV results:",
+            error
+        )
+
+        if temp_path and os.path.exists(temp_path):
+            os.remove(temp_path)
+
+
+# =====================================================
+# BACKGROUND MOONDREAM ANALYSIS
+# =====================================================
+
+def run_moondream_background(
+    image_path,
+    row_saved_event,
+    timestamp_holder
+):
+
+    try:
+
+        print(
+            "\n[Background] Moondream analysis started."
+        )
+
+        moondream_info = analyze_scene(image_path)
+
+    except Exception as error:
+
+        print(
+            "\n[Background] Moondream failed:",
+            error
+        )
+
+        moondream_info = {
+            "status": "failed",
+            "description": "",
+            "possible_hazards": [],
+            "uncertainties": [],
+            "latency": 0.0
+        }
+
+    finally:
+
+        row_saved_event.wait()
+
+    update_moondream_log(
+        timestamp_holder["timestamp"],
+        moondream_info
+    )
+
+    print("\nBackground Moondream Result")
+    print("-----------------------")
+    print("Status:", moondream_info["status"])
+    print("Description:", moondream_info["description"])
+    print("Latency:", moondream_info["latency"], "s")
+    print("Evaluation CSV updated.")
+
+    try:
+        if os.path.exists(image_path):
+            os.remove(image_path)
+    except OSError:
+        pass
+
+
+# =====================================================
+# ANALYZE CAPTURED FRAME
+# =====================================================
 
 def analyze_frame(image_path, alert_manager=None):
 
-    # =====================================================
-    # 1. OBJECT DETECTION
-    # =====================================================
+    total_start = time.perf_counter()
+
+    # -------------------------------------------------
+    # YOLO OBJECT DETECTION
+    # -------------------------------------------------
+
+    print("\nYOLO Object Detection")
+    print("-----------------------")
 
     start = time.perf_counter()
 
@@ -48,10 +358,12 @@ def analyze_frame(image_path, alert_manager=None):
 
     yolo_time = time.perf_counter() - start
 
+    # -------------------------------------------------
+    # MIDAS DEPTH ESTIMATION
+    # -------------------------------------------------
 
-    # =====================================================
-    # 2. DEPTH ESTIMATION
-    # =====================================================
+    print("\nMiDaS Depth Estimation")
+    print("-----------------------")
 
     start = time.perf_counter()
 
@@ -59,10 +371,12 @@ def analyze_frame(image_path, alert_manager=None):
 
     midas_time = time.perf_counter() - start
 
+    # -------------------------------------------------
+    # SCENE CLASSIFICATION
+    # -------------------------------------------------
 
-    # =====================================================
-    # 3. SCENE CLASSIFICATION
-    # =====================================================
+    print("\nScene Classification")
+    print("-----------------------")
 
     start = time.perf_counter()
 
@@ -73,10 +387,41 @@ def analyze_frame(image_path, alert_manager=None):
 
     scene_time = time.perf_counter() - start
 
+    # -------------------------------------------------
+    # START MOONDREAM IN BACKGROUND
+    # -------------------------------------------------
 
-    # =====================================================
-    # 4. NAVIGATION DECISION
-    # =====================================================
+    print("\nMoondream Scene Analysis")
+    print("-----------------------")
+
+    print(
+        "Moondream is running independently in the background."
+    )
+
+    moondream_info = {
+        "status": "pending",
+        "description": "",
+        "possible_hazards": [],
+        "uncertainties": [],
+        "latency": 0.0
+    }
+
+    row_saved_event = threading.Event()
+    timestamp_holder = {}
+
+    moondream_future = moondream_executor.submit(
+        run_moondream_background,
+        image_path,
+        row_saved_event,
+        timestamp_holder
+    )
+
+    # -------------------------------------------------
+    # DETERMINISTIC NAVIGATION
+    # -------------------------------------------------
+
+    print("\nDeterministic Navigation")
+    print("-----------------------")
 
     start = time.perf_counter()
 
@@ -87,161 +432,37 @@ def analyze_frame(image_path, alert_manager=None):
 
     navigation_time = time.perf_counter() - start
 
+    # -------------------------------------------------
+    # QWEN GENAI RESPONSE GENERATION
+    # -------------------------------------------------
 
-    # =====================================================
-    # 5. GENERATE RESPONSE
-    # =====================================================
+    print("\nQwen GenAI Response Generation")
+    print("-----------------------")
 
-    vlm_time = 0
+    start = time.perf_counter()
 
+    response_metadata = {}
 
-    # -----------------------------------------------------
-    # CASE 1: NO OBJECT DETECTED
-    # -----------------------------------------------------
+    response = generate_navigation_response(
+        navigation,
+        response_metadata
+    )
 
-    if not detections:
+    qwen_time = time.perf_counter() - start
 
-        response = get_safety_response(
-            navigation
-        )
+    print(
+        "Qwen Status:",
+        response_metadata.get("qwen_status")
+    )
 
+    print(
+        "Fallback Used:",
+        response_metadata.get("fallback_used")
+    )
 
-    # -----------------------------------------------------
-    # CASE 2: OBJECT DIRECTLY AHEAD
-    # -----------------------------------------------------
-
-    elif navigation["direction"] == "stop":
-
-        # Deterministic safety response.
-        # VLM is not used for a direct obstacle ahead.
-
-        response = get_safety_response(
-            navigation
-        )
-
-
-    # -----------------------------------------------------
-    # CASE 3: OBJECT ON LEFT / RIGHT
-    # -----------------------------------------------------
-
-    else:
-
-        target_object = navigation[
-            "closest_object"
-        ]
-
-        target_detection = navigation[
-            "closest_detection"
-        ]
-
-        target_position = target_detection[
-            "position"
-        ]
-
-        verified_direction = navigation[
-            "direction"
-        ]
-
-
-        # -------------------------------------------------
-        # VLM PROMPT
-        # -------------------------------------------------
-
-        prompt = f"""
-You are a navigation assistant.
-
-Write exactly ONE short sentence for a visually impaired user.
-
-Verified information from the computer vision system:
-
-Object: {target_object}
-Position: {target_position}
-Direction: {verified_direction}
-
-Rules:
-1. Mention the detected object.
-2. Mention its position: left, right, or center.
-3. Tell the user to move in the verified direction.
-4. Use ONLY the verified direction.
-5. Do not invent any object.
-6. Do not change the direction.
-7. Do not explain your answer.
-8. Do not make a list.
-9. Do not repeat these instructions.
-10. Output ONLY the final navigation sentence.
-
-Example:
-"A chair is on the left. Move right carefully."
-
-Now generate the navigation sentence.
-"""
-
-
-        # -------------------------------------------------
-        # ASK LOCAL VLM
-        # -------------------------------------------------
-
-        start = time.perf_counter()
-
-        vlm_response = ask_vlm(
-            image_path,
-            prompt
-        )
-
-        vlm_time = time.perf_counter() - start
-
-
-        # -------------------------------------------------
-        # PRINT RAW VLM RESPONSE
-        # -------------------------------------------------
-
-        print("\nRaw VLM Response")
-        print("-----------------------")
-        print(vlm_response)
-
-
-        # -------------------------------------------------
-        # VALIDATE VLM RESPONSE
-        # -------------------------------------------------
-
-        valid = validate_vlm_response(
-            vlm_response,
-            target_object,
-            target_position,
-            verified_direction
-        )
-
-
-        # -------------------------------------------------
-        # VLM VALIDATION RESULT
-        # -------------------------------------------------
-
-        if valid:
-
-            response = vlm_response
-
-            print(
-                "\nVLM validation successful."
-            )
-
-        else:
-
-            print(
-                "\nVLM validation failed."
-            )
-
-            print(
-                "Using deterministic safety response."
-            )
-
-            response = get_safety_response(
-                navigation
-            )
-
-
-    # =====================================================
-    # 6. PRINT NAVIGATION INFORMATION
-    # =====================================================
+    # -------------------------------------------------
+    # PRINT NAVIGATION RESULT
+    # -------------------------------------------------
 
     print("\nNavigation Decision")
     print("-----------------------")
@@ -261,10 +482,9 @@ Now generate the navigation sentence.
         navigation["reason"]
     )
 
-
-    # =====================================================
-    # 7. PRINT SCENE INFORMATION
-    # =====================================================
+    # -------------------------------------------------
+    # PRINT SCENE INFORMATION
+    # -------------------------------------------------
 
     print("\nScene Information")
     print("-----------------------")
@@ -284,10 +504,9 @@ Now generate the navigation sentence.
         scene_info["person_count"]
     )
 
-
-    # =====================================================
-    # 8. PRINT YOLO INFORMATION
-    # =====================================================
+    # -------------------------------------------------
+    # PRINT YOLO INFORMATION
+    # -------------------------------------------------
 
     print("\nVerified YOLO Information")
     print("-----------------------")
@@ -306,20 +525,21 @@ Now generate the navigation sentence.
 
         print("- No objects detected")
 
+    # -------------------------------------------------
+    # PRINT GENAI RESPONSE
+    # -------------------------------------------------
 
-    # =====================================================
-    # 9. PRINT FINAL RESPONSE
-    # =====================================================
-
-    print("\nVisionAssist Response")
+    print("\nGenAI Response")
     print("-----------------------")
 
     print(response)
 
+    # -------------------------------------------------
+    # TEXT TO SPEECH
+    # -------------------------------------------------
 
-    # =====================================================
-    # 10. ALERT MANAGER + TTS
-    # =====================================================
+    print("\nText-to-Speech")
+    print("-----------------------")
 
     if (
         alert_manager is None
@@ -335,80 +555,107 @@ Now generate the navigation sentence.
     else:
 
         print(
-            "\nAlert Manager: speech suppressed."
+            "Alert Manager: speech suppressed."
         )
 
         tts_time = 0
 
+    # -------------------------------------------------
+    # PERFORMANCE CALCULATION
+    # -------------------------------------------------
 
-    # =====================================================
-    # 11. PERFORMANCE
-    # =====================================================
-
+    # Moondream is excluded because it runs independently.
     total_ai_time = (
         yolo_time
         + midas_time
         + scene_time
         + navigation_time
-        + vlm_time
+        + qwen_time
     )
 
-    total_time = (
-        total_ai_time
-        + tts_time
-    )
+    # Time until navigation speech is completed.
+    total_time = time.perf_counter() - total_start
 
+    # -------------------------------------------------
+    # SAVE EVALUATION RESULTS
+    # -------------------------------------------------
+
+    row_timestamp = log_evaluation(
+        detections,
+        navigation,
+        scene_info,
+        moondream_info,
+        response_metadata,
+        yolo_time,
+        midas_time,
+        scene_time,
+        0.0,  # Moondream is still running.
+        navigation_time,
+        qwen_time,
+        tts_time,
+        total_ai_time,
+        total_time
+    )
+    timestamp_holder["timestamp"] = row_timestamp
+    row_saved_event.set()
+
+    # Allow the background worker to update this CSV row.
+    # The event prevents a race if Moondream finishes early.
+    # The worker needs the actual timestamp, so start a
+    # separate wrapper with the correct timestamp below.
+
+    # -------------------------------------------------
+    # PERFORMANCE REPORT
+    # -------------------------------------------------
 
     print("\nPerformance / Latency")
     print("-----------------------")
 
     print(
-        f"YOLO                 : "
-        f"{yolo_time:.3f} s"
+        f"YOLO                 : {yolo_time:.3f} s"
     )
 
     print(
-        f"MiDaS                : "
-        f"{midas_time:.3f} s"
+        f"MiDaS                : {midas_time:.3f} s"
     )
 
     print(
-        f"Scene Classification : "
-        f"{scene_time:.3f} s"
+        f"Scene Classification : {scene_time:.3f} s"
     )
 
     print(
-        f"Navigation           : "
-        f"{navigation_time:.3f} s"
+        "Moondream            : Running in background"
     )
 
     print(
-        f"VLM                  : "
-        f"{vlm_time:.3f} s"
+        f"Navigation           : {navigation_time:.3f} s"
+    )
+
+    print(
+        f"Qwen GenAI           : {qwen_time:.3f} s"
+    )
+
+    print(
+        f"TTS                  : {tts_time:.3f} s"
     )
 
     print("-----------------------")
 
     print(
-        f"Total AI Processing  : "
-        f"{total_ai_time:.3f} s"
+        f"AI Processing        : {total_ai_time:.3f} s"
     )
 
     print(
-        f"TTS                  : "
-        f"{tts_time:.3f} s"
+        f"Total End-to-End     : {total_time:.3f} s"
     )
 
-    print("-----------------------")
+    # Note: The background task continues independently.
+    return row_timestamp
 
-    print(
-        f"Total End-to-End     : "
-        f"{total_time:.3f} s"
-    )
 
-# ---------------------------------------------------------
-# MAIN CAMERA LOOP
-# ---------------------------------------------------------
+# =====================================================
+# MAIN CAMERA FUNCTION
+# =====================================================
 
 def main():
 
@@ -422,15 +669,7 @@ def main():
 
         return
 
-
-    # -----------------------------------------------------
-    # ALERT MANAGER
-    # -----------------------------------------------------
-
-    alert_manager = AlertManager(
-        cooldown=3.0
-    )
-
+    alert_manager = None
 
     print(
         "VisionAssist camera started."
@@ -444,15 +683,9 @@ def main():
         "Press Q to quit."
     )
 
-
-    # -----------------------------------------------------
-    # CAMERA LOOP
-    # -----------------------------------------------------
-
     while True:
 
         ret, frame = camera.read()
-
 
         if not ret:
 
@@ -462,68 +695,60 @@ def main():
 
             break
 
+        frame = cv2.flip(frame, 1)
 
         cv2.imshow(
             "VisionAssist Camera",
             frame
         )
 
-
         key = cv2.waitKey(1) & 0xFF
 
-
-        # -------------------------------------------------
-        # SPACE = CAPTURE IMAGE
-        # -------------------------------------------------
-
+        # SPACE -> CAPTURE
         if key == 32:
 
-            image_path = "camera_frame.jpg"
+            unique_name = datetime.now().strftime(
+                "camera_frame_%Y%m%d_%H%M%S_%f.jpg"
+            )
 
+            image_path = unique_name
 
-            cv2.imwrite(
+            success = cv2.imwrite(
                 image_path,
                 frame
             )
 
+            if not success:
+
+                print("Could not save captured image.")
+                continue
 
             print(
                 "\nImage captured."
             )
-
 
             analyze_frame(
                 image_path,
                 alert_manager
             )
 
-
             print(
                 "\nReady for next capture."
             )
 
-
-        # -------------------------------------------------
-        # Q = QUIT
-        # -------------------------------------------------
-
+        # Q -> QUIT
         elif key == ord("q"):
 
             break
-
-
-    # -----------------------------------------------------
-    # RELEASE CAMERA
-    # -----------------------------------------------------
 
     camera.release()
 
     cv2.destroyAllWindows()
 
 
-# ---------------------------------------------------------
+# =====================================================
 # PROGRAM ENTRY POINT
-# ---------------------------------------------------------
+# =====================================================
 
 if __name__ == "__main__":
 

@@ -1,0 +1,18 @@
+image,object,instance_id,manual_label,review_status,match_status,match_iou,v3_prediction,v4_prediction,reason
+000000092177.jpg,cake,1,not_path_obstacle,reviewed,matched,1.0,candidate,not_path_obstacle,Scene context suggests non-path placement
+000000156372.jpg,chair,1,uncertain,reviewed,matched,0.9999,candidate,uncertain,Walking-path relevance not established
+000000156372.jpg,backpack,1,uncertain,reviewed,matched,0.9999,not_candidate,uncertain,Walking-path relevance not established
+000000230008.jpg,motorcycle,1,uncertain,reviewed,matched,1.0,candidate,uncertain,Walking-path relevance not established
+000000230008.jpg,person,1,uncertain,reviewed,matched,1.0,not_candidate,uncertain,Walking-path relevance not established
+000000230008.jpg,car,1,uncertain,reviewed,matched,0.9999,not_candidate,uncertain,Walking-path relevance not established
+000000255718.jpg,fire hydrant,1,potential_obstacle,reviewed,matched,1.0,candidate,potential_obstacle,Hydrant described near pedestrian surface
+000000517687.jpg,cell phone,1,not_path_obstacle,reviewed,matched,1.0,candidate,not_path_obstacle,Scene context suggests non-path placement
+000000517687.jpg,cell phone,2,not_path_obstacle,reviewed,matched,0.9999,candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,wine glass,1,not_path_obstacle,reviewed,matched,0.9999,not_candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,bowl,1,not_path_obstacle,reviewed,matched,1.0,not_candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,wine glass,2,not_path_obstacle,reviewed,matched,0.9999,not_candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,bottle,1,not_path_obstacle,reviewed,matched,0.9999,not_candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,sandwich,1,not_path_obstacle,reviewed,matched,1.0,candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,dining table,1,not_path_obstacle,reviewed,matched,1.0,not_candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,wine glass,3,not_path_obstacle,reviewed,matched,0.9999,not_candidate,not_path_obstacle,Scene context suggests non-path placement
+000000533206.jpg,knife,1,not_path_obstacle,reviewed,matched,0.9999,candidate,not_path_obstacle,Scene context suggests non-path placement

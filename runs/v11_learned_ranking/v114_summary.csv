@@ -1,0 +1,7 @@
+configuration,images,matched_030,matched_050,recall_030,recall_050,average_best_iou
+baseline_only,20,12,6,0.6,0.3,0.38542915
+rf_only,20,14,3,0.7,0.15,0.3579152
+hybrid_4_1,20,14,6,0.7,0.3,0.4040310999999999
+hybrid_3_2,20,14,5,0.7,0.25,0.397335
+hybrid_2_3,20,14,5,0.7,0.25,0.3971473
+hybrid_1_4,20,14,5,0.7,0.25,0.398497

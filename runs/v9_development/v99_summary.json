@@ -1,0 +1,76 @@
+{
+    "full_image": {
+        "raised_object": {
+            "total": 5,
+            "recognized": 4,
+            "recognition_rate": 0.8,
+            "hallucinations": 1,
+            "safety_relevant_misses": 1
+        },
+        "flat_marking": {
+            "total": 5,
+            "recognized": 3,
+            "recognition_rate": 0.6,
+            "hallucinations": 2,
+            "safety_relevant_misses": 2
+        },
+        "shadow": {
+            "total": 5,
+            "recognized": 3,
+            "recognition_rate": 0.6,
+            "hallucinations": 0,
+            "safety_relevant_misses": 0
+        },
+        "ground_hazard": {
+            "total": 5,
+            "recognized": 5,
+            "recognition_rate": 1.0,
+            "hallucinations": 0,
+            "safety_relevant_misses": 0
+        },
+        "overall": {
+            "total": 20,
+            "recognized": 15,
+            "recognition_rate": 0.75,
+            "hallucinations": 3,
+            "safety_relevant_misses": 3
+        }
+    },
+    "target_crop": {
+        "raised_object": {
+            "total": 5,
+            "recognized": 5,
+            "recognition_rate": 1.0,
+            "hallucinations": 1,
+            "safety_relevant_misses": 0
+        },
+        "flat_marking": {
+            "total": 5,
+            "recognized": 5,
+            "recognition_rate": 1.0,
+            "hallucinations": 1,
+            "safety_relevant_misses": 0
+        },
+        "shadow": {
+            "total": 5,
+            "recognized": 4,
+            "recognition_rate": 0.8,
+            "hallucinations": 2,
+            "safety_relevant_misses": 0
+        },
+        "ground_hazard": {
+            "total": 5,
+            "recognized": 4,
+            "recognition_rate": 0.8,
+            "hallucinations": 0,
+            "safety_relevant_misses": 1
+        },
+        "overall": {
+            "total": 20,
+            "recognized": 18,
+            "recognition_rate": 0.9,
+            "hallucinations": 4,
+            "safety_relevant_misses": 1
+        }
+    }
+}

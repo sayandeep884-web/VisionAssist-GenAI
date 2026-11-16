@@ -1,0 +1,82 @@
+[
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "crop_type": "tight_crop",
+        "padding": 0.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_03_tight_crop.jpg",
+        "description": "urn",
+        "latency": 6.716,
+        "status": "success"
+    },
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "crop_type": "padded_crop",
+        "padding": 1.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_03_padded_crop.jpg",
+        "description": "urn",
+        "latency": 2.621,
+        "status": "success"
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "crop_type": "tight_crop",
+        "padding": 0.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_06_tight_crop.jpg",
+        "description": "ids of the objects in the image.",
+        "latency": 6.254,
+        "status": "success"
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "crop_type": "padded_crop",
+        "padding": 1.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_06_padded_crop.jpg",
+        "description": "urn",
+        "latency": 2.571,
+        "status": "success"
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "crop_type": "tight_crop",
+        "padding": 0.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_12_tight_crop.jpg",
+        "description": "urn of water on a table.",
+        "latency": 6.215,
+        "status": "success"
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "crop_type": "padded_crop",
+        "padding": 1.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_12_padded_crop.jpg",
+        "description": "urn",
+        "latency": 2.605,
+        "status": "success"
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "crop_type": "tight_crop",
+        "padding": 0.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_17_tight_crop.jpg",
+        "description": "urn of water on the ground",
+        "latency": 6.327,
+        "status": "success"
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "crop_type": "padded_crop",
+        "padding": 1.0,
+        "crop_path": "runs\\v9_development\\v92_crops\\v9_17_padded_crop.jpg",
+        "description": "",
+        "latency": 2.798,
+        "status": "empty_response"
+    }
+]

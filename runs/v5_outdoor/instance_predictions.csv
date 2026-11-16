@@ -1,0 +1,137 @@
+image,object,instance_id,ground_truth,v5_prediction,v5_reason,iou,normalized_depth,bottom_ratio,center_overlap,moondream_status
+outdoor_01.jpg,car,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.4805176783334337,0.4114,0.0,success
+outdoor_01.jpg,fire hydrant,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.49845493801570373,0.5557,0.0,success
+outdoor_01.jpg,car,3,uncertain,uncertain,Object described away from likely walking route,0.9999,0.0,0.1813,1.0,success
+outdoor_01.jpg,fire hydrant,2,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.3227592061247366,0.4197,0.0,success
+outdoor_01.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.05109221527344171,0.2225,0.0,success
+outdoor_01.jpg,person,3,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.060690051891590095,0.2376,1.0,success
+outdoor_01.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.0517620156039007,0.236,1.0,success
+outdoor_01.jpg,fire hydrant,3,not_path_obstacle,uncertain,Object described away from likely walking route,0.9996,0.21738351270386475,0.3564,0.0,success
+outdoor_01.jpg,car,2,not_path_obstacle,uncertain,Object described away from likely walking route,0.9995,0.00195745664976078,0.182,1.0,success
+outdoor_01.jpg,car,4,uncertain,uncertain,Object described away from likely walking route,0.9993,0.016792042524761606,0.1759,0.0,success
+outdoor_02.jpg,airplane,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.05749883487639011,0.208,0.9663,success
+outdoor_02.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.057194657731387086,0.1875,0.0,success
+outdoor_02.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.02949764467599638,0.1856,0.0,success
+outdoor_02.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.004077723785233884,0.1512,1.0,success
+outdoor_03.jpg,person,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.05297060541542533,0.2992,0.0,success
+outdoor_03.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.05325880955855697,0.3052,0.1372,success
+outdoor_03.jpg,person,3,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9995,0.0565341754898009,0.2867,0.8214,success
+outdoor_04.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.26088939960699853,0.3722,0.0,success
+outdoor_04.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.09279061063807778,0.2866,1.0,success
+outdoor_04.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.1371733869025856,0.294,1.0,success
+outdoor_04.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9995,0.030011886361717276,0.2078,1.0,success
+outdoor_05.jpg,car,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.12146346685477422,0.2913,0.7088,success
+outdoor_06.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.15085824948824428,0.3427,1.0,success
+outdoor_06.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.1563822322854474,0.3366,0.0646,success
+outdoor_06.jpg,car,3,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.3622742340472496,0.4774,0.0,success
+outdoor_06.jpg,car,5,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.05341802863963259,0.2844,1.0,success
+outdoor_06.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.014867197402562453,0.3074,0.0,success
+outdoor_06.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.030410539788906343,0.3071,0.0,success
+outdoor_06.jpg,car,4,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.03337948064722798,0.2633,0.9494,success
+outdoor_06.jpg,car,6,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.021386490551967927,0.2527,0.2088,success
+outdoor_06.jpg,car,7,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.17376668591093122,0.2552,0.0,success
+outdoor_07.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.11384907253184222,0.2968,0.9192,success
+outdoor_07.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.14753627460473315,0.3071,0.0,success
+outdoor_07.jpg,car,3,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.05963632159055191,0.262,1.0,success
+outdoor_07.jpg,car,4,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.08203126706112948,0.3016,1.0,success
+outdoor_07.jpg,car,6,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.04550920943235656,0.2522,0.3919,success
+outdoor_07.jpg,car,5,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9989,0.048919411436414685,0.2484,1.0,success
+outdoor_08.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,1.0,0.4737065826631965,0.4762,0.0,success
+outdoor_09.jpg,car,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.2247674494407403,0.3521,0.0,success
+outdoor_09.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.5351211296549503,0.5976,0.0,success
+outdoor_09.jpg,car,2,not_path_obstacle,uncertain,Object described away from likely walking route,0.9998,0.015125330441945417,0.1067,0.794,success
+outdoor_10.jpg,person,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9993,0.0,0.1734,0.0,success
+outdoor_11.jpg,person,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.41604983214310187,0.5791,0.0,success
+outdoor_11.jpg,person,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.19910041386500557,0.4033,0.0,success
+outdoor_11.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.03537057317001877,0.2695,0.0,success
+outdoor_11.jpg,traffic light,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9995,0.09033095585309851,0.1469,0.0,success
+outdoor_11.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9994,0.020995353813410795,0.254,0.0,success
+outdoor_12.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.5136674971679575,0.4874,0.3125,success
+outdoor_12.jpg,cell phone,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.53598173699785,0.1146,0.0,success
+outdoor_13.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.35219689658521636,0.5393,0.0,success
+outdoor_13.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.12873185760580474,0.3284,1.0,success
+outdoor_13.jpg,car,8,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.039350455569198015,0.2383,0.0,success
+outdoor_13.jpg,car,9,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.043151523882879024,0.2201,0.0,success
+outdoor_13.jpg,car,4,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.03772759639606873,0.2385,0.0,success
+outdoor_13.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.04550178741127523,0.2334,0.0,success
+outdoor_13.jpg,stop sign,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.20778275978426483,0.0376,0.5125,success
+outdoor_13.jpg,car,5,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9995,0.0408022493424706,0.2218,0.0,success
+outdoor_13.jpg,car,3,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9994,0.04527409137835699,0.2172,0.0,success
+outdoor_13.jpg,car,6,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9994,0.042062744054927506,0.2276,0.0,success
+outdoor_13.jpg,car,7,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9992,0.040536890580435574,0.2245,0.0,success
+outdoor_14.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.6670070762956787,0.6785,0.3771,success
+outdoor_14.jpg,handbag,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.6714372012196405,0.4544,0.0,success
+outdoor_14.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.11671694556609218,0.3454,0.0,success
+outdoor_14.jpg,car,3,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.08400386520300043,0.3093,0.0,success
+outdoor_14.jpg,person,3,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.0835370381047968,0.3361,1.0,success
+outdoor_14.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.07789736146953186,0.3165,0.0,success
+outdoor_14.jpg,person,4,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.09612485252415892,0.3148,1.0,success
+outdoor_14.jpg,person,2,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.09543045381006074,0.3363,1.0,success
+outdoor_14.jpg,car,4,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.07199766061995805,0.3153,0.0,success
+outdoor_14.jpg,person,5,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9993,0.09792570407785868,0.3157,1.0,success
+outdoor_15.jpg,car,3,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.09207389878426044,0.333,0.8858,success
+outdoor_15.jpg,car,5,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.17283701249534197,0.3726,0.0,success
+outdoor_15.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.2020946644946532,0.4014,0.0,success
+outdoor_15.jpg,car,4,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.12168079280208556,0.3487,0.4828,success
+outdoor_15.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.06064644059965934,0.3158,1.0,success
+outdoor_15.jpg,car,7,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.029746657394235015,0.2898,0.3585,success
+outdoor_15.jpg,car,11,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.033589552876283936,0.2951,0.5087,success
+outdoor_15.jpg,car,6,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.038864929244383395,0.2959,0.7366,success
+outdoor_15.jpg,car,10,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.014403770210538035,0.2638,0.0,success
+outdoor_15.jpg,car,9,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.023125809332378088,0.2651,0.0,success
+outdoor_15.jpg,car,8,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9995,0.012831578502554702,0.2585,0.0,success
+outdoor_15.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9993,0.008115332719994556,0.2541,0.0,success
+outdoor_16.jpg,car,6,not_path_obstacle,uncertain,Object described away from likely walking route,1.0,0.07761081832717369,0.1728,1.0,success
+outdoor_16.jpg,motorcycle,1,uncertain,uncertain,Object described away from likely walking route,0.9999,0.29494101720932886,0.3467,0.6537,success
+outdoor_16.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.2908133136310412,0.3114,0.9019,success
+outdoor_16.jpg,car,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.10112878943517438,0.2309,0.6718,success
+outdoor_16.jpg,truck,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.006213483922108987,0.1818,0.0,success
+outdoor_16.jpg,car,3,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.08422719543942385,0.1751,1.0,success
+outdoor_16.jpg,car,5,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.006104576241914324,0.1804,0.0,success
+outdoor_16.jpg,car,2,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.06866877200808193,0.209,0.0,success
+outdoor_16.jpg,car,4,not_path_obstacle,uncertain,Object described away from likely walking route,0.9997,0.0,0.1261,0.0,success
+outdoor_16.jpg,person,3,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.08213116520460599,0.1974,1.0,success
+outdoor_16.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9995,0.08590494729418045,0.1963,1.0,success
+outdoor_17.jpg,parking meter,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.2413183666590814,0.3608,1.0,success
+outdoor_20.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.7194327767633701,0.7677,1.0,success
+outdoor_20.jpg,handbag,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.826101851543735,0.226,1.0,success
+outdoor_20.jpg,backpack,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.8251476476809366,0.2269,1.0,success
+outdoor_20.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.0,0.097,0.0,success
+outdoor_20.jpg,suitcase,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.5840802479271667,0.6233,0.9706,success
+outdoor_20.jpg,car,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.0,0.1276,0.0,success
+outdoor_20.jpg,car,3,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.0,0.0936,0.0,success
+outdoor_20.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9998,0.040448395918062645,0.1436,0.5322,success
+outdoor_21.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9994,0.006547702701005744,0.043,0.0,success
+outdoor_22.jpg,car,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,1.0,0.43028069369541855,0.5898,0.3574,success
+outdoor_22.jpg,car,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.1478194628254586,0.2753,0.4468,success
+outdoor_22.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.2481760532933803,0.2613,0.0,success
+outdoor_22.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.20551127288255785,0.3948,0.0,success
+outdoor_23.jpg,skateboard,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,1.0,0.5102055143272736,0.6703,0.1154,success
+outdoor_23.jpg,person,1,potential_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.18754444473521995,0.4005,1.0,success
+outdoor_24.jpg,truck,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.04174441535566604,0.25,0.0,success
+outdoor_24.jpg,car,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9998,0.10086462825522854,0.269,0.0,success
+outdoor_24.jpg,car,7,not_path_obstacle,uncertain,Object described away from likely walking route,0.9998,0.08123686300358603,0.2348,0.0,success
+outdoor_24.jpg,car,2,not_path_obstacle,uncertain,Object described away from likely walking route,0.9998,0.08290776974634663,0.2618,0.0,success
+outdoor_24.jpg,car,4,not_path_obstacle,uncertain,Object described away from likely walking route,0.9998,0.08560727697849725,0.2619,0.0,success
+outdoor_24.jpg,car,3,not_path_obstacle,uncertain,Object described away from likely walking route,0.9997,0.043876452412267446,0.2332,0.2369,success
+outdoor_24.jpg,car,6,not_path_obstacle,uncertain,Object described away from likely walking route,0.9997,0.0873019574700701,0.2622,0.0,success
+outdoor_24.jpg,motorcycle,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9997,0.06894054316579744,0.2378,0.0,success
+outdoor_24.jpg,car,5,not_path_obstacle,uncertain,Object described away from likely walking route,0.9997,0.04573545451353838,0.2389,0.1737,success
+outdoor_24.jpg,person,7,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.033868060833398134,0.2326,1.0,success
+outdoor_24.jpg,person,3,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.034424983272328936,0.2329,1.0,success
+outdoor_24.jpg,person,4,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.03323549818548046,0.2323,1.0,success
+outdoor_24.jpg,person,6,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.03516859708269481,0.2318,1.0,success
+outdoor_24.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.03408829874127776,0.2329,1.0,success
+outdoor_24.jpg,person,5,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9996,0.03413582678411597,0.2328,1.0,success
+outdoor_24.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9992,0.03495457173656154,0.2322,1.0,success
+outdoor_25.jpg,bench,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.06287915668169065,0.3865,0.0,success
+outdoor_25.jpg,umbrella,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.026756108574316297,0.1758,0.0,success
+outdoor_26.jpg,fire hydrant,1,potential_obstacle,uncertain,Object described away from likely walking route,0.9999,0.7176153684029816,0.802,1.0,success
+outdoor_26.jpg,fire hydrant,2,potential_obstacle,uncertain,Object described away from likely walking route,0.9998,0.7366789085436475,0.837,1.0,success
+outdoor_26.jpg,car,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9989,0.0,0.1681,1.0,success
+outdoor_27.jpg,bicycle,1,not_path_obstacle,uncertain,Object described away from likely walking route,0.9999,0.8055122272326166,0.8458,0.0,success
+outdoor_27.jpg,potted plant,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.4416966479573831,0.4663,0.0,success
+outdoor_27.jpg,potted plant,2,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.5053907937772154,0.4125,0.0,success
+outdoor_27.jpg,person,2,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.0,0.1083,1.0,success
+outdoor_27.jpg,person,1,uncertain,uncertain,Insufficient evidence of walking-path relevance,0.9997,0.0,0.141,1.0,success
+outdoor_28.jpg,car,1,not_path_obstacle,uncertain,Insufficient evidence of walking-path relevance,0.9999,0.0,0.094,0.0,success

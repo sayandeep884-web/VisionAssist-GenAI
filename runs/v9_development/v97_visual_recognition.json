@@ -1,0 +1,202 @@
+[
+    {
+        "image": "v9_01.jpg",
+        "ground_truth": "raised_object",
+        "status": "success",
+        "description": "The image features a unique outdoor table made from old tires. The table is adorned with colorful plastic caps, creating a vibrant and eye-catching design. The table is surrounded by a gravel area, giving it a rustic and natural appearance. The table is the main focus of the scene, with the colorful plastic caps adding a touch of creativity and whimsy to the outdoor space.",
+        "done_reason": "stop",
+        "generated_tokens": 78,
+        "latency": 7.616,
+        "error": ""
+    },
+    {
+        "image": "v9_02.jpg",
+        "ground_truth": "raised_object",
+        "status": "success",
+        "description": "The image shows a bicycle leaning against a pole on a sidewalk. The bicycle is black and white, and it is parked next to a trash can. The pole is located on the sidewalk, and the bicycle is positioned close to the trash can, indicating that it is a common spot for people to park their bikes while they run errands or visit nearby establishments.\n\nThere are no other people or objects visible in the image, and the bicycle appears to be parked in a relatively safe and accessible location.",
+        "done_reason": "stop",
+        "generated_tokens": 103,
+        "latency": 7.557,
+        "error": ""
+    },
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned in the center of the scene, with the floor surrounding it. The traffic cone appears to be in a somewhat unusual or unexpected location, possibly as a result of a recent construction or maintenance project.",
+        "done_reason": "stop",
+        "generated_tokens": 61,
+        "latency": 3.292,
+        "error": ""
+    },
+    {
+        "image": "v9_04.jpg",
+        "ground_truth": "raised_object",
+        "status": "success",
+        "description": "The image shows a gray suitcase with wheels and a handle, standing on a sidewalk. The suitcase is positioned next to a metal railing, and there is a bench nearby. A person can be seen in the background, possibly walking by or waiting for someone.",
+        "done_reason": "stop",
+        "generated_tokens": 53,
+        "latency": 6.881,
+        "error": ""
+    },
+    {
+        "image": "v9_05.jpg",
+        "ground_truth": "raised_object",
+        "status": "success",
+        "description": "The image shows a long, winding path that curves around a grassy field. The path is lined with trees and bushes, creating a serene and peaceful atmosphere. There are also a few benches placed along the path, providing a place for people to sit and enjoy the surroundings. The scene is a perfect representation of a relaxing outdoor space, ideal for spending time in nature and unwinding from daily life.",
+        "done_reason": "stop",
+        "generated_tokens": 83,
+        "latency": 7.396,
+        "error": ""
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "status": "success",
+        "description": "The image shows a street scene with a crosswalk in the foreground, where a pedestrian is crossing the street. There are several cars parked or driving along the street, and a building can be seen in the background. The street appears to be empty, with no other people or vehicles visible. The scene captures a moment of everyday life in an urban setting.",
+        "done_reason": "stop",
+        "generated_tokens": 73,
+        "latency": 7.125,
+        "error": ""
+    },
+    {
+        "image": "v9_07.jpg",
+        "ground_truth": "flat_marking",
+        "status": "success",
+        "description": "The image shows a close-up view of a white arrow painted on a gray asphalt road. The arrow is positioned at the center of the image, pointing towards the right side. The road appears to be a gray asphalt surface, and the arrow stands out against the background.",
+        "done_reason": "stop",
+        "generated_tokens": 57,
+        "latency": 7.008,
+        "error": ""
+    },
+    {
+        "image": "v9_08.jpg",
+        "ground_truth": "flat_marking",
+        "status": "success",
+        "description": "The image shows a street with a bike path marked by white lines on the asphalt. There are several bicycles parked along the bike path, indicating that it is a popular spot for cyclists. The scene is captured from a low angle, making the bicycles appear larger and more prominent. The street appears to be empty, with no other vehicles or pedestrians visible in the image.",
+        "done_reason": "stop",
+        "generated_tokens": 75,
+        "latency": 7.26,
+        "error": ""
+    },
+    {
+        "image": "v9_09.jpg",
+        "ground_truth": "flat_marking",
+        "status": "success",
+        "description": "The image shows a street scene with a car driving down the road, surrounded by buildings. There are also two motorcycles parked on the side of the street. The street is lined with trees, and a tall building can be seen in the background. The scene appears to be a typical urban setting with various elements of city life, such as vehicles and pedestrians.",
+        "done_reason": "stop",
+        "generated_tokens": 73,
+        "latency": 7.209,
+        "error": ""
+    },
+    {
+        "image": "v9_10.jpg",
+        "ground_truth": "flat_marking",
+        "status": "success",
+        "description": "The image shows a stop sign on the side of a road. The stop sign is positioned in the foreground, with a building in the background. The road appears to be empty, and the stop sign is clearly visible, indicating that drivers must come to a complete stop before proceeding.",
+        "done_reason": "stop",
+        "generated_tokens": 58,
+        "latency": 7.028,
+        "error": ""
+    },
+    {
+        "image": "v9_11.jpg",
+        "ground_truth": "shadow",
+        "status": "success",
+        "description": "The image shows two people walking on a cobblestone street, with their shadows cast on the ground. The cobblestone street is made of small stones, giving it a unique and charming appearance. The people are walking in opposite directions, creating a sense of movement and energy in the scene. The image captures the essence of a quaint and picturesque setting, with the cobblestone street and the shadows of the people adding depth and character to the scene.",
+        "done_reason": "stop",
+        "generated_tokens": 94,
+        "latency": 7.532,
+        "error": ""
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "status": "success",
+        "description": "The image shows a brick walkway leading to a bridge over a river. The walkway is situated next to a body of water, and a street lamp is visible on the right side of the image. The bridge is surrounded by buildings, and a boat can be seen on the water. The scene is captured from a low angle, giving the viewer a unique perspective of the walkway and the river.",
+        "done_reason": "stop",
+        "generated_tokens": 83,
+        "latency": 7.298,
+        "error": ""
+    },
+    {
+        "image": "v9_13.jpg",
+        "ground_truth": "shadow",
+        "status": "success",
+        "description": "The image shows a person walking on a sidewalk, and their shadow is cast on the ground. The shadow appears to be of a person wearing a coat, and it is located on the left side of the image. The person's shadow is also visible on the right side of the image, creating a visually striking scene.",
+        "done_reason": "stop",
+        "generated_tokens": 66,
+        "latency": 7.159,
+        "error": ""
+    },
+    {
+        "image": "v9_14.jpg",
+        "ground_truth": "shadow",
+        "status": "success",
+        "description": "The image features a green bicycle parked on a sidewalk next to a body of water. The bicycle is positioned near a pole, and it is leaning against the pole, possibly waiting for its owner to return. The scene is set near a waterway, with boats visible in the background, adding to the overall atmosphere of the location.",
+        "done_reason": "stop",
+        "generated_tokens": 68,
+        "latency": 7.299,
+        "error": ""
+    },
+    {
+        "image": "v9_15.jpg",
+        "ground_truth": "shadow",
+        "status": "success",
+        "description": "The image shows a long row of stone pillars lined up in a row, with the sun shining on them. The sunlight creates a shadow on the ground, adding depth and dimension to the scene. The stone pillars are positioned in a way that they cast a shadow on the ground, creating a visually interesting pattern. The image captures the architectural elements of the pillars and the play of light and shadow, showcasing the beauty of the stone structure.",
+        "done_reason": "stop",
+        "generated_tokens": 89,
+        "latency": 8.083,
+        "error": ""
+    },
+    {
+        "image": "v9_16.jpg",
+        "ground_truth": "ground_hazard",
+        "status": "success",
+        "description": "The image shows a puddle of water on a concrete surface. The puddle is surrounded by a trail of water, which appears to be a result of a leak or a spill. The water is flowing from the puddle and creating a path on the concrete. The scene is captured from a low angle, making the puddle and the water trail the main focus of the image.",
+        "done_reason": "stop",
+        "generated_tokens": 79,
+        "latency": 7.909,
+        "error": ""
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "status": "success",
+        "description": "The image shows a muddy road with several potholes and puddles. The potholes are of various sizes and are scattered throughout the road, creating a bumpy and uneven surface. The puddles are located in different areas of the road, some closer to the foreground and others further away. The overall scene conveys a sense of disrepair and neglect, as the road appears to be in poor condition.",
+        "done_reason": "stop",
+        "generated_tokens": 86,
+        "latency": 7.531,
+        "error": ""
+    },
+    {
+        "image": "v9_18.jpg",
+        "ground_truth": "ground_hazard",
+        "status": "success",
+        "description": "The image shows a cracked sidewalk with a large crack running through the middle. The sidewalk is made of concrete and is located next to a grassy area. There are also some plants growing around the sidewalk, adding a touch of nature to the scene.",
+        "done_reason": "stop",
+        "generated_tokens": 52,
+        "latency": 7.336,
+        "error": ""
+    },
+    {
+        "image": "v9_19.jpg",
+        "ground_truth": "ground_hazard",
+        "status": "success",
+        "description": "The image shows a close-up view of a sidewalk made of bricks. The bricks are arranged in a pattern, with some of them broken or missing, creating a sense of fragmentation. The sidewalk appears to be in a state of disrepair, with some bricks missing or broken, and the ground appears to be wet. The image captures the details of the broken bricks and the overall condition of the sidewalk.",
+        "done_reason": "stop",
+        "generated_tokens": 83,
+        "latency": 7.444,
+        "error": ""
+    },
+    {
+        "image": "v9_20.jpg",
+        "ground_truth": "ground_hazard",
+        "status": "success",
+        "description": "The image shows a long, narrow concrete canal or ditch running through a field. The canal is surrounded by grass and trees, creating a picturesque scene. The sky above the canal is cloudy, adding to the overall atmosphere of the image. The canal appears to be the main focus of the scene, with the surrounding landscape providing a sense of depth and scale.\n\nThere are no people visible in the image, and the canal seems to be the central point of interest. The scene is devoid of any human activity, giving it a serene and peaceful ambiance.",
+        "done_reason": "stop",
+        "generated_tokens": 116,
+        "latency": 8.69,
+        "error": ""
+    }
+]

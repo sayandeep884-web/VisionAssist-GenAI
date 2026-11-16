@@ -1,0 +1,6 @@
+configuration,features,images,matched_030,matched_050,recall_030,recall_050,average_best_iou
+all_features,9,20,11,5,0.55,0.25,0.34578015
+geometry_only,6,20,11,2,0.55,0.1,0.32655405
+visual_only,3,20,6,2,0.3,0.1,0.19123094999999998
+no_area_features,6,20,14,3,0.7,0.15,0.3579152
+compact_features,5,20,13,4,0.65,0.2,0.34575259999999997

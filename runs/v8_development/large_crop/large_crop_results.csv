@@ -1,0 +1,4 @@
+image,yolo_class,expected,predicted,status,correct,raw_response,latency,error
+outdoor_23.jpg,skateboard,flat_marking,flat_marking,success,True,2. FLAT MARKING,11.84,
+outdoor_23.jpg,person,raised_object,raised_object,success,True,Raised object,6.207,
+outdoor_02.jpg,airplane,raised_object,raised_object,success,True,Raised object,6.24,

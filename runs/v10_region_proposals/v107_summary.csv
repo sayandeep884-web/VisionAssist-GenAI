@@ -1,0 +1,7 @@
+configuration,images,matched_030,matched_050,recall_030,recall_050,average_best_iou,average_selection_time
+baseline,20,12,6,0.6,0.3,0.3854,0.0397
+reduced_area,20,9,4,0.45,0.2,0.3166,0.0376
+saliency_focused,20,9,4,0.45,0.2,0.298,0.0382
+diversity_focused,20,8,4,0.4,0.2,0.3081,0.0385
+balanced,20,9,5,0.45,0.25,0.3422,0.0381
+no_area,20,0,0,0.0,0.0,0.03,0.0395

@@ -1,0 +1,8 @@
+{
+    "total_images": 20,
+    "matched_images": 3,
+    "proposal_recall_at_iou_030": 0.15,
+    "average_best_iou": 0.1249,
+    "iou_threshold": 0.3,
+    "max_proposals": 20
+}

@@ -1,0 +1,9 @@
+image,ground_truth,prompt_order,first_label,prediction,status,latency,raw_response
+v9_03.jpg,raised_object,original,raised_object,raised_object,success,3.506,RAISED_OBJECT
+v9_03.jpg,raised_object,reversed,ground_hazard,ground_hazard,success,2.859,Ground_hazard
+v9_06.jpg,flat_marking,original,raised_object,raised_object,success,2.936,RAISED_OBJECT
+v9_06.jpg,flat_marking,reversed,ground_hazard,ground_hazard,success,2.857,Ground_hazard
+v9_12.jpg,shadow,original,raised_object,raised_object,success,2.947,RAISED_OBJECT
+v9_12.jpg,shadow,reversed,ground_hazard,ground_hazard,success,2.857,Ground_hazard
+v9_17.jpg,ground_hazard,original,raised_object,raised_object,success,3.243,Raised object
+v9_17.jpg,ground_hazard,reversed,ground_hazard,ground_hazard,success,2.953,Ground_hazard

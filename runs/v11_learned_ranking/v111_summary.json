@@ -1,0 +1,76 @@
+{
+    "images": 20,
+    "proposals": 5048,
+    "features": [
+        "area_ratio",
+        "aspect_ratio",
+        "center_x",
+        "center_y",
+        "width_ratio",
+        "height_ratio",
+        "saliency",
+        "edge_density",
+        "contrast"
+    ],
+    "folds": 5,
+    "results": [
+        {
+            "method": "diversity_baseline",
+            "images": 20,
+            "matched_030": 12,
+            "matched_050": 6,
+            "recall_030": 0.6,
+            "recall_050": 0.3,
+            "average_best_iou": 0.385435,
+            "average_selection_time": 0.18221814499993344
+        },
+        {
+            "method": "random_forest",
+            "images": 20,
+            "matched_030": 11,
+            "matched_050": 5,
+            "recall_030": 0.55,
+            "recall_050": 0.25,
+            "average_best_iou": 0.34579,
+            "average_selection_time": 0.014505785000801552
+        }
+    ],
+    "feature_importance": [
+        {
+            "feature": "area_ratio",
+            "importance": 0.226490373009526
+        },
+        {
+            "feature": "width_ratio",
+            "importance": 0.19551432439389707
+        },
+        {
+            "feature": "height_ratio",
+            "importance": 0.15611159033542807
+        },
+        {
+            "feature": "center_x",
+            "importance": 0.12242655854424296
+        },
+        {
+            "feature": "center_y",
+            "importance": 0.0900309256180887
+        },
+        {
+            "feature": "edge_density",
+            "importance": 0.0630599970625858
+        },
+        {
+            "feature": "saliency",
+            "importance": 0.06138672356894228
+        },
+        {
+            "feature": "contrast",
+            "importance": 0.05605670366757367
+        },
+        {
+            "feature": "aspect_ratio",
+            "importance": 0.028922803799715457
+        }
+    ]
+}

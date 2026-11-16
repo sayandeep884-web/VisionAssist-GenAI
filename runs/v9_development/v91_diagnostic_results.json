@@ -1,0 +1,90 @@
+[
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "prediction": "flat_marking",
+        "correct": false,
+        "status": "success",
+        "physical_type": "flat_marking",
+        "answers": {
+            "raised_object": false,
+            "flat_marking": true,
+            "shadow": false,
+            "ground_hazard": false
+        },
+        "raw_responses": {
+            "raised_object": "!!!NO!!!",
+            "flat_marking": "Yes",
+            "shadow": "No",
+            "ground_hazard": "!!!NO!!!"
+        },
+        "latency": 10.554,
+        "description": ""
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "prediction": "uncertain",
+        "correct": false,
+        "status": "success",
+        "physical_type": "uncertain",
+        "answers": {
+            "raised_object": false,
+            "flat_marking": null,
+            "shadow": false,
+            "ground_hazard": false
+        },
+        "raw_responses": {
+            "raised_object": "!!!NO!!!",
+            "flat_marking": "",
+            "shadow": "NO",
+            "ground_hazard": "!!!NO!!!"
+        },
+        "latency": 9.82,
+        "description": ""
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "prediction": "uncertain",
+        "correct": false,
+        "status": "success",
+        "physical_type": "uncertain",
+        "answers": {
+            "raised_object": false,
+            "flat_marking": true,
+            "shadow": true,
+            "ground_hazard": false
+        },
+        "raw_responses": {
+            "raised_object": "!!!NO!!!",
+            "flat_marking": "Yes",
+            "shadow": "Yes",
+            "ground_hazard": "!!!NO!!!"
+        },
+        "latency": 9.845,
+        "description": ""
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "prediction": "uncertain",
+        "correct": false,
+        "status": "success",
+        "physical_type": "uncertain",
+        "answers": {
+            "raised_object": false,
+            "flat_marking": null,
+            "shadow": null,
+            "ground_hazard": null
+        },
+        "raw_responses": {
+            "raised_object": "NO",
+            "flat_marking": "",
+            "shadow": "",
+            "ground_hazard": ""
+        },
+        "latency": 10.584,
+        "description": ""
+    }
+]

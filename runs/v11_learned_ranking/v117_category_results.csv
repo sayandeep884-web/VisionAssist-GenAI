@@ -1,0 +1,17 @@
+configuration,category,images,matched_030,matched_050,average_best_iou
+union_25_75,flat_marking,5,2,1,0.282042
+union_25_75,ground_hazard,5,5,3,0.5525610000000001
+union_25_75,raised_object,5,3,2,0.40691619999999995
+union_25_75,shadow,5,3,0,0.34115320000000005
+union_50_50,flat_marking,5,1,1,0.2559764
+union_50_50,ground_hazard,5,5,3,0.5525610000000001
+union_50_50,raised_object,5,3,2,0.40691619999999995
+union_50_50,shadow,5,3,0,0.34115320000000005
+union_75_25,flat_marking,5,1,1,0.2851154
+union_75_25,ground_hazard,5,4,3,0.4948736
+union_75_25,raised_object,5,3,2,0.40691619999999995
+union_75_25,shadow,5,3,0,0.3183688
+union_rf,flat_marking,5,1,0,0.2721342
+union_rf,ground_hazard,5,5,2,0.5020162
+union_rf,raised_object,5,4,1,0.36745520000000004
+union_rf,shadow,5,4,0,0.3520136

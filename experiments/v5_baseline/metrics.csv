@@ -1,0 +1,4 @@
+model,definite_instances,TP,FP,TN,FN,abstain_positive,abstain_negative,coverage,precision,effective_recall,F1
+V3,27,0,1,24,2,0,0,1.0,0.0,0.0,
+V4,27,0,0,1,0,2,24,0.037,,0.0,
+V5,27,1,0,3,0,1,22,0.1481,1.0,0.5,0.6667

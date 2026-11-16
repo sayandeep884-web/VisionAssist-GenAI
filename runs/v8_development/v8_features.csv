@@ -1,0 +1,16 @@
+image,object,instance_id,ground_truth,normalized_depth,bottom_ratio,center_overlap,area_ratio,corridor_overlap,bottom_center_inside,v6_prediction,v7_prediction
+outdoor_02.jpg,airplane,1,potential_obstacle,0.05749883487639011,0.208,0.9663,0.0523,0.1863,True,uncertain,uncertain
+outdoor_02.jpg,car,1,not_path_obstacle,0.004077723785233884,0.1512,1.0,0.0102,0.0,False,uncertain,not_path_obstacle
+outdoor_02.jpg,person,1,uncertain,0.057194657731387086,0.1875,0.0,0.0069,0.2388,True,uncertain,uncertain
+outdoor_02.jpg,person,2,uncertain,0.02949764467599638,0.1856,0.0,0.0062,0.1892,True,uncertain,uncertain
+outdoor_04.jpg,car,1,not_path_obstacle,0.26088939960699853,0.3722,0.0,0.0291,0.0,False,uncertain,not_path_obstacle
+outdoor_04.jpg,car,2,not_path_obstacle,0.030011886361717276,0.2078,1.0,0.0012,0.0,False,uncertain,not_path_obstacle
+outdoor_04.jpg,person,1,potential_obstacle,0.09279061063807778,0.2866,1.0,0.0041,0.5875,True,uncertain,uncertain
+outdoor_04.jpg,person,2,uncertain,0.1371733869025856,0.294,1.0,0.0038,0.3331,True,uncertain,uncertain
+outdoor_23.jpg,person,1,potential_obstacle,0.18754444473521995,0.4005,1.0,0.0278,0.5339,True,uncertain,uncertain
+outdoor_23.jpg,skateboard,1,not_path_obstacle,0.5102055143272736,0.6703,0.1154,0.07,0.9793,True,uncertain,uncertain
+outdoor_27.jpg,bicycle,1,not_path_obstacle,0.8055122272326166,0.8458,0.0,0.1443,0.0316,False,potential_obstacle,not_path_obstacle
+outdoor_27.jpg,person,1,uncertain,0.0,0.141,1.0,0.0056,0.3207,True,uncertain,uncertain
+outdoor_27.jpg,person,2,uncertain,0.0,0.1083,1.0,0.0038,0.1683,True,uncertain,uncertain
+outdoor_27.jpg,potted plant,1,not_path_obstacle,0.4416966479573831,0.4663,0.0,0.0301,0.0,False,uncertain,not_path_obstacle
+outdoor_27.jpg,potted plant,2,not_path_obstacle,0.5053907937772154,0.4125,0.0,0.0324,0.0,False,uncertain,not_path_obstacle

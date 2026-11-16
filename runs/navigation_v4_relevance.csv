@@ -1,0 +1,8 @@
+image,object,manual_label,v3_prediction,v4_prediction,reason,match_status
+000000255718.jpg,fire hydrant,potential_obstacle,candidate,potential_obstacle,Hydrant described near pedestrian surface,matched
+000000533206.jpg,sandwich,not_path_obstacle,candidate,not_path_obstacle,Context suggests object is on furniture,matched
+000000533206.jpg,knife,not_path_obstacle,candidate,not_path_obstacle,Context suggests object is on furniture,matched
+000000092177.jpg,cake,not_path_obstacle,candidate,not_path_obstacle,Context suggests object is on furniture,matched
+000000517687.jpg,cell phone,not_path_obstacle,not_evaluated,uncertain,Detection match unavailable,ambiguous
+000000230008.jpg,motorcycle,uncertain,candidate,uncertain,Walking-path intersection not established,matched
+000000156372.jpg,chair,uncertain,candidate,uncertain,Walking-path intersection not established,matched

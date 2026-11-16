@@ -1,0 +1,32 @@
+{
+    "total_images": 20,
+    "matched_at_030": 19,
+    "matched_at_050": 12,
+    "recall_at_030": 0.95,
+    "recall_at_050": 0.6,
+    "average_best_iou": 0.528,
+    "average_proposals": 100.0,
+    "average_latency": 0.0534,
+    "category_results": {
+        "flat_marking": {
+            "images": 5,
+            "matched_030": 5,
+            "matched_050": 4
+        },
+        "ground_hazard": {
+            "images": 5,
+            "matched_030": 5,
+            "matched_050": 4
+        },
+        "raised_object": {
+            "images": 5,
+            "matched_030": 4,
+            "matched_050": 2
+        },
+        "shadow": {
+            "images": 5,
+            "matched_030": 5,
+            "matched_050": 2
+        }
+    }
+}

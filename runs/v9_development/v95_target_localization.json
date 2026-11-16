@@ -1,0 +1,90 @@
+[
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "configuration": "original",
+        "prompt": "What is the main visible feature on the ground in this image? Describe it briefly.",
+        "status": "success",
+        "description": "urn",
+        "done_reason": "stop",
+        "generated_tokens": 2,
+        "latency": 3.07
+    },
+    {
+        "image": "v9_03.jpg",
+        "ground_truth": "raised_object",
+        "configuration": "outlined",
+        "prompt": "What is inside the green rectangle? Describe the highlighted feature briefly.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "generated_tokens": 1,
+        "latency": 6.255
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "configuration": "original",
+        "prompt": "What is the main visible feature on the ground in this image? Describe it briefly.",
+        "status": "success",
+        "description": "The main visible feature on the ground in this image is a crosswalk, with white lines marking the crosswalk area.",
+        "done_reason": "stop",
+        "generated_tokens": 26,
+        "latency": 2.775
+    },
+    {
+        "image": "v9_06.jpg",
+        "ground_truth": "flat_marking",
+        "configuration": "outlined",
+        "prompt": "What is inside the green rectangle? Describe the highlighted feature briefly.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "generated_tokens": 1,
+        "latency": 6.209
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "configuration": "original",
+        "prompt": "What is the main visible feature on the ground in this image? Describe it briefly.",
+        "status": "success",
+        "description": "urns on the sidewalk",
+        "done_reason": "stop",
+        "generated_tokens": 6,
+        "latency": 2.52
+    },
+    {
+        "image": "v9_12.jpg",
+        "ground_truth": "shadow",
+        "configuration": "outlined",
+        "prompt": "What is inside the green rectangle? Describe the highlighted feature briefly.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "generated_tokens": 1,
+        "latency": 6.256
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "configuration": "original",
+        "prompt": "What is the main visible feature on the ground in this image? Describe it briefly.",
+        "status": "success",
+        "description": "The main visible feature on the ground in this image is a puddle of water, which is surrounded by several large holes.",
+        "done_reason": "stop",
+        "generated_tokens": 26,
+        "latency": 2.962
+    },
+    {
+        "image": "v9_17.jpg",
+        "ground_truth": "ground_hazard",
+        "configuration": "outlined",
+        "prompt": "What is inside the green rectangle? Describe the highlighted feature briefly.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "generated_tokens": 1,
+        "latency": 6.358
+    }
+]

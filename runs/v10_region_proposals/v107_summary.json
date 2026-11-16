@@ -1,0 +1,252 @@
+{
+    "total_images": 20,
+    "top_k": 5,
+    "weight_configurations": {
+        "baseline": [
+            0.45,
+            0.35,
+            0.2
+        ],
+        "reduced_area": [
+            0.2,
+            0.4,
+            0.4
+        ],
+        "saliency_focused": [
+            0.1,
+            0.6,
+            0.3
+        ],
+        "diversity_focused": [
+            0.1,
+            0.2,
+            0.7
+        ],
+        "balanced": [
+            0.33,
+            0.34,
+            0.33
+        ],
+        "no_area": [
+            0.0,
+            0.5,
+            0.5
+        ]
+    },
+    "overall_results": [
+        {
+            "configuration": "baseline",
+            "images": 20,
+            "matched_030": 12,
+            "matched_050": 6,
+            "recall_030": 0.6,
+            "recall_050": 0.3,
+            "average_best_iou": 0.3854,
+            "average_selection_time": 0.0397
+        },
+        {
+            "configuration": "reduced_area",
+            "images": 20,
+            "matched_030": 9,
+            "matched_050": 4,
+            "recall_030": 0.45,
+            "recall_050": 0.2,
+            "average_best_iou": 0.3166,
+            "average_selection_time": 0.0376
+        },
+        {
+            "configuration": "saliency_focused",
+            "images": 20,
+            "matched_030": 9,
+            "matched_050": 4,
+            "recall_030": 0.45,
+            "recall_050": 0.2,
+            "average_best_iou": 0.298,
+            "average_selection_time": 0.0382
+        },
+        {
+            "configuration": "diversity_focused",
+            "images": 20,
+            "matched_030": 8,
+            "matched_050": 4,
+            "recall_030": 0.4,
+            "recall_050": 0.2,
+            "average_best_iou": 0.3081,
+            "average_selection_time": 0.0385
+        },
+        {
+            "configuration": "balanced",
+            "images": 20,
+            "matched_030": 9,
+            "matched_050": 5,
+            "recall_030": 0.45,
+            "recall_050": 0.25,
+            "average_best_iou": 0.3422,
+            "average_selection_time": 0.0381
+        },
+        {
+            "configuration": "no_area",
+            "images": 20,
+            "matched_030": 0,
+            "matched_050": 0,
+            "recall_030": 0.0,
+            "recall_050": 0.0,
+            "average_best_iou": 0.03,
+            "average_selection_time": 0.0395
+        }
+    ],
+    "category_results": {
+        "flat_marking": {
+            "baseline": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.282
+            },
+            "reduced_area": {
+                "images": 5,
+                "matched_030": 1,
+                "matched_050": 1,
+                "average_best_iou": 0.2484
+            },
+            "saliency_focused": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.2865
+            },
+            "diversity_focused": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.2832
+            },
+            "balanced": {
+                "images": 5,
+                "matched_030": 1,
+                "matched_050": 1,
+                "average_best_iou": 0.2521
+            },
+            "no_area": {
+                "images": 5,
+                "matched_030": 0,
+                "matched_050": 0,
+                "average_best_iou": 0.0255
+            }
+        },
+        "ground_hazard": {
+            "baseline": {
+                "images": 5,
+                "matched_030": 5,
+                "matched_050": 3,
+                "average_best_iou": 0.5526
+            },
+            "reduced_area": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 1,
+                "average_best_iou": 0.4112
+            },
+            "saliency_focused": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.3246
+            },
+            "diversity_focused": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.3671
+            },
+            "balanced": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.4449
+            },
+            "no_area": {
+                "images": 5,
+                "matched_030": 0,
+                "matched_050": 0,
+                "average_best_iou": 0.0417
+            }
+        },
+        "raised_object": {
+            "baseline": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.4069
+            },
+            "reduced_area": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.3845
+            },
+            "saliency_focused": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.3845
+            },
+            "diversity_focused": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.3845
+            },
+            "balanced": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.4069
+            },
+            "no_area": {
+                "images": 5,
+                "matched_030": 0,
+                "matched_050": 0,
+                "average_best_iou": 0.0414
+            }
+        },
+        "shadow": {
+            "baseline": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 0,
+                "average_best_iou": 0.3002
+            },
+            "reduced_area": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 0,
+                "average_best_iou": 0.2225
+            },
+            "saliency_focused": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 0,
+                "average_best_iou": 0.1963
+            },
+            "diversity_focused": {
+                "images": 5,
+                "matched_030": 1,
+                "matched_050": 0,
+                "average_best_iou": 0.1975
+            },
+            "balanced": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 0,
+                "average_best_iou": 0.2649
+            },
+            "no_area": {
+                "images": 5,
+                "matched_030": 0,
+                "matched_050": 0,
+                "average_best_iou": 0.0115
+            }
+        }
+    }
+}

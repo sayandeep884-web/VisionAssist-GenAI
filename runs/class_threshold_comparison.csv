@@ -1,0 +1,163 @@
+experiment,class_id,class_name,threshold,TP,FP,FN,precision,recall,F1
+baseline_0.50,0,person,0.5,118,11,107,0.9147,0.5244,0.6667
+baseline_0.50,1,bicycle,0.5,1,0,1,1.0,0.5,0.6667
+baseline_0.50,2,car,0.5,12,1,20,0.9231,0.375,0.5333
+baseline_0.50,3,motorcycle,0.5,1,0,1,1.0,0.5,0.6667
+baseline_0.50,4,airplane,0.5,2,0,0,1.0,1.0,1.0
+baseline_0.50,5,bus,0.5,5,0,1,1.0,0.8333,0.9091
+baseline_0.50,6,train,0.5,2,0,2,1.0,0.5,0.6667
+baseline_0.50,7,truck,0.5,3,1,5,0.75,0.375,0.5
+baseline_0.50,8,boat,0.5,1,0,3,1.0,0.25,0.4
+baseline_0.50,9,traffic light,0.5,3,1,7,0.75,0.3,0.4286
+baseline_0.50,10,fire hydrant,0.5,3,0,0,1.0,1.0,1.0
+baseline_0.50,11,stop sign,0.5,0,0,2,0,0.0,0
+baseline_0.50,12,parking meter,0.5,0,0,0,0,0,0
+baseline_0.50,13,bench,0.5,0,0,11,0,0.0,0
+baseline_0.50,14,bird,0.5,0,0,1,0,0.0,0
+baseline_0.50,15,cat,0.5,0,0,2,0,0.0,0
+baseline_0.50,16,dog,0.5,1,0,4,1.0,0.2,0.3333
+baseline_0.50,17,horse,0.5,1,0,0,1.0,1.0,1.0
+baseline_0.50,18,sheep,0.5,17,1,22,0.9444,0.4359,0.5965
+baseline_0.50,19,cow,0.5,7,0,2,1.0,0.7778,0.875
+baseline_0.50,20,elephant,0.5,0,0,0,0,0,0
+baseline_0.50,21,bear,0.5,0,0,0,0,0,0
+baseline_0.50,22,zebra,0.5,6,1,7,0.8571,0.4615,0.6
+baseline_0.50,23,giraffe,0.5,1,1,2,0.5,0.3333,0.4
+baseline_0.50,24,backpack,0.5,2,0,10,1.0,0.1667,0.2857
+baseline_0.50,25,umbrella,0.5,3,2,3,0.6,0.5,0.5455
+baseline_0.50,26,handbag,0.5,1,0,8,1.0,0.1111,0.2
+baseline_0.50,27,tie,0.5,1,0,2,1.0,0.3333,0.5
+baseline_0.50,28,suitcase,0.5,6,0,15,1.0,0.2857,0.4444
+baseline_0.50,29,frisbee,0.5,1,0,1,1.0,0.5,0.6667
+baseline_0.50,30,skis,0.5,3,0,5,1.0,0.375,0.5455
+baseline_0.50,31,snowboard,0.5,2,0,0,1.0,1.0,1.0
+baseline_0.50,32,sports ball,0.5,1,0,2,1.0,0.3333,0.5
+baseline_0.50,33,kite,0.5,1,0,0,1.0,1.0,1.0
+baseline_0.50,34,baseball bat,0.5,0,0,1,0,0.0,0
+baseline_0.50,35,baseball glove,0.5,0,0,1,0,0.0,0
+baseline_0.50,36,skateboard,0.5,3,0,6,1.0,0.3333,0.5
+baseline_0.50,37,surfboard,0.5,3,0,4,1.0,0.4286,0.6
+baseline_0.50,38,tennis racket,0.5,1,0,3,1.0,0.25,0.4
+baseline_0.50,39,bottle,0.5,3,0,8,1.0,0.2727,0.4286
+baseline_0.50,40,wine glass,0.5,4,0,1,1.0,0.8,0.8889
+baseline_0.50,41,cup,0.5,3,3,6,0.5,0.3333,0.4
+baseline_0.50,42,fork,0.5,2,0,5,1.0,0.2857,0.4444
+baseline_0.50,43,knife,0.5,1,0,4,1.0,0.2,0.3333
+baseline_0.50,44,spoon,0.5,0,0,1,0,0.0,0
+baseline_0.50,45,bowl,0.5,5,2,6,0.7143,0.4545,0.5556
+baseline_0.50,46,banana,0.5,1,0,0,1.0,1.0,1.0
+baseline_0.50,47,apple,0.5,0,1,8,0.0,0.0,0
+baseline_0.50,48,sandwich,0.5,1,0,0,1.0,1.0,1.0
+baseline_0.50,49,orange,0.5,0,1,11,0.0,0.0,0
+baseline_0.50,50,broccoli,0.5,0,1,2,0.0,0.0,0
+baseline_0.50,51,carrot,0.5,1,3,12,0.25,0.0769,0.1176
+baseline_0.50,52,hot dog,0.5,4,0,10,1.0,0.2857,0.4444
+baseline_0.50,53,pizza,0.5,0,0,0,0,0,0
+baseline_0.50,54,donut,0.5,1,0,0,1.0,1.0,1.0
+baseline_0.50,55,cake,0.5,3,0,4,1.0,0.4286,0.6
+baseline_0.50,56,chair,0.5,8,2,38,0.8,0.1739,0.2857
+baseline_0.50,57,couch,0.5,3,0,6,1.0,0.3333,0.5
+baseline_0.50,58,potted plant,0.5,0,1,0,0.0,0,0
+baseline_0.50,59,bed,0.5,2,0,2,1.0,0.5,0.6667
+baseline_0.50,60,dining table,0.5,2,3,4,0.4,0.3333,0.3636
+baseline_0.50,61,toilet,0.5,3,1,3,0.75,0.5,0.6
+baseline_0.50,62,tv,0.5,5,1,2,0.8333,0.7143,0.7692
+baseline_0.50,63,laptop,0.5,2,2,2,0.5,0.5,0.5
+baseline_0.50,64,mouse,0.5,2,0,0,1.0,1.0,1.0
+baseline_0.50,65,remote,0.5,0,0,9,0,0.0,0
+baseline_0.50,66,keyboard,0.5,2,0,2,1.0,0.5,0.6667
+baseline_0.50,67,cell phone,0.5,3,0,6,1.0,0.3333,0.5
+baseline_0.50,68,microwave,0.5,0,0,0,0,0,0
+baseline_0.50,69,oven,0.5,0,0,1,0,0.0,0
+baseline_0.50,70,toaster,0.5,0,0,0,0,0,0
+baseline_0.50,71,sink,0.5,2,0,3,1.0,0.4,0.5714
+baseline_0.50,72,refrigerator,0.5,1,0,0,1.0,1.0,1.0
+baseline_0.50,73,book,0.5,0,0,7,0,0.0,0
+baseline_0.50,74,clock,0.5,1,1,1,0.5,0.5,0.5
+baseline_0.50,75,vase,0.5,0,0,2,0,0.0,0
+baseline_0.50,76,scissors,0.5,0,0,0,0,0,0
+baseline_0.50,77,teddy bear,0.5,1,1,3,0.5,0.25,0.3333
+baseline_0.50,78,hair drier,0.5,0,0,0,0,0,0
+baseline_0.50,79,toothbrush,0.5,0,0,0,0,0,0
+baseline_0.50,ALL,ALL_CLASSES,0.5,278,42,430,0.8688,0.3927,0.5409
+class_specific,0,person,0.35,136,29,89,0.8242,0.6044,0.6974
+class_specific,1,bicycle,0.5,1,0,1,1.0,0.5,0.6667
+class_specific,2,car,0.5,12,1,20,0.9231,0.375,0.5333
+class_specific,3,motorcycle,0.5,1,0,1,1.0,0.5,0.6667
+class_specific,4,airplane,0.5,2,0,0,1.0,1.0,1.0
+class_specific,5,bus,0.5,5,0,1,1.0,0.8333,0.9091
+class_specific,6,train,0.5,2,0,2,1.0,0.5,0.6667
+class_specific,7,truck,0.5,3,1,5,0.75,0.375,0.5
+class_specific,8,boat,0.5,1,0,3,1.0,0.25,0.4
+class_specific,9,traffic light,0.5,3,1,7,0.75,0.3,0.4286
+class_specific,10,fire hydrant,0.5,3,0,0,1.0,1.0,1.0
+class_specific,11,stop sign,0.5,0,0,2,0,0.0,0
+class_specific,12,parking meter,0.5,0,0,0,0,0,0
+class_specific,13,bench,0.5,0,0,11,0,0.0,0
+class_specific,14,bird,0.5,0,0,1,0,0.0,0
+class_specific,15,cat,0.5,0,0,2,0,0.0,0
+class_specific,16,dog,0.5,1,0,4,1.0,0.2,0.3333
+class_specific,17,horse,0.5,1,0,0,1.0,1.0,1.0
+class_specific,18,sheep,0.5,17,1,22,0.9444,0.4359,0.5965
+class_specific,19,cow,0.5,7,0,2,1.0,0.7778,0.875
+class_specific,20,elephant,0.5,0,0,0,0,0,0
+class_specific,21,bear,0.5,0,0,0,0,0,0
+class_specific,22,zebra,0.5,6,1,7,0.8571,0.4615,0.6
+class_specific,23,giraffe,0.5,1,1,2,0.5,0.3333,0.4
+class_specific,24,backpack,0.3,4,2,8,0.6667,0.3333,0.4444
+class_specific,25,umbrella,0.5,3,2,3,0.6,0.5,0.5455
+class_specific,26,handbag,0.5,1,0,8,1.0,0.1111,0.2
+class_specific,27,tie,0.5,1,0,2,1.0,0.3333,0.5
+class_specific,28,suitcase,0.3,9,2,12,0.8182,0.4286,0.5625
+class_specific,29,frisbee,0.5,1,0,1,1.0,0.5,0.6667
+class_specific,30,skis,0.5,3,0,5,1.0,0.375,0.5455
+class_specific,31,snowboard,0.5,2,0,0,1.0,1.0,1.0
+class_specific,32,sports ball,0.5,1,0,2,1.0,0.3333,0.5
+class_specific,33,kite,0.5,1,0,0,1.0,1.0,1.0
+class_specific,34,baseball bat,0.5,0,0,1,0,0.0,0
+class_specific,35,baseball glove,0.5,0,0,1,0,0.0,0
+class_specific,36,skateboard,0.5,3,0,6,1.0,0.3333,0.5
+class_specific,37,surfboard,0.5,3,0,4,1.0,0.4286,0.6
+class_specific,38,tennis racket,0.5,1,0,3,1.0,0.25,0.4
+class_specific,39,bottle,0.3,4,1,7,0.8,0.3636,0.5
+class_specific,40,wine glass,0.5,4,0,1,1.0,0.8,0.8889
+class_specific,41,cup,0.5,3,3,6,0.5,0.3333,0.4
+class_specific,42,fork,0.5,2,0,5,1.0,0.2857,0.4444
+class_specific,43,knife,0.5,1,0,4,1.0,0.2,0.3333
+class_specific,44,spoon,0.5,0,0,1,0,0.0,0
+class_specific,45,bowl,0.5,5,2,6,0.7143,0.4545,0.5556
+class_specific,46,banana,0.5,1,0,0,1.0,1.0,1.0
+class_specific,47,apple,0.5,0,1,8,0.0,0.0,0
+class_specific,48,sandwich,0.5,1,0,0,1.0,1.0,1.0
+class_specific,49,orange,0.5,0,1,11,0.0,0.0,0
+class_specific,50,broccoli,0.5,0,1,2,0.0,0.0,0
+class_specific,51,carrot,0.5,1,3,12,0.25,0.0769,0.1176
+class_specific,52,hot dog,0.5,4,0,10,1.0,0.2857,0.4444
+class_specific,53,pizza,0.5,0,0,0,0,0,0
+class_specific,54,donut,0.5,1,0,0,1.0,1.0,1.0
+class_specific,55,cake,0.5,3,0,4,1.0,0.4286,0.6
+class_specific,56,chair,0.25,11,7,35,0.6111,0.2391,0.3438
+class_specific,57,couch,0.3,5,0,4,1.0,0.5556,0.7143
+class_specific,58,potted plant,0.5,0,1,0,0.0,0,0
+class_specific,59,bed,0.5,2,0,2,1.0,0.5,0.6667
+class_specific,60,dining table,0.5,2,3,4,0.4,0.3333,0.3636
+class_specific,61,toilet,0.5,3,1,3,0.75,0.5,0.6
+class_specific,62,tv,0.5,5,1,2,0.8333,0.7143,0.7692
+class_specific,63,laptop,0.5,2,2,2,0.5,0.5,0.5
+class_specific,64,mouse,0.5,2,0,0,1.0,1.0,1.0
+class_specific,65,remote,0.5,0,0,9,0,0.0,0
+class_specific,66,keyboard,0.5,2,0,2,1.0,0.5,0.6667
+class_specific,67,cell phone,0.5,3,0,6,1.0,0.3333,0.5
+class_specific,68,microwave,0.5,0,0,0,0,0,0
+class_specific,69,oven,0.5,0,0,1,0,0.0,0
+class_specific,70,toaster,0.5,0,0,0,0,0,0
+class_specific,71,sink,0.5,2,0,3,1.0,0.4,0.5714
+class_specific,72,refrigerator,0.5,1,0,0,1.0,1.0,1.0
+class_specific,73,book,0.5,0,0,7,0,0.0,0
+class_specific,74,clock,0.5,1,1,1,0.5,0.5,0.5
+class_specific,75,vase,0.5,0,0,2,0,0.0,0
+class_specific,76,scissors,0.5,0,0,0,0,0,0
+class_specific,77,teddy bear,0.5,1,1,3,0.5,0.25,0.3333
+class_specific,78,hair drier,0.5,0,0,0,0,0,0
+class_specific,79,toothbrush,0.5,0,0,0,0,0,0
+class_specific,ALL,ALL_CLASSES,mixed,307,70,401,0.8143,0.4336,0.5659

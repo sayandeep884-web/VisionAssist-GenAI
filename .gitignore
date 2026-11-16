@@ -11,3 +11,45 @@ computer_vision/models/
 midas_depth_result.jpg
 test_image*.jpg
 camera_frame.jpg
+
+# Virtual environments and Python cache
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Downloaded COCO images
+datasets/coco_eval/images/
+datasets/coco_eval/labels/val.cache
+
+# Large archives
+*.zip
+
+# Generated experiment images
+runs/**/*.jpg
+runs/**/*.jpeg
+runs/**/*.png
+runs/**/*.webp
+
+# Generated model files
+*.pt
+*.pth
+*.onnx
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local experimental image datasets
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/**/*.webp
+
+# Generated visualizations
+runs/**/*.jpg
+runs/**/*.jpeg
+runs/**/*.png
+runs/**/*.webp
+
+# Large experiment archives
+*.zip

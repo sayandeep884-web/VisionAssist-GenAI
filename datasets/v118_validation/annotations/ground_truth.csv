@@ -1,0 +1,5 @@
+image,label,x1,y1,x2,y2
+v118_001.jpg,ground_hazard,135,383,257,498
+v118_002.jpg,raised_object,350,244,530,627
+v118_003.jpg,flat_marking,1023,453,1494,598
+v118_004.jpg,shadow,290,50,958,729

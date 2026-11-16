@@ -1,0 +1,8 @@
+﻿image,object,scene_category,relevance_label
+000000255718.jpg,fire hydrant,outdoor_pavement,potential_obstacle
+000000533206.jpg,sandwich,tabletop,not_path_obstacle
+000000533206.jpg,knife,tabletop,not_path_obstacle
+000000092177.jpg,cake,closeup,not_path_obstacle
+000000517687.jpg,cell phone,tabletop,not_path_obstacle
+000000230008.jpg,motorcycle,roadside,uncertain
+000000156372.jpg,chair,boat_deck,uncertain

@@ -1,0 +1,41 @@
+{
+    "total_images": 20,
+    "improved_images": 10,
+    "worse_images": 10,
+    "unchanged_images": 0,
+    "recovered_030": 3,
+    "lost_030": 1,
+    "recovered_050": 1,
+    "lost_050": 4,
+    "average_iou_difference": -0.02750500000000001,
+    "category_results": {
+        "flat_marking": {
+            "images": 5,
+            "baseline_average_iou": 0.28204,
+            "no_area_average_iou": 0.23935,
+            "recovered_030": 0,
+            "lost_030": 1
+        },
+        "ground_hazard": {
+            "images": 5,
+            "baseline_average_iou": 0.55256,
+            "no_area_average_iou": 0.5047032,
+            "recovered_030": 0,
+            "lost_030": 0
+        },
+        "raised_object": {
+            "images": 5,
+            "baseline_average_iou": 0.40692000000000006,
+            "no_area_average_iou": 0.33559400000000006,
+            "recovered_030": 1,
+            "lost_030": 0
+        },
+        "shadow": {
+            "images": 5,
+            "baseline_average_iou": 0.30022000000000004,
+            "no_area_average_iou": 0.3520136,
+            "recovered_030": 2,
+            "lost_030": 0
+        }
+    }
+}

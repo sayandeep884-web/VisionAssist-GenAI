@@ -1,0 +1,43 @@
+{
+    "total_images": 20,
+    "thresholds": {
+        "0.3": {
+            "matched": 12,
+            "top5_ranking_failure": 5,
+            "generation_failure": 1,
+            "shortlist_failure": 2
+        },
+        "0.5": {
+            "matched": 6,
+            "generation_failure": 8,
+            "shortlist_failure": 4,
+            "top5_ranking_failure": 2
+        }
+    },
+    "category_results": {
+        "flat_marking": {
+            "images": 5,
+            "pool_recall_030": 5,
+            "top20_recall_030": 3,
+            "top5_recall_030": 2
+        },
+        "ground_hazard": {
+            "images": 5,
+            "pool_recall_030": 5,
+            "top20_recall_030": 5,
+            "top5_recall_030": 5
+        },
+        "raised_object": {
+            "images": 5,
+            "pool_recall_030": 4,
+            "top20_recall_030": 4,
+            "top5_recall_030": 3
+        },
+        "shadow": {
+            "images": 5,
+            "pool_recall_030": 5,
+            "top20_recall_030": 5,
+            "top5_recall_030": 2
+        }
+    }
+}

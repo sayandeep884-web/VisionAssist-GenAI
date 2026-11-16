@@ -1,0 +1,88 @@
+{
+    "total_images": 20,
+    "top_k": 5,
+    "methods": [
+        "top20_diversity",
+        "fullpool_diversity"
+    ],
+    "overall_results": [
+        {
+            "method": "top20_diversity",
+            "images": 20,
+            "matched_030": 12,
+            "matched_050": 6,
+            "recall_030": 0.6,
+            "recall_050": 0.3,
+            "average_best_iou": 0.3854,
+            "average_selection_time": 0.0517
+        },
+        {
+            "method": "fullpool_diversity",
+            "images": 20,
+            "matched_030": 12,
+            "matched_050": 6,
+            "recall_030": 0.6,
+            "recall_050": 0.3,
+            "average_best_iou": 0.3854,
+            "average_selection_time": 0.1731
+        }
+    ],
+    "category_results": {
+        "flat_marking": {
+            "top20_diversity": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.282
+            },
+            "fullpool_diversity": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 1,
+                "average_best_iou": 0.282
+            }
+        },
+        "ground_hazard": {
+            "top20_diversity": {
+                "images": 5,
+                "matched_030": 5,
+                "matched_050": 3,
+                "average_best_iou": 0.5526
+            },
+            "fullpool_diversity": {
+                "images": 5,
+                "matched_030": 5,
+                "matched_050": 3,
+                "average_best_iou": 0.5526
+            }
+        },
+        "raised_object": {
+            "top20_diversity": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.4069
+            },
+            "fullpool_diversity": {
+                "images": 5,
+                "matched_030": 3,
+                "matched_050": 2,
+                "average_best_iou": 0.4069
+            }
+        },
+        "shadow": {
+            "top20_diversity": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 0,
+                "average_best_iou": 0.3002
+            },
+            "fullpool_diversity": {
+                "images": 5,
+                "matched_030": 2,
+                "matched_050": 0,
+                "average_best_iou": 0.3002
+            }
+        }
+    }
+}

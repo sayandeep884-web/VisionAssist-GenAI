@@ -1,0 +1,50 @@
+[
+    {
+        "test": "A_original_simple",
+        "image": "datasets\\v9_development\\images\\v9_03.jpg",
+        "prompt": "What is shown in this image? Describe the main object.",
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned in the center of the scene, with the tiled floor surrounding it. The traffic cone appears to be in a somewhat unstable position, as it is not standing upright.",
+        "done_reason": "stop",
+        "prompt_tokens": 749,
+        "generated_tokens": 56,
+        "latency": 3.538,
+        "error": ""
+    },
+    {
+        "test": "B_outlined_simple",
+        "image": "runs\\v9_development\\v95_outlined_images\\v9_03_outlined.jpg",
+        "prompt": "What is shown in this image? Describe the main object.",
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned in the center of the frame, with the background being a white wall. The traffic cone appears to be in a room, possibly a hallway or a storage area.",
+        "done_reason": "stop",
+        "prompt_tokens": 749,
+        "generated_tokens": 55,
+        "latency": 3.265,
+        "error": ""
+    },
+    {
+        "test": "C_original_rectangle_prompt",
+        "image": "datasets\\v9_development\\images\\v9_03.jpg",
+        "prompt": "What is inside the green rectangle? Describe the highlighted feature briefly.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "prompt_tokens": 750,
+        "generated_tokens": 1,
+        "latency": 2.366,
+        "error": ""
+    },
+    {
+        "test": "D_outlined_rectangle_prompt",
+        "image": "runs\\v9_development\\v95_outlined_images\\v9_03_outlined.jpg",
+        "prompt": "What is inside the green rectangle? Describe the highlighted feature briefly.",
+        "status": "empty_response",
+        "description": "",
+        "done_reason": "stop",
+        "prompt_tokens": 750,
+        "generated_tokens": 1,
+        "latency": 2.475,
+        "error": ""
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "test": "A_original_default",
+        "image": "datasets\\v9_development\\images\\v9_03.jpg",
+        "custom_settings": false,
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned in the center of the scene, with its bright colors contrasting against the red tiles. The floor appears to be made of tiles, which are likely used for flooring in the area. The traffic cone is not in use, as it is not attached to any structure or object.",
+        "done_reason": "stop",
+        "prompt_tokens": 749,
+        "generated_tokens": 78,
+        "latency": 3.786
+    },
+    {
+        "test": "B_original_custom",
+        "image": "datasets\\v9_development\\images\\v9_03.jpg",
+        "custom_settings": true,
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned on the right side of the frame, with its base resting on the floor. The traffic cone appears to be in good condition and is not tilted or damaged.",
+        "done_reason": "stop",
+        "prompt_tokens": 749,
+        "generated_tokens": 54,
+        "latency": 3.045
+    },
+    {
+        "test": "C_tight_default",
+        "image": "runs\\v9_development\\v92_crops\\v9_03_tight_crop.jpg",
+        "custom_settings": false,
+        "status": "success",
+        "description": "The image features a large, red and white traffic cone sitting on a tiled floor. The cone is positioned on the left side of the frame, with its top facing towards the right. The cone is not attached to any other objects, and it appears to be the main focus of the image.",
+        "done_reason": "stop",
+        "prompt_tokens": 749,
+        "generated_tokens": 62,
+        "latency": 3.226
+    },
+    {
+        "test": "D_padded_default",
+        "image": "runs\\v9_development\\v92_crops\\v9_03_padded_crop.jpg",
+        "custom_settings": false,
+        "status": "success",
+        "description": "The image shows a red and white traffic cone sitting on a tiled floor. The cone is positioned in the center of the scene, with its bright colors contrasting against the red tiles. The floor appears to be made of tiles, which are likely used for the flooring in a commercial or public space.",
+        "done_reason": "stop",
+        "prompt_tokens": 749,
+        "generated_tokens": 63,
+        "latency": 3.241
+    }
+]

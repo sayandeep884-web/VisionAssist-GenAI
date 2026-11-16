@@ -1,0 +1,101 @@
+image,detection_count,v1_direction,v2_direction,v1_urgency,v2_urgency,v1_closest_object,v2_closest_object,left_count,center_count,right_count,v1_reason,v2_reason
+000000005529.jpg,1,stop,stop,medium,high,person,person,0,1,0,person detected ahead,obstacle detected ahead - side paths not verified
+000000021167.jpg,3,left,stop,high,high,person,person,1,0,1,person detected on the right,obstacles detected on both sides
+000000022705.jpg,4,stop,stop,medium,high,person,person,1,1,0,person detected ahead,obstacles detected ahead and on the left
+000000025228.jpg,2,stop,stop,medium,high,surfboard,person,0,1,0,surfboard detected ahead,obstacle detected ahead - side paths not verified
+000000027620.jpg,4,left,stop,medium,high,chair,chair,0,0,1,chair detected on the right,obstacle detected on the right - path not verified
+000000027768.jpg,1,stop,stop,medium,high,bus,bus,0,1,0,bus detected ahead,obstacle detected ahead - side paths not verified
+000000039405.jpg,2,right,stop,medium,high,chair,chair,1,1,0,chair detected on the left,obstacles detected ahead and on the left
+000000041990.jpg,3,left,stop,medium,high,person,person,1,1,1,person detected on the right,obstacles detected across all regions
+000000051738.jpg,1,stop,stop,high,high,bed,,0,0,0,bed detected ahead,path not verified - no relevant obstacles detected
+000000061418.jpg,9,left,stop,medium,high,person,person,3,3,2,person detected on the right,obstacles detected across all regions
+000000064898.jpg,3,left,stop,medium,high,person,person,0,1,1,person detected on the right,obstacles detected ahead and on the right
+000000066771.jpg,7,right,stop,high,high,cup,person,1,0,1,cup detected on the left,obstacles detected on both sides
+000000075612.jpg,7,left,stop,high,high,tv,person,2,3,1,tv detected on the right,obstacles detected across all regions
+000000076731.jpg,1,stop,stop,medium,high,laptop,,0,0,0,laptop detected ahead,path not verified - no relevant obstacles detected
+000000083531.jpg,3,right,stop,high,high,hot dog,,0,0,0,hot dog detected on the left,path not verified - no relevant obstacles detected
+000000088848.jpg,7,right,stop,high,high,person,person,1,0,4,person detected on the left,obstacles detected on both sides
+000000089648.jpg,9,left,stop,high,high,person,person,4,2,2,person detected on the right,obstacles detected across all regions
+000000092177.jpg,1,stop,stop,high,high,cake,,0,0,0,cake detected ahead,path not verified - no relevant obstacles detected
+000000097278.jpg,2,stop,stop,medium,high,person,person,0,1,0,person detected ahead,obstacle detected ahead - side paths not verified
+000000098392.jpg,6,left,stop,high,high,car,car,2,0,3,car detected on the right,obstacles detected on both sides
+000000098520.jpg,1,stop,stop,low,high,airplane,,0,0,0,airplane detected ahead,path not verified - no relevant obstacles detected
+000000107554.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000121673.jpg,2,stop,stop,medium,high,surfboard,person,0,1,0,surfboard detected ahead,obstacle detected ahead - side paths not verified
+000000134322.jpg,5,right,stop,low,high,person,person,2,0,0,person detected on the left,obstacle detected on the left - path not verified
+000000137727.jpg,4,stop,stop,low,high,suitcase,suitcase,0,4,0,suitcase detected ahead,obstacle detected ahead - side paths not verified
+000000150649.jpg,5,left,stop,medium,high,person,person,2,1,2,person detected on the right,obstacles detected across all regions
+000000154000.jpg,1,stop,stop,medium,high,truck,truck,0,1,0,truck detected ahead,obstacle detected ahead - side paths not verified
+000000156372.jpg,2,right,stop,medium,high,backpack,backpack,1,1,0,backpack detected on the left,obstacles detected ahead and on the left
+000000157138.jpg,3,stop,stop,high,high,fork,dining table,0,1,0,fork detected ahead,obstacle detected ahead - side paths not verified
+000000163562.jpg,2,stop,stop,high,high,person,person,0,1,0,person detected ahead,obstacle detected ahead - side paths not verified
+000000181666.jpg,7,left,stop,high,high,sheep,person,1,1,0,sheep detected on the right,obstacles detected ahead and on the left
+000000186632.jpg,3,stop,stop,high,high,dining table,dining table,0,1,0,dining table detected ahead,obstacle detected ahead - side paths not verified
+000000195754.jpg,4,right,stop,low,high,chair,chair,1,1,0,chair detected on the left,obstacles detected ahead and on the left
+000000197388.jpg,6,left,stop,medium,high,person,person,1,2,2,person detected on the right,obstacles detected across all regions
+000000199236.jpg,9,stop,stop,medium,high,horse,person,3,1,4,horse detected ahead,obstacles detected across all regions
+000000201775.jpg,3,left,stop,medium,high,toilet,,0,0,0,toilet detected on the right,path not verified - no relevant obstacles detected
+000000205647.jpg,1,stop,stop,low,high,truck,truck,0,1,0,truck detected ahead,obstacle detected ahead - side paths not verified
+000000206411.jpg,2,right,stop,high,high,person,person,1,0,0,person detected on the left,obstacle detected on the left - path not verified
+000000207306.jpg,3,stop,stop,high,high,teddy bear,person,1,0,1,teddy bear detected ahead,obstacles detected on both sides
+000000210299.jpg,2,right,stop,medium,high,person,person,2,0,0,person detected on the left,obstacle detected on the left - path not verified
+000000214205.jpg,1,stop,stop,medium,high,airplane,,0,0,0,airplane detected ahead,path not verified - no relevant obstacles detected
+000000215259.jpg,2,left,stop,medium,high,person,person,0,1,1,person detected on the right,obstacles detected ahead and on the right
+000000219440.jpg,4,right,stop,high,high,cow,,0,0,0,cow detected on the left,path not verified - no relevant obstacles detected
+000000219578.jpg,2,stop,stop,medium,high,dog,dog,0,2,0,dog detected ahead,obstacle detected ahead - side paths not verified
+000000230008.jpg,3,right,stop,medium,high,person,person,1,1,1,person detected on the left,obstacles detected across all regions
+000000230166.jpg,6,stop,stop,medium,high,sheep,,0,0,0,sheep detected ahead,path not verified - no relevant obstacles detected
+000000231549.jpg,1,stop,stop,low,high,bed,,0,0,0,bed detected ahead,path not verified - no relevant obstacles detected
+000000249180.jpg,2,right,stop,medium,high,person,person,1,1,0,person detected on the left,obstacles detected ahead and on the left
+000000249643.jpg,1,stop,stop,medium,high,train,train,0,1,0,train detected ahead,obstacle detected ahead - side paths not verified
+000000252294.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000252776.jpg,4,stop,stop,high,high,person,person,2,1,1,person detected ahead,obstacles detected across all regions
+000000255718.jpg,1,stop,stop,medium,high,fire hydrant,,0,0,0,fire hydrant detected ahead,path not verified - no relevant obstacles detected
+000000260657.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000262938.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000263068.jpg,2,stop,stop,low,high,skateboard,person,0,0,1,skateboard detected ahead,obstacle detected on the right - path not verified
+000000263299.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000274272.jpg,3,right,stop,medium,high,car,car,2,1,0,car detected on the left,obstacles detected ahead and on the left
+000000278749.jpg,7,left,stop,medium,high,person,person,3,3,1,person detected on the right,obstacles detected across all regions
+000000297085.jpg,1,stop,stop,low,high,tv,,0,0,0,tv detected ahead,path not verified - no relevant obstacles detected
+000000297578.jpg,4,stop,stop,medium,high,person,person,2,1,0,person detected ahead,obstacles detected ahead and on the left
+000000307145.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000319617.jpg,3,left,stop,medium,high,hot dog,dining table,0,1,0,hot dog detected on the right,obstacle detected ahead - side paths not verified
+000000322895.jpg,7,left,stop,high,high,couch,couch,1,2,2,couch detected on the right,obstacles detected across all regions
+000000326128.jpg,2,stop,stop,medium,high,snowboard,person,0,1,0,snowboard detected ahead,obstacle detected ahead - side paths not verified
+000000337055.jpg,2,left,stop,high,high,suitcase,suitcase,0,1,1,suitcase detected on the right,obstacles detected ahead and on the right
+000000341681.jpg,3,stop,stop,low,high,person,person,0,1,0,person detected ahead,obstacle detected ahead - side paths not verified
+000000343803.jpg,1,stop,stop,high,high,person,person,0,1,0,person detected ahead,obstacle detected ahead - side paths not verified
+000000346638.jpg,4,right,stop,high,high,mouse,bottle,0,0,1,mouse detected on the left,obstacle detected on the right - path not verified
+000000350833.jpg,2,right,stop,high,high,sink,,0,0,0,sink detected on the left,path not verified - no relevant obstacles detected
+000000358427.jpg,1,left,stop,medium,high,broccoli,,0,0,0,broccoli detected on the right,path not verified - no relevant obstacles detected
+000000359833.jpg,1,right,stop,high,high,apple,,0,0,0,apple detected on the left,path not verified - no relevant obstacles detected
+000000360137.jpg,1,left,stop,medium,high,umbrella,,0,0,0,umbrella detected on the right,path not verified - no relevant obstacles detected
+000000360325.jpg,7,right,stop,high,high,sheep,,0,0,0,sheep detected on the left,path not verified - no relevant obstacles detected
+000000374551.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000378453.jpg,7,right,stop,medium,high,zebra,,0,0,0,zebra detected on the left,path not verified - no relevant obstacles detected
+000000397681.jpg,9,stop,stop,high,high,orange,,0,0,0,orange detected ahead,path not verified - no relevant obstacles detected
+000000400573.jpg,2,stop,stop,high,high,donut,person,0,1,0,donut detected ahead,obstacle detected ahead - side paths not verified
+000000401250.jpg,2,stop,stop,low,high,skis,person,1,0,0,skis detected ahead,obstacle detected on the left - path not verified
+000000426372.jpg,2,stop,stop,medium,high,truck,truck,1,1,0,truck detected ahead,obstacles detected ahead and on the left
+000000430875.jpg,3,left,stop,medium,high,traffic light,,0,0,0,traffic light detected on the right,path not verified - no relevant obstacles detected
+000000436883.jpg,4,left,stop,medium,high,car,car,1,1,2,car detected on the right,obstacles detected across all regions
+000000437351.jpg,4,right,stop,medium,high,person,person,1,1,2,person detected on the left,obstacles detected across all regions
+000000439994.jpg,3,left,stop,medium,high,person,person,0,1,2,person detected on the right,obstacles detected ahead and on the right
+000000473118.jpg,2,stop,stop,medium,high,person,person,0,1,0,person detected ahead,obstacle detected ahead - side paths not verified
+000000477805.jpg,0,stop,stop,high,high,,,0,0,0,path not verified - no objects detected,path not verified - no objects detected
+000000507042.jpg,2,stop,stop,medium,high,giraffe,,0,0,0,giraffe detected ahead,path not verified - no relevant obstacles detected
+000000508730.jpg,3,right,stop,high,high,person,person,1,0,1,person detected on the left,obstacles detected on both sides
+000000517056.jpg,6,stop,stop,medium,high,cake,person,3,2,0,cake detected ahead,obstacles detected ahead and on the left
+000000517687.jpg,2,stop,stop,medium,high,cell phone,,0,0,0,cell phone detected ahead,path not verified - no relevant obstacles detected
+000000523957.jpg,9,stop,stop,low,high,skateboard,person,3,1,4,skateboard detected ahead,obstacles detected across all regions
+000000529528.jpg,1,right,stop,high,high,bowl,,0,0,0,bowl detected on the left,path not verified - no relevant obstacles detected
+000000533145.jpg,1,left,stop,low,high,laptop,,0,0,0,laptop detected on the right,path not verified - no relevant obstacles detected
+000000533206.jpg,8,stop,stop,high,high,knife,dining table,1,1,0,knife detected ahead,obstacles detected ahead and on the left
+000000540414.jpg,11,stop,stop,high,high,person,person,1,6,3,person detected ahead,obstacles detected across all regions
+000000550714.jpg,2,left,stop,high,high,banana,person,0,1,0,banana detected on the right,obstacle detected ahead - side paths not verified
+000000562243.jpg,2,stop,stop,high,high,tie,person,0,1,0,tie detected ahead,obstacle detected ahead - side paths not verified
+000000563470.jpg,2,right,stop,medium,high,person,person,2,0,0,person detected on the left,obstacle detected on the left - path not verified
+000000573258.jpg,3,right,stop,medium,high,person,person,2,0,0,person detected on the left,obstacle detected on the left - path not verified
+000000575243.jpg,5,left,stop,medium,high,car,car,0,2,1,car detected on the right,obstacles detected ahead and on the right
+000000580418.jpg,6,stop,stop,high,high,cow,car,1,0,2,cow detected ahead,obstacles detected on both sides
