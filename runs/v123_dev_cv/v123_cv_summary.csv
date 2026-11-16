@@ -1,0 +1,4 @@
+configuration,images,recall_030,recall_050,mean_iou
+baseline_only,20,0.6,0.3,0.38542923457013234
+hybrid_4_1,20,0.6,0.3,0.3712661554885664
+rf_only,20,0.35,0.1,0.24494791696377302
