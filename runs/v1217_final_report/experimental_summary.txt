@@ -1,0 +1,40 @@
+VISIONASSIST ? INDEPENDENT EXPERIMENTAL SUMMARY
+============================================================
+
+Dataset: 60 balanced frozen images
+Training: 20 development images
+Evaluation: Top-5 proposals
+
+OVERALL PERFORMANCE
+    method  images  recall_030  recall_050  mean_iou
+baseline_5      60    0.516667    0.216667  0.345894
+hybrid_1_4      60    0.583333    0.216667  0.363016
+  rf_nms_5      60    0.566667    0.266667  0.369366
+
+CATEGORY-WISE PERFORMANCE
+    method      category  images  recall_030  recall_050  mean_iou
+baseline_5  flat_marking      15    0.066667    0.000000  0.193781
+baseline_5 ground_hazard      15    0.866667    0.400000  0.472473
+baseline_5 raised_object      15    0.466667    0.066667  0.249740
+baseline_5        shadow      15    0.666667    0.400000  0.467583
+hybrid_1_4  flat_marking      15    0.333333    0.000000  0.285917
+hybrid_1_4 ground_hazard      15    0.666667    0.333333  0.415668
+hybrid_1_4 raised_object      15    0.533333    0.200000  0.313044
+hybrid_1_4        shadow      15    0.800000    0.333333  0.437437
+  rf_nms_5  flat_marking      15    0.400000    0.000000  0.292560
+  rf_nms_5 ground_hazard      15    0.533333    0.400000  0.401298
+  rf_nms_5 raised_object      15    0.533333    0.266667  0.319825
+  rf_nms_5        shadow      15    0.800000    0.400000  0.463781
+
+PAIRED COMPARISON
+ both_success  baseline_only  hybrid_only  both_fail
+           27              4            8         21
+
+Exact McNemar p-value: 0.387695
+Result: Not statistically significant at alpha=0.05
+
+Limitations:
+- Small independent test set (60 images).
+- One representative annotation per image.
+- Ground-hazard recall regression in Hybrid 1+4.
+- Proposal overlap does not establish navigation safety.

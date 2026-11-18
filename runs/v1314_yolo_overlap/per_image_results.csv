@@ -1,0 +1,61 @@
+image,label,detections,best_iou,overlap_030,overlap_050,best_yolo_class,best_yolo_confidence
+v122_002.jpg,ground_hazard,0,0.0,0,0,,
+v122_003.jpg,ground_hazard,0,0.0,0,0,,
+v122_005.jpeg,ground_hazard,3,0.0,0,0,person,0.8293462991714478
+v122_006.jpg,shadow,0,0.0,0,0,,
+v122_007.jpeg,ground_hazard,0,0.0,0,0,,
+v122_008.jpeg,ground_hazard,3,0.0,0,0,car,0.8173935413360596
+v122_009.jpeg,ground_hazard,2,0.0,0,0,person,0.783972442150116
+v122_010.jpeg,shadow,0,0.0,0,0,,
+v122_011.jpg,raised_object,0,0.0,0,0,,
+v122_012.jpg,ground_hazard,0,0.0,0,0,,
+v122_013.jpeg,raised_object,1,0.409924,1,0,fire hydrant,0.5982779860496521
+v122_015.jpeg,flat_marking,0,0.0,0,0,,
+v122_016.jpg,ground_hazard,0,0.0,0,0,,
+v122_017.jpg,ground_hazard,1,0.009053,0,0,boat,0.8529909253120422
+v122_018.jpg,ground_hazard,0,0.0,0,0,,
+v122_019.jpg,shadow,0,0.0,0,0,,
+v122_020.jpg,ground_hazard,1,0.627075,1,1,bird,0.6069162487983704
+v122_021.jpg,ground_hazard,1,0.0,0,0,car,0.8647158145904541
+v122_062.jpg,flat_marking,9,0.007899,0,0,bus,0.9607518911361694
+v122_065.jpg,flat_marking,0,0.0,0,0,,
+v122_068.jpg,flat_marking,1,0.0,0,0,car,0.696800172328949
+Cracked_pedestrian_crossing_in_Stuttgart_02.jpg,flat_marking,9,0.0,0,0,person,0.8593465089797974
+Directional_arrow_in_Havant_Road_-_geograph.org.uk_-_2223753.jpg,flat_marking,1,0.0,0,0,car,0.705703616142273
+Stop_line_at_end_of_Firwood_Road_-_geograph.org.uk_-_1420323.jpg,flat_marking,2,0.0,0,0,stop sign,0.8816844820976257
+v122_070.jpg,shadow,4,0.0,0,0,person,0.8431364893913269
+v122_072.jpg,shadow,4,0.0,0,0,person,0.7669224143028259
+v122_073.jpg,shadow,0,0.0,0,0,,
+v122_080.jpg,shadow,2,0.0,0,0,bicycle,0.7228763699531555
+v122_084.jpg,shadow,0,0.0,0,0,,
+v122_086.jpg,shadow,1,0.0,0,0,bicycle,0.8595266342163086
+v122_027.jpg,raised_object,4,0.013382,0,0,truck,0.8340559601783752
+v122_032.jpg,raised_object,1,0.0,0,0,bicycle,0.8113035559654236
+v122_034.jpg,raised_object,1,0.0,0,0,person,0.754410445690155
+v122_035.jpg,raised_object,2,0.0,0,0,stop sign,0.9337996244430542
+v122_036.jpg,raised_object,1,0.558004,1,1,fire hydrant,0.843044638633728
+v122_038.jpg,raised_object,5,0.09615,0,0,truck,0.5243138074874878
+v122_040.jpg,raised_object,0,0.0,0,0,,
+v122_041.jpg,raised_object,0,0.0,0,0,,
+v122_043.jpg,raised_object,4,0.0,0,0,person,0.8840219378471375
+v122_044.jpg,raised_object,4,0.54955,1,1,potted plant,0.8596895337104797
+v122_045.jpg,raised_object,3,0.665389,1,1,fire hydrant,0.5143969655036926
+v122_051.jpg,flat_marking,2,0.0,0,0,orange,0.6654566526412964
+v122_052.jpg,flat_marking,9,0.058556,0,0,person,0.9048110246658325
+v122_054.jpg,flat_marking,0,0.0,0,0,,
+v122_055.jpg,flat_marking,7,0.013142,0,0,person,0.6834074258804321
+v122_056.jpg,flat_marking,2,0.0,0,0,car,0.8902992606163025
+v122_057.jpg,flat_marking,2,0.0,0,0,car,0.8905638456344604
+v122_058.jpg,flat_marking,5,0.0,0,0,car,0.727783203125
+v122_059.jpg,flat_marking,4,0.0,0,0,car,0.7209436893463135
+v122_024.jpg,shadow,5,0.0,0,0,person,0.7100586295127869
+v122_033.jpg,shadow,0,0.0,0,0,,
+v122_037.jpg,shadow,0,0.0,0,0,,
+v122_053.jpg,shadow,2,0.0,0,0,car,0.8046506643295288
+replacement_ground_01.jpeg,ground_hazard,0,0.0,0,0,,
+replacement_ground_02.jpeg,ground_hazard,0,0.0,0,0,,
+replacement_shadow_01.jpeg,shadow,2,0.0,0,0,car,0.817377507686615
+replacement_raised_01.jpeg,raised_object,2,0.0,0,0,car,0.6919297575950623
+replacement_ground_04.jpeg,ground_hazard,2,0.082736,0,0,person,0.9087514877319336
+replacement_shadow_02.jpeg,shadow,0,0.0,0,0,,
+replacement_raised_02.jpeg,raised_object,4,0.148566,0,0,bus,0.724871814250946

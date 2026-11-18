@@ -1,0 +1,2 @@
+pilot_id,image,category,subtype,image_width,image_height,x1,y1,x2,y2,annotation_status,review_status
+P003,P003.jpeg,ground_hazard,uneven_bricks,331,220,102,34,234,115,annotated,excluded_frozen_duplicate

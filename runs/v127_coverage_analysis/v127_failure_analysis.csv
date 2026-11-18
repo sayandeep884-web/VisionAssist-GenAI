@@ -1,0 +1,5 @@
+failure_type,images
+candidate_coverage_failure,1
+deep_ranking_failure,3
+rf5_success,11
+top5_budget_failure,5

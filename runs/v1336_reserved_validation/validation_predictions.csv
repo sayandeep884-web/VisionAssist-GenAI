@@ -1,0 +1,5 @@
+image,label,predicted,correct
+v118_001.jpg,ground_hazard,ground_hazard,True
+v118_002.jpg,raised_object,ground_hazard,False
+v118_003.jpg,flat_marking,flat_marking,True
+v118_004.jpg,shadow,shadow,True

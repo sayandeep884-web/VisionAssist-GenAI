@@ -1,0 +1,52 @@
+{
+    "experiment": "V13.37",
+    "status": "experimental_baseline_frozen",
+    "task": "Four-category annotated-crop classification",
+    "categories": [
+        "ground_hazard",
+        "raised_object",
+        "flat_marking",
+        "shadow"
+    ],
+    "feature_extractor": {
+        "architecture": "MobileNetV3-Small",
+        "weights": "IMAGENET1K_V1",
+        "pretrained": true,
+        "frozen": true,
+        "embedding_dimensions": 576
+    },
+    "classifier": {
+        "algorithm": "LogisticRegression",
+        "C": 0.01,
+        "max_iter": 3000,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "preprocessing": "StandardScaler"
+    },
+    "dataset": {
+        "training_images": 19,
+        "validation_images": 4,
+        "frozen_v12_images_used": 0
+    },
+    "evaluation": {
+        "loocv_accuracy": 0.631578947368421,
+        "loocv_balanced_accuracy": 0.625,
+        "validation_accuracy": 0.75,
+        "validation_correct": 3
+    },
+    "environment": {
+        "torch": "2.14.0+cpu",
+        "torchvision": "0.29.0+cpu",
+        "sklearn": "1.9.1",
+        "device": "cpu"
+    },
+    "limitations": [
+        "Only 19 training images",
+        "Only four validation images",
+        "Manual ground-truth crops used",
+        "No full-frame hazard localization evaluation",
+        "No real-world navigation safety validation",
+        "Validation set has already been evaluated"
+    ],
+    "deployment_status": "research_only"
+}

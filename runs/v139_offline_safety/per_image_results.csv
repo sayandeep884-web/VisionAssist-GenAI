@@ -1,0 +1,11 @@
+image,dataset,status,detections,direction,urgency,reason,response,yolo_time,midas_time,navigation_time,total_time
+camera_frame.jpg,,success,1,stop,high,obstacle on the left - alternate path not verified,Obstacle on your left. Stop and check surroundings.,0.4602,0.2128,0.0002,0.6733
+000000005529.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.1619,0.1841,0.0002,0.3462
+000000021167.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1288,0.1913,0.0002,0.3204
+000000022705.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1542,0.2151,0.0003,0.3696
+000000025228.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1402,0.1528,0.0002,0.2932
+000000027620.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0871,0.1775,0.0003,0.2648
+Cracked_pedestrian_crossing_in_Stuttgart_02.jpg,images,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1174,0.1165,0.0004,0.2344
+Directional_arrow_in_Havant_Road_-_geograph.org.uk_-_2223753.jpg,images,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.1475,0.2316,0.0001,0.3792
+replacement_ground_01.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0824,0.1491,0.0,0.2315
+replacement_ground_02.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.1087,0.1217,0.0,0.2305

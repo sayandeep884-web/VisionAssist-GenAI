@@ -1,0 +1,2 @@
+images,candidate_oracle_recall,baseline_top5_recall,rf_top5_recall,rf_top20_recall,oracle_mean_iou,baseline_mean_iou,rf5_mean_iou,rf20_mean_iou
+20,0.95,0.6,0.55,0.8,0.5360046834136523,0.38542923457013234,0.30200301898331194,0.43407614981706083

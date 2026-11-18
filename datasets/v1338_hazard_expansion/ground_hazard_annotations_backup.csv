@@ -1,0 +1,6 @@
+pilot_id,image,category,subtype,image_width,image_height,x1,y1,x2,y2,annotation_status
+P001,P001.jpg,ground_hazard,pothole,960,642,311,407,670,585,annotated
+P002,P002.jpg,ground_hazard,broken_pavement,960,1280,220,247,855,1248,annotated
+P003,P003.jpeg,ground_hazard,uneven_bricks,331,220,74,26,321,198,annotated
+P004,P004.jpeg,ground_hazard,open_drain,1200,710,147,359,721,614,annotated
+P005,P005.jpeg,ground_hazard,water_or_puddle,1147,860,183,345,660,674,annotated

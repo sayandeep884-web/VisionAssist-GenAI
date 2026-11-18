@@ -1,0 +1,162 @@
+image,dataset,status,detections,direction,urgency,reason,response,yolo_time,midas_time,navigation_time,total_time
+camera_frame.jpg,,success,1,stop,high,obstacle on the left - alternate path not verified,Obstacle on your left. Stop and check surroundings.,0.1872,0.1081,0.0002,0.2956
+000000005529.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0848,0.0987,0.0001,0.1836
+000000021167.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0568,0.0879,0.0002,0.1448
+000000022705.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0923,0.0848,0.0002,0.1773
+000000025228.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0834,0.0905,0.0002,0.174
+000000027620.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.057,0.1126,0.0002,0.1699
+000000027768.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.205,0.1331,0.0001,0.3382
+000000039405.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0613,0.0813,0.0001,0.1427
+000000041990.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0672,0.0844,0.0002,0.1518
+000000051738.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0523,0.0756,0.0001,0.128
+000000061418.jpg,val,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0543,0.0796,0.0004,0.1343
+000000064898.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0537,0.0679,0.0002,0.1219
+000000066771.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0572,0.0808,0.0003,0.1383
+000000075612.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0538,0.081,0.0003,0.1352
+000000076731.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0819,0.0691,0.0001,0.1512
+000000083531.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0729,0.0722,0.0002,0.1452
+000000088848.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0737,0.1067,0.0003,0.1808
+000000089648.jpg,val,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0542,0.0708,0.0003,0.1253
+000000092177.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0689,0.1025,0.0001,0.1715
+000000097278.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0838,0.0778,0.0001,0.1617
+000000098392.jpg,val,success,6,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0546,0.0979,0.0003,0.1528
+000000098520.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.1336,0.1214,0.0002,0.2552
+000000107554.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0756,0.1249,0.0,0.2005
+000000121673.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0818,0.1159,0.0002,0.1979
+000000134322.jpg,val,success,5,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.067,0.1118,0.0003,0.179
+000000137727.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1042,0.0818,0.0002,0.1862
+000000150649.jpg,val,success,5,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.069,0.0964,0.0003,0.1657
+000000154000.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0654,0.097,0.0001,0.1626
+000000156372.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0758,0.1046,0.0002,0.1806
+000000157138.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0651,0.0918,0.0002,0.1571
+000000163562.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0522,0.0662,0.0002,0.1185
+000000181666.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0542,0.068,0.0002,0.1225
+000000186632.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0554,0.0806,0.0002,0.1361
+000000195754.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0531,0.0689,0.0002,0.1223
+000000197388.jpg,val,success,6,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0504,0.0687,0.0003,0.1194
+000000199236.jpg,val,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0548,0.0703,0.0004,0.1255
+000000201775.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0894,0.0784,0.0001,0.1679
+000000205647.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0544,0.0663,0.0001,0.1208
+000000206411.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0534,0.1356,0.0002,0.1892
+000000207306.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0677,0.0783,0.0002,0.1462
+000000210299.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0608,0.0824,0.0002,0.1434
+000000214205.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0533,0.0687,0.0001,0.1221
+000000215259.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0517,0.0694,0.0002,0.1212
+000000219440.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0545,0.0694,0.0002,0.1242
+000000219578.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0545,0.0697,0.0001,0.1243
+000000230008.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0506,0.06,0.0002,0.1109
+000000230166.jpg,val,success,6,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0566,0.068,0.0003,0.1248
+000000231549.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0551,0.0817,0.0001,0.137
+000000249180.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0568,0.0703,0.0002,0.1272
+000000249643.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0571,0.0809,0.0001,0.1381
+000000252294.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.1096,0.0784,0.0,0.188
+000000252776.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.053,0.0683,0.0002,0.1215
+000000255718.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0576,0.084,0.0001,0.1417
+000000260657.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0599,0.0578,0.0,0.1176
+000000262938.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0551,0.0821,0.0,0.1372
+000000263068.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.053,0.0667,0.0002,0.1199
+000000263299.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0512,0.0667,0.0,0.1179
+000000274272.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0587,0.0839,0.0002,0.1428
+000000278749.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0537,0.0671,0.0003,0.1211
+000000297085.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0539,0.0782,0.0001,0.1322
+000000297578.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0472,0.0574,0.0003,0.1048
+000000307145.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0528,0.0764,0.0,0.1291
+000000319617.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0535,0.075,0.0002,0.1287
+000000322895.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0549,0.0799,0.0002,0.1351
+000000326128.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0557,0.0835,0.0002,0.1394
+000000337055.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0534,0.0688,0.0001,0.1222
+000000341681.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0511,0.0668,0.0002,0.1181
+000000343803.jpg,val,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0535,0.0697,0.0001,0.1233
+000000346638.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0533,0.0804,0.0002,0.134
+000000350833.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0534,0.0797,0.0002,0.1332
+000000358427.jpg,val,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.0567,0.071,0.0002,0.1278
+000000359833.jpg,val,success,1,stop,high,obstacle on the left - alternate path not verified,Obstacle on your left. Stop and check surroundings.,0.057,0.0803,0.0001,0.1374
+000000360137.jpg,val,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.0867,0.1235,0.0001,0.2103
+000000360325.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0536,0.0707,0.0003,0.1245
+000000374551.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0481,0.0636,0.0,0.1117
+000000378453.jpg,val,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0539,0.0953,0.0003,0.1495
+000000397681.jpg,val,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0776,0.1141,0.0006,0.1923
+000000400573.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0661,0.092,0.0001,0.1583
+000000401250.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0523,0.1317,0.0002,0.1842
+000000426372.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0618,0.0795,0.0002,0.1416
+000000430875.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0608,0.0867,0.0002,0.1476
+000000436883.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0597,0.0797,0.0003,0.1397
+000000437351.jpg,val,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0853,0.0895,0.0002,0.1751
+000000439994.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0754,0.0971,0.0002,0.1728
+000000473118.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.059,0.0891,0.0002,0.1483
+000000477805.jpg,val,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0574,0.0854,0.0,0.1428
+000000507042.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0602,0.0814,0.0002,0.1418
+000000508730.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0678,0.09,0.0002,0.158
+000000517056.jpg,val,success,6,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.063,0.0885,0.0003,0.1519
+000000517687.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0711,0.0663,0.0002,0.1377
+000000523957.jpg,val,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0591,0.0742,0.0003,0.1336
+000000529528.jpg,val,success,1,stop,high,obstacle on the left - alternate path not verified,Obstacle on your left. Stop and check surroundings.,0.059,0.0795,0.0001,0.1387
+000000533145.jpg,val,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.0775,0.1079,0.0001,0.1855
+000000533206.jpg,val,success,8,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0584,0.0759,0.0004,0.1346
+000000540414.jpg,val,success,11,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0648,0.0985,0.0005,0.1638
+000000550714.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0689,0.0999,0.0002,0.1689
+000000562243.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.099,0.1256,0.0002,0.2248
+000000563470.jpg,val,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0634,0.0742,0.0002,0.1378
+000000573258.jpg,val,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0585,0.0868,0.0002,0.1455
+000000575243.jpg,val,success,5,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0582,0.1261,0.0003,0.1846
+000000580418.jpg,val,success,6,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0559,0.0699,0.0002,0.126
+Cracked_pedestrian_crossing_in_Stuttgart_02.jpg,images,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0607,0.0908,0.0004,0.1518
+Directional_arrow_in_Havant_Road_-_geograph.org.uk_-_2223753.jpg,images,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.0584,0.1141,0.0001,0.1726
+replacement_ground_01.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0809,0.1407,0.0,0.2217
+replacement_ground_02.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0901,0.116,0.0,0.2061
+replacement_ground_04.jpeg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0542,0.0836,0.0002,0.1379
+replacement_raised_01.jpeg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.085,0.0894,0.0002,0.1746
+replacement_raised_02.jpeg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0649,0.0888,0.0003,0.154
+replacement_shadow_01.jpeg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.053,0.0777,0.0002,0.1309
+replacement_shadow_02.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0732,0.128,0.0,0.2011
+Stop_line_at_end_of_Firwood_Road_-_geograph.org.uk_-_1420323.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0625,0.0945,0.0002,0.1571
+v122_002.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0558,0.0693,0.0,0.1251
+v122_003.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.061,0.0816,0.0,0.1426
+v122_005.jpeg,images,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0912,0.223,0.0003,0.3145
+v122_006.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.1032,0.1586,0.0,0.2618
+v122_007.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0771,0.0878,0.0,0.1649
+v122_008.jpeg,images,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.056,0.0874,0.0002,0.1436
+v122_009.jpeg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0498,0.0812,0.0002,0.1311
+v122_010.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0532,0.0692,0.0,0.1224
+v122_011.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0528,0.0806,0.0,0.1334
+v122_012.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0694,0.0807,0.0,0.1501
+v122_013.jpeg,images,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0523,0.1379,0.0001,0.1903
+v122_015.jpeg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0624,0.0674,0.0,0.1298
+v122_016.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.062,0.0755,0.0,0.1374
+v122_017.jpg,images,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.0548,0.0711,0.0001,0.1261
+v122_018.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0615,0.097,0.0,0.1585
+v122_019.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0652,0.091,0.0,0.1562
+v122_020.jpg,images,success,1,stop,high,obstacle on the left - alternate path not verified,Obstacle on your left. Stop and check surroundings.,0.0531,0.076,0.0001,0.1292
+v122_021.jpg,images,success,1,stop,high,obstacle on the right - alternate path not verified,Obstacle on your right. Stop and check surroundings.,0.0654,0.1026,0.0002,0.1682
+v122_024.jpg,images,success,5,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0635,0.0852,0.0003,0.1491
+v122_027.jpg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.066,0.1052,0.0002,0.1715
+v122_032.jpg,images,success,1,stop,high,obstacle on the left - alternate path not verified,Obstacle on your left. Stop and check surroundings.,0.0702,0.0737,0.0002,0.1441
+v122_033.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0647,0.087,0.0,0.1518
+v122_034.jpg,images,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0881,0.1036,0.0001,0.1918
+v122_035.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0722,0.1216,0.0002,0.194
+v122_036.jpg,images,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0717,0.1196,0.0001,0.1914
+v122_037.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0765,0.1088,0.0,0.1853
+v122_038.jpg,images,success,5,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0617,0.0902,0.0003,0.1522
+v122_040.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0694,0.1163,0.0,0.1858
+v122_041.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0586,0.0839,0.0,0.1425
+v122_043.jpg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.074,0.1085,0.0003,0.1827
+v122_044.jpg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0797,0.1317,0.0003,0.2117
+v122_045.jpg,images,success,3,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0746,0.1069,0.0002,0.1817
+v122_051.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0637,0.0905,0.0002,0.1544
+v122_052.jpg,images,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0657,0.1008,0.0004,0.1669
+v122_053.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.063,0.0905,0.0001,0.1537
+v122_054.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0653,0.0894,0.0,0.1548
+v122_055.jpg,images,success,7,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0633,0.1518,0.0003,0.2154
+v122_056.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1046,0.1382,0.0002,0.243
+v122_057.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.1183,0.1153,0.0002,0.2338
+v122_058.jpg,images,success,5,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0532,0.0816,0.0002,0.1351
+v122_059.jpg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0626,0.0821,0.0002,0.1449
+v122_062.jpg,images,success,9,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0689,0.0837,0.0003,0.1529
+v122_065.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0598,0.097,0.0,0.1568
+v122_068.jpg,images,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0627,0.0978,0.0001,0.1607
+v122_070.jpg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0636,0.1008,0.0002,0.1646
+v122_072.jpg,images,success,4,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0617,0.1005,0.0002,0.1625
+v122_073.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0645,0.0979,0.0,0.1624
+v122_080.jpg,images,success,2,stop,high,multiple obstacles detected - path not verified,Multiple obstacles detected. Stop and check surroundings.,0.0775,0.1205,0.0002,0.1982
+v122_084.jpg,images,success,0,stop,high,path not verified - no objects detected,Path unverified. Stop and check surroundings.,0.0722,0.0998,0.0,0.1721
+v122_086.jpg,images,success,1,stop,high,obstacle ahead - stop,Obstacle ahead. Stop and check surroundings.,0.0724,0.0995,0.0001,0.172

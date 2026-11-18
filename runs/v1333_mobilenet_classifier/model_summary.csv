@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,correct,total
+mobilenet_logistic_regression,0.631578947368421,0.625,12,19
