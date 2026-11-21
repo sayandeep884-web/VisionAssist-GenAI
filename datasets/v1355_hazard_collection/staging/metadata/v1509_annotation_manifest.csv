@@ -1,0 +1,6 @@
+candidate_id,image_path,width,height,class_name,annotation_status,bounding_boxes,review_notes
+W01,datasets\v1355_hazard_collection\staging\annotations\v1509_wikimedia\W01_thumbnail_1024.jpg,1280,960,broken_pavement,pending,,
+W07,datasets\v1355_hazard_collection\staging\annotations\v1509_wikimedia\W07_thumbnail_1024.jpg,1280,1707,broken_pavement,pending,,
+W08,datasets\v1355_hazard_collection\staging\annotations\v1509_wikimedia\W08_thumbnail_1024.jpg,1280,1707,broken_pavement,pending,,
+W09,datasets\v1355_hazard_collection\staging\annotations\v1509_wikimedia\W09_thumbnail_1024.jpg,1280,1707,broken_pavement,pending,,
+W10,datasets\v1355_hazard_collection\staging\annotations\v1509_wikimedia\W10_thumbnail_1024.jpg,1280,1707,broken_pavement,pending,,

@@ -1,0 +1,3 @@
+image,status,sha256,exact_matches,near_matches
+datasets\v1355_hazard_collection\staging\downloads\rdd2022_india\pothole\images\India_001485.jpg,UNIQUE_CANDIDATE,bd670f17dc39334da692c0244a063369bac94f896614e13785459c751975cbec,,
+datasets\v1355_hazard_collection\staging\downloads\rdd2022_india\pothole\images\India_001049.jpg,UNIQUE_CANDIDATE,65d9a44b47bbabca1778c6e5e979ee425c36a503dcdc88e66a22d834715fe99c,,

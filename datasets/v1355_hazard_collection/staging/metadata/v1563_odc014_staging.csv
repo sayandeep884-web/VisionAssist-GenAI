@@ -1,0 +1,2 @@
+candidate_id,proposed_image_id,staged_path,source_page_url,reported_license,license_url,sha256,width,height,acquisition_method,license_verification,annotation_status,import_status
+ODC014,OD023,datasets/v1355_hazard_collection/staging/open_drain_candidates/ODC014.jpg,https://commons.wikimedia.org/wiki/File:Roadside_drain_-_geograph.org.uk_-_2859090.jpg,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0,9886de23f92f78a31f0c309e0156486b2d362d71f74b849ee3abd1b275eed466,768,1024,manual_browser_download,pending,pending,not_imported

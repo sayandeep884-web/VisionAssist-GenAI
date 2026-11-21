@@ -1,0 +1,4 @@
+candidate_id,proposed_image_id,source_page_url,reported_license,license_url,expected_width,expected_height,local_filename,download_status,license_verification,sha256,review_status
+ODC012,OD022,https://commons.wikimedia.org/wiki/File:Roadside_Open_drain.jpg,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0,4000,3000,ODC012.jpg,pending,pending,,pending_acquisition
+ODC014,OD023,https://commons.wikimedia.org/wiki/File:Roadside_drain_-_geograph.org.uk_-_2859090.jpg,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0,768,1024,ODC014.jpg,pending,pending,,pending_acquisition
+ODC019,OD024,https://commons.wikimedia.org/wiki/File:Roadside_drain_-_geograph.org.uk_-_6985696.jpg,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0,1600,1066,ODC019.jpg,pending,pending,,pending_acquisition

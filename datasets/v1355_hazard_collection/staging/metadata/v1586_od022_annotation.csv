@@ -1,0 +1,2 @@
+image_id,category,subtype,image_sha256,x1,y1,x2,y2,yolo_annotation,visual_review,annotation_status,import_status
+OD022,ground_hazard,open_drain,240eaa1659d17ab184bffea7ed44d7c24a5a537af9524a3f98ead4644dc1bab1,0,440,4000,2200,0 0.500000 0.440000 1.000000 0.586667,passed,staged,not_imported

@@ -1,0 +1,26 @@
+[
+    {
+        "class": "Bicycle",
+        "count": 9,
+        "output": "datasets\\v1355_hazard_collection\\staging\\downloads\\openimages\\bicycle",
+        "status": "downloaded"
+    },
+    {
+        "class": "Chair",
+        "count": 9,
+        "output": "datasets\\v1355_hazard_collection\\staging\\downloads\\openimages\\chair",
+        "status": "downloaded"
+    },
+    {
+        "class": "Suitcase",
+        "count": 9,
+        "output": "datasets\\v1355_hazard_collection\\staging\\downloads\\openimages\\suitcase",
+        "status": "downloaded"
+    },
+    {
+        "class": "Backpack",
+        "count": 9,
+        "output": "datasets\\v1355_hazard_collection\\staging\\downloads\\openimages\\backpack",
+        "status": "downloaded"
+    }
+]

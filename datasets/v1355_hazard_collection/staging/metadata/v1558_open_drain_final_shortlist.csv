@@ -1,0 +1,11 @@
+candidate_id,proposed_image_id,visual_priority,review_notes,source_verified,original_downloaded,annotation_status,import_status
+ODC012,OD022,high,Clear water-filled roadside drain,pending,no,pending,not_imported
+ODC014,OD023,high,Visible open channel beside stone wall,pending,no,pending,not_imported
+ODC019,OD024,reserve,Water-filled ditch near rural road,pending,no,pending,not_imported
+ODC018,,reserve,Long roadside ditch,pending,no,pending,not_imported
+ODC011,,reserve,Partially obscured ditch,pending,no,pending,not_imported
+ODC015,,reserve,Narrow drainage channel,pending,no,pending,not_imported
+ODC013,,low,Vegetation obscures channel,pending,no,pending,not_imported
+ODC016,,reject,Drainage pipe dominates,pending,no,pending,not_imported
+ODC017,,reject,Large drainage canal,pending,no,pending,not_imported
+ODC020,,reject,No clearly identifiable drain,pending,no,pending,not_imported

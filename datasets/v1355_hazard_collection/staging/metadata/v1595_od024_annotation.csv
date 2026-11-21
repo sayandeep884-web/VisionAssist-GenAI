@@ -1,0 +1,2 @@
+image_id,category,subtype,image_sha256,x1,y1,x2,y2,yolo_annotation,visual_review,review_notes,annotation_status,import_status
+OD024,ground_hazard,open_drain,ec4efe54fb2e948bdce7247ec3241a1ecd7bafec62730bc38d31422dbc8992f7,0,480,960,1066,0 0.300000 0.725141 0.600000 0.549719,passed_coarse_bbox,Water-filled roadside ditch; bounding box covers most visible ditch but excludes distant continuation and includes some surrounding vegetation.,staged,not_imported

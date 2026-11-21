@@ -1,0 +1,2 @@
+candidate_id,proposed_image_id,staged_filename,source_page_url,photographer,license,license_url,width,height,sha256,source_identity,annotation_status,import_status
+ODC012,OD022,datasets\v1355_hazard_collection\staging\open_drain_candidates\ODC012_original.jpg,https://commons.wikimedia.org/wiki/File:Roadside_Open_drain.jpg,EST blueprint,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,4000,3000,240eaa1659d17ab184bffea7ed44d7c24a5a537af9524a3f98ead4644dc1bab1,user_downloaded_original_not_independently_authenticated,pending,not_imported

@@ -1,0 +1,6 @@
+image_id,subtype,result,issues
+P001,pothole,PASS,
+P002,broken_pavement,PASS,
+P003,uneven_bricks,PASS,
+P004,open_drain,PASS,
+P005,water_or_puddle,PASS,

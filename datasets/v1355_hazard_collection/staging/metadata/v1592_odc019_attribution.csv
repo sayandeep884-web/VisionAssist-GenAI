@@ -1,0 +1,2 @@
+candidate_id,proposed_image_id,source_page_url,photographer,photograph_date,source,license,license_url,width,height,sha256,source_identity,annotation_status,import_status
+ODC019,OD024,https://commons.wikimedia.org/wiki/File:Roadside_drain_-_geograph.org.uk_-_6985696.jpg,Philip Jeffrey,2021-10-03,Geograph Britain and Ireland,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0/,1600,1066,ec4efe54fb2e948bdce7247ec3241a1ecd7bafec62730bc38d31422dbc8992f7,user_downloaded_not_independently_hash_authenticated,pending,not_imported

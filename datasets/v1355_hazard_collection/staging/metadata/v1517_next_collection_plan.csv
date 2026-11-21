@@ -1,0 +1,4 @@
+category,subtype,current_count,batch_target,expected_count,search_terms,collection_status
+ground_hazard,open_drain,1,4,5,open roadside drainage channel | uncovered drain pedestrian walkway | open stormwater drain sidewalk,not_started
+ground_hazard,uneven_bricks,1,4,5,uneven brick sidewalk | raised paving bricks pedestrian path | displaced brick pavement,not_started
+ground_hazard,water_or_puddle,1,2,3,water puddle pedestrian sidewalk | flooded footpath walking hazard,not_started

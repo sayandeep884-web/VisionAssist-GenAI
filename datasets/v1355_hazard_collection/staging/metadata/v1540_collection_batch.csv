@@ -1,0 +1,10 @@
+candidate_id,category,subtype,source_type,source_url,photographer,license,scene_group,image_path,annotation_status,review_status
+OD022,ground_hazard,open_drain,,,,,,,pending,not_collected
+OD023,ground_hazard,open_drain,,,,,,,pending,not_collected
+OD024,ground_hazard,open_drain,,,,,,,pending,not_collected
+UB021,ground_hazard,uneven_bricks,,,,,,,pending,not_collected
+UB022,ground_hazard,uneven_bricks,,,,,,,pending,not_collected
+UB023,ground_hazard,uneven_bricks,,,,,,,pending,not_collected
+UB024,ground_hazard,uneven_bricks,,,,,,,pending,not_collected
+WP021,ground_hazard,water_or_puddle,,,,,,,pending,not_collected
+WP022,ground_hazard,water_or_puddle,,,,,,,pending,not_collected

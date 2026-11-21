@@ -1,0 +1,2 @@
+candidate_id,proposed_image_id,title,photographer,source_page_url,license,license_url,sha1,sha256,creator_verified,license_verified,source_image_verified,annotation_status,import_status
+ODC014,OD023,Roadside drain,Pauline E,https://commons.wikimedia.org/wiki/File:Roadside_drain_-_geograph.org.uk_-_2859090.jpg,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0/,d7faeaaf5d9fc14e7597eaf2913e899994569705,9886de23f92f78a31f0c309e0156486b2d362d71f74b849ee3abd1b275eed466,yes,yes,yes,pending,not_imported

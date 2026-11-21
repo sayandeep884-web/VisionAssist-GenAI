@@ -1,0 +1,11 @@
+image_id,subtype,status,result,issues
+P001,pothole,pilot_accepted,PASS,
+P002,broken_pavement,pilot_accepted,PASS,
+P003,uneven_bricks,pilot_accepted,PASS,
+P004,open_drain,pilot_qualified,PASS,
+P005,water_or_puddle,pilot_provisional,PASS,
+P006,bicycle,pilot_qualified,PASS,
+P007,bollard,pilot_qualified,PASS,
+P008,traffic_cone,pilot_accepted,PASS,
+P009,suitcase,pilot_accepted,PASS,
+P010,chair,pilot_qualified,PASS,

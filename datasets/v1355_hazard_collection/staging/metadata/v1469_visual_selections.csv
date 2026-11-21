@@ -1,0 +1,37 @@
+image,status,exact_matches,near_matches,issues,class_name,visual_status,review_notes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\2ab108bbaa221cd7.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\7491dc5b881626cd.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\82b26dd4a353f9e8.jpg,UNIQUE_CANDIDATE,,,,backpack,annotation_review,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\886b0014dcc373a3.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\89b1e7d636e0c5f8.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\8caa9569fcd835ad.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\9e0d20b6184e1da5.jpg,UNIQUE_CANDIDATE,,,,backpack,annotation_review,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\ad6c671913df1a7d.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\f9ecba243c6b8a07.jpg,UNIQUE_CANDIDATE,,,,backpack,low_priority,Supplementary class; outside original 20 subtypes
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\0792f8e4934b5cc0.jpg,UNIQUE_CANDIDATE,,,,bicycle,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\2cba2e46124efca4.jpg,UNIQUE_CANDIDATE,,,,bicycle,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\633dfe8635d30dad.jpg,UNIQUE_CANDIDATE,,,,bicycle,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\79a8e9cae9182c30.jpg,UNIQUE_CANDIDATE,,,,bicycle,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\7c1d922420d9ae86.jpg,UNIQUE_CANDIDATE,,,,bicycle,low_priority,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\a52d7879d01b7465.jpg,UNIQUE_CANDIDATE,,,,bicycle,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\bdac854c142bd6b2.jpg,UNIQUE_CANDIDATE,,,,bicycle,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\c4e8395425f49d05.jpg,UNIQUE_CANDIDATE,,,,bicycle,low_priority,
+datasets\v1355_hazard_collection\staging\downloads\openimages\bicycle\images\val\ff32d94a61b95467.jpg,UNIQUE_CANDIDATE,,,,bicycle,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\0b6227bb06345402.jpg,UNIQUE_CANDIDATE,,,,chair,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\10f64dac50ca0f16.jpg,UNIQUE_CANDIDATE,,,,chair,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\63aae2fcaccefba7.jpg,UNIQUE_CANDIDATE,,,,chair,low_priority,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\7a87225ae9d63bcd.jpg,UNIQUE_CANDIDATE,,,,chair,low_priority,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\a4aa666ef200c416.jpg,UNIQUE_CANDIDATE,,,,chair,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\caf6a9012d9dca81.jpg,UNIQUE_CANDIDATE,,,,chair,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\dcbba2e21302e0ad.jpg,UNIQUE_CANDIDATE,,,,chair,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\eae7ef14f5e0ec1a.jpg,UNIQUE_CANDIDATE,,,,chair,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\chair\images\val\fc81a030ca408faf.jpg,UNIQUE_CANDIDATE,,,,chair,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\0b6edfb096fad378.jpg,UNIQUE_CANDIDATE,,,,suitcase,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\29de44dad7d82b60.jpg,UNIQUE_CANDIDATE,,,,suitcase,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\8793fe454df06c02.jpg,UNIQUE_CANDIDATE,,,,suitcase,candidate,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\8bebd12767cbd74b.jpg,UNIQUE_CANDIDATE,,,,suitcase,low_priority,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\96da9f2fb6c80b5d.jpg,UNIQUE_CANDIDATE,,,,suitcase,low_priority,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\9e0d20b6184e1da5.jpg,EXACT_DUPLICATE,datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\9e0d20b6184e1da5.jpg,datasets\v1355_hazard_collection\staging\downloads\openimages\backpack\images\val\9e0d20b6184e1da5.jpg,,suitcase,duplicate_excluded,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\a62462153630add0.jpg,UNIQUE_CANDIDATE,,,,suitcase,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\ab18b23ced0e9411.jpg,UNIQUE_CANDIDATE,,,,suitcase,annotation_review,
+datasets\v1355_hazard_collection\staging\downloads\openimages\suitcase\images\val\fa57504997301603.jpg,UNIQUE_CANDIDATE,,,,suitcase,candidate,

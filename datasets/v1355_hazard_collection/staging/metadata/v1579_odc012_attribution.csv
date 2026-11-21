@@ -1,0 +1,2 @@
+candidate_id,proposed_image_id,description,photographer,date,source,source_page_url,license,license_url,downloaded_width,downloaded_height,sha256,creator_verified,license_verified,downloaded_file_identity,annotation_status,import_status
+ODC012,OD022,An open drainage at roadside after heavy rainfall,EST blueprint,2026-06-24,Own work,https://commons.wikimedia.org/wiki/File:Roadside_Open_drain.jpg,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,1920,1440,e8c1de62da9da1eb586258ac5798e9cdfe41cf6b5ff53b4523b9aa38011c806f,yes,yes,pending,pending,not_imported

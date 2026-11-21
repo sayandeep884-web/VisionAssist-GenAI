@@ -1,0 +1,6 @@
+category,subtype,target,collected,remaining,preferred_viewpoint,search_terms,collection_status
+ground_hazard,pothole,10,3,7,pedestrian-level road or footpath,pothole on walking path; road pothole street level,pending
+ground_hazard,broken_pavement,10,1,9,pedestrian-level sidewalk,broken sidewalk pavement; damaged footpath,pending
+ground_hazard,uneven_bricks,10,1,9,pedestrian-level brick walkway,uneven paving bricks; raised sidewalk pavers,pending
+ground_hazard,open_drain,10,1,9,pedestrian-level roadside,open roadside drain; uncovered drainage channel,pending
+ground_hazard,water_or_puddle,10,1,9,pedestrian-level walking surface,water puddle on sidewalk; flooded footpath,pending

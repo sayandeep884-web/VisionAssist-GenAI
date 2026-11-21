@@ -1,0 +1,3 @@
+image,width,height,valid_D40_boxes,status,errors
+datasets\v1355_hazard_collection\staging\downloads\rdd2022_india\pothole\images\India_001485.jpg,720,720,3,PASS,
+datasets\v1355_hazard_collection\staging\downloads\rdd2022_india\pothole\images\India_001049.jpg,720,720,2,PASS,
