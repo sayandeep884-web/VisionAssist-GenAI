@@ -1,0 +1,5 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+UB031,ground_hazard,uneven_bricks,1280,1707,1,590,440,835,1460,provisional
+UB032,ground_hazard,uneven_bricks,1280,1280,1,420,360,930,680,provisional
+UB034,ground_hazard,uneven_bricks,1280,1280,1,320,590,950,850,provisional
+UB035,ground_hazard,uneven_bricks,1280,1707,1,710,1400,1010,1650,provisional

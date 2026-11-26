@@ -1,0 +1,11 @@
+﻿image_id,training_eligible,reason
+OD026,no,"Wall opening, not a ground drain"
+OD027,no,Pedestrian hazard context unclear
+OD030,no,Extended narrow channel box contains excessive unrelated background
+OD032,no,Shallow irregular wastewater channel
+OD034,no,Irrelevant building photograph
+OD037,no,Underground chamber interior
+OD038,no,Large sewer with unclear pedestrian context
+OD039,no,Partially obstructed drain opening
+OD040,no,Stream and bridge scene
+OD041,no,Diagonal channel produces excessive background inside rectangular bounding box

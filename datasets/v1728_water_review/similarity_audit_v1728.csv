@@ -1,0 +1,5 @@
+﻿image_id,nearest_distance,nearest_image,similarity_status,training_eligible
+WP035,20,datasets\v1727_hazard_expansion\staging\water_or_puddle\WP037.jpg,NO_FLAG,no
+WP036,13,datasets\v1355_hazard_collection\staging\downloads\rdd2022_india\pothole\images\India_001225.jpg,NO_FLAG,no
+WP037,19,datasets\v1355_hazard_collection\images\ground_hazard\water_or_puddle\WP022.jpg,NO_FLAG,no
+WP038,13,datasets\v1355_hazard_collection\images\shadow\building_shadow\P019.jpg,NO_FLAG,no

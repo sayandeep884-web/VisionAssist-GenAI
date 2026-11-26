@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,filename,image_file,source_page_url,photographer,license,license_url,scene_group,sha256,width,height,box_count,status,training_eligible
+OD036,ground_hazard,open_drain,OD036.jpg,datasets\v1758_hazard_import\images\ground_hazard\open_drain\OD036.jpg,"https://commons.wikimedia.org/wiki/File:Mali,_Bamako,_Rue_249_(1).JPG",Vincent van Zeijst,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0,commons_b513646d238b5ba7,a51bee7e308891b51daf4852d355cf9a9bfe55f5d05726ad64ea8ba874392985,1280,960,3,imported_annotation_accepted,no

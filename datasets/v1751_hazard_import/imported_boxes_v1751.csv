@@ -1,0 +1,6 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status,image_file,scene_group
+UB031,ground_hazard,uneven_bricks,1280,1707,1,590,440,835,1460,annotation_accepted,datasets\v1751_hazard_import\images\ground_hazard\uneven_bricks\UB031.jpg,commons_b43f2510cf718c01
+UB032,ground_hazard,uneven_bricks,1280,1280,1,420,360,930,680,annotation_accepted,datasets\v1751_hazard_import\images\ground_hazard\uneven_bricks\UB032.jpg,commons_d0da481f9eda3a27
+UB034,ground_hazard,uneven_bricks,1280,1280,1,320,590,950,850,annotation_accepted,datasets\v1751_hazard_import\images\ground_hazard\uneven_bricks\UB034.jpg,commons_3d528fff8ce788e0
+UB035,ground_hazard,uneven_bricks,1280,1707,1,710,1400,1010,1650,annotation_accepted,datasets\v1751_hazard_import\images\ground_hazard\uneven_bricks\UB035.jpg,commons_568346f2315342ce
+UB035,ground_hazard,uneven_bricks,1280,1707,2,418,914,452,950,annotation_accepted,datasets\v1751_hazard_import\images\ground_hazard\uneven_bricks\UB035.jpg,commons_568346f2315342ce

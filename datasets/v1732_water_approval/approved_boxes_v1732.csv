@@ -1,0 +1,4 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+WP035,ground_hazard,water_or_puddle,1200,1600,1,180,512,1116,1392,annotation_accepted
+WP035,ground_hazard,water_or_puddle,1200,1600,2,0,0,275,265,annotation_accepted
+WP036,ground_hazard,water_or_puddle,768,1024,1,361,512,660,1024,annotation_accepted

@@ -1,0 +1,9 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+OD030,ground_hazard,open_drain,1280,1707,1,275,565,410,1050,provisional
+OD030,ground_hazard,open_drain,1280,1707,2,465,900,610,1060,provisional
+OD030,ground_hazard,open_drain,1280,1707,3,525,1150,765,1405,provisional
+OD030,ground_hazard,open_drain,1280,1707,4,720,1590,975,1707,provisional
+OD036,ground_hazard,open_drain,1280,960,1,970,438,1100,467,provisional
+OD036,ground_hazard,open_drain,1280,960,2,960,510,1125,615,provisional
+OD036,ground_hazard,open_drain,1280,960,3,945,680,1240,960,provisional
+OD041,ground_hazard,open_drain,1280,1707,1,120,430,865,1707,provisional

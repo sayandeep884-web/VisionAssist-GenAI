@@ -1,0 +1,4 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status,image_file,scene_group
+OD036,ground_hazard,open_drain,1280,960,1,970,438,1100,467,annotation_accepted,datasets\v1758_hazard_import\images\ground_hazard\open_drain\OD036.jpg,commons_b513646d238b5ba7
+OD036,ground_hazard,open_drain,1280,960,2,960,510,1125,615,annotation_accepted,datasets\v1758_hazard_import\images\ground_hazard\open_drain\OD036.jpg,commons_b513646d238b5ba7
+OD036,ground_hazard,open_drain,1280,960,3,945,680,1240,960,annotation_accepted,datasets\v1758_hazard_import\images\ground_hazard\open_drain\OD036.jpg,commons_b513646d238b5ba7

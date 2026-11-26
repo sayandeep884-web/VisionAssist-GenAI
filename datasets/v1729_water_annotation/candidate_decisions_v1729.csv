@@ -1,0 +1,5 @@
+﻿image_id,decision,provisional_boxes,training_eligible,reason
+WP035,pending_annotation_review,1,no,Main puddle annotated provisionally
+WP036,pending_annotation_review,1,no,Main puddle annotated provisionally
+WP037,pending_annotation_review,1,no,Main puddle annotated provisionally
+WP038,conditional,0,no,Standing water and wet mud boundaries ambiguous
