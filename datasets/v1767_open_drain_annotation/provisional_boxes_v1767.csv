@@ -1,0 +1,2 @@
+image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+OD057,ground_hazard,open_drain,1280,1707,1,755,525,1280,1450,provisional
