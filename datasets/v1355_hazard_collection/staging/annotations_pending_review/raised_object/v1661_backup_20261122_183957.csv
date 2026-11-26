@@ -1,0 +1,9 @@
+image_id,object_class,x1,y1,x2,y2
+BL026,bollard,513,569,634,853
+BL026,bollard,133,545,220,819
+BL027,bollard,512,755,1149,934
+BL027,bollard,346,691,654,726
+TC026,traffic_cone,462,334,621,675
+TC026,traffic_cone,291,7,329,72
+TC027,traffic_cone,385,1152,601,1520
+BC026,bicycle,260,1280,725,1643

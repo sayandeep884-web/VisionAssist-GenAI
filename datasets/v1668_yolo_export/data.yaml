@@ -1,0 +1,22 @@
+path: .
+names:
+  0: broken_pavement
+  1: open_drain
+  2: pothole
+  3: uneven_bricks
+  4: water_or_puddle
+  5: bicycle
+  6: bollard
+  7: chair
+  8: suitcase
+  9: traffic_cone
+  10: bicycle_symbol
+  11: painted_text
+  12: pedestrian_crossing
+  13: road_arrow
+  14: stop_line
+  15: building_shadow
+  16: person_shadow
+  17: pole_shadow
+  18: tree_shadow
+  19: vehicle_shadow

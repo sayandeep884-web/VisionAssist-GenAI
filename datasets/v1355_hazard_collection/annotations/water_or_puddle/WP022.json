@@ -1,0 +1,15 @@
+{
+  "image_id": "WP022",
+  "category": "ground_hazard",
+  "subtype": "water_or_puddle",
+  "image_width": 1280,
+  "image_height": 1707,
+  "bbox_xyxy": [
+    45,
+    300,
+    1270,
+    1140
+  ],
+  "bbox_format": "xyxy_pixels",
+  "review_status": "reviewed_approximate"
+}

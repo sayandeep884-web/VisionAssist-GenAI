@@ -1,0 +1,5 @@
+image_id,category,subtype,original_filename,staged_filename,width,height,sha256,source_page_url,photographer,license,license_url,scene_group,validation_status,review_status
+UB021,ground_hazard,uneven_bricks,UB021.jpg,UB021.jpg,2321,3119,1dd7b0512e50bce3e6f8c2f556b8fc60eb398c8611faa555526d9ae4bc2b47d9,,,,,,passed,pending_source_and_visual_review
+UB022,ground_hazard,uneven_bricks,UB022.jpg,UB022.jpg,3264,2448,f0d566f278ff1bd996fff6f500717438df3557fec8a2bcf703189bacc1171c6a,,,,,,passed,pending_source_and_visual_review
+UB023,ground_hazard,uneven_bricks,UB023.jpg,UB023.jpg,563,1000,526d9b15079ce4a24e4ae96a8e9e2e133c77ba10c1cf110cd1fcb6911e7a1ed9,,,,,,passed,pending_source_and_visual_review
+UB024,ground_hazard,uneven_bricks,UB024.jpg,UB024.jpg,3264,2448,0fc7ba75b5ee81218a5474eaf38e3c23af52c0ca09e8d3cff38c31cf5eac5584,,,,,,passed,pending_source_and_visual_review

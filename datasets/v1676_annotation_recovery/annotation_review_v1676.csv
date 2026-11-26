@@ -1,0 +1,52 @@
+image_id,category,subtype,original_status,review_decision,training_eligible,review_reason,required_action
+P001,ground_hazard,pothole,pilot_accepted,accepted,yes,Pothole correctly localized,No immediate annotation correction identified
+P002,ground_hazard,broken_pavement,pilot_accepted,accepted,yes,Major pavement cracks correctly boxed,No immediate annotation correction identified
+P003,ground_hazard,uneven_bricks,pilot_accepted,accepted,yes,Uneven bricks correctly localized,No immediate annotation correction identified
+P004,ground_hazard,open_drain,pilot_qualified,accepted,yes,Open drain correctly localized,No immediate annotation correction identified
+P006,raised_object,bicycle,pilot_qualified,conditional,no,Additional bicycles require annotation review,Review annotation completeness or correct bounding box
+P007,raised_object,bollard,pilot_qualified,conditional,no,Additional bollards visible,Review annotation completeness or correct bounding box
+P008,raised_object,traffic_cone,pilot_accepted,accepted,yes,Traffic cone correctly localized,No immediate annotation correction identified
+P009,raised_object,suitcase,pilot_accepted,conditional,no,Additional luggage requires annotation review,Review annotation completeness or correct bounding box
+P010,raised_object,chair,pilot_qualified,conditional,no,Additional chairs visible,Review annotation completeness or correct bounding box
+P011,flat_marking,pedestrian_crossing,pilot_qualified,accepted,yes,Crossing stripes are adequately boxed,none
+P012,flat_marking,road_arrow,pilot_accepted,accepted,yes,Road arrow correctly localized,No immediate annotation correction identified
+P013,flat_marking,stop_line,pilot_qualified,hold,no,Stop-line classification and bounding box uncertain,Verify class and bounding box before approval
+P014,flat_marking,bicycle_symbol,pilot_qualified,accepted,yes,Bicycle symbol correctly localized,No immediate annotation correction identified
+P015,flat_marking,painted_text,pilot_accepted,accepted,yes,Painted STOP text correctly localized,No immediate annotation correction identified
+P016,shadow,person_shadow,pilot_qualified,accepted,yes,Person shadow correctly localized,No immediate annotation correction identified
+P017,shadow,tree_shadow,pilot_qualified,conditional,no,Tree shadow class is correct; annotation is not exhaustive,check_annotation_completeness
+P018,shadow,pole_shadow,pilot_qualified,accepted,yes,Pole shadow correctly localized,No immediate annotation correction identified
+P019,shadow,building_shadow,pilot_qualified,conditional,no,Building shadow bounding box requires correction,Review annotation completeness or correct bounding box
+P020,shadow,vehicle_shadow,pilot_qualified,hold,no,Large shadow is visible but vehicle origin is unverified,verify_class
+P021,ground_hazard,pothole,qualified,hold,no,Pothole classification uncertain,Verify class and bounding box before approval
+P022,ground_hazard,pothole,qualified,conditional,no,Foreground pothole is plausible; additional road damage may need annotation,check_annotation_completeness
+BP021,ground_hazard,broken_pavement,qualified,accepted,yes,Damaged pavement correctly localized,No immediate annotation correction identified
+BP022,ground_hazard,broken_pavement,qualified,accepted,yes,Cracked pavement correctly localized,No immediate annotation correction identified
+BP023,ground_hazard,broken_pavement,qualified,accepted,yes,Broken pavement correctly localized,No immediate annotation correction identified
+BP024,ground_hazard,broken_pavement,qualified,accepted,yes,Exposed pavement damage correctly localized,No immediate annotation correction identified
+BP025,ground_hazard,broken_pavement,qualified,accepted,yes,Damaged pavement correctly localized,No immediate annotation correction identified
+OD021,ground_hazard,open_drain,qualified,accepted,yes,Open drain correctly localized,No immediate annotation correction identified
+OD023,ground_hazard,open_drain,pilot_qualified,accepted,yes,Drainage channel correctly localized,No immediate annotation correction identified
+OD022,ground_hazard,open_drain,pilot_qualified,conditional,no,Water-filled roadside channel; structure partly obscured,refine_box_and_verify_class
+OD024,ground_hazard,open_drain,pilot_qualified,accepted,yes,Open drainage channel correctly localized,No immediate annotation correction identified
+UB021,ground_hazard,uneven_bricks,pilot_qualified,accepted,yes,Uneven paving blocks correctly localized,No immediate annotation correction identified
+UB023,ground_hazard,uneven_bricks,pilot_qualified,accepted,yes,Displaced paving blocks correctly localized,No immediate annotation correction identified
+UB024,ground_hazard,uneven_bricks,pilot_qualified,accepted,yes,Loose paving bricks correctly localized,No immediate annotation correction identified
+BL021,raised_object,bollard,pilot_qualified,accepted,yes,Both bollards annotated; visual and label validation passed,"Use corrected V16.74 label, not original export label"
+BL022,raised_object,bollard,pilot_qualified,accepted,yes,Foreground bollard correctly localized,No immediate annotation correction identified
+BL024,raised_object,bollard,pilot_qualified,accepted,yes,Four black-and-yellow bollards annotated; visual and YOLO-format validation passed,Use corrected V16.75 BL024 label for training; do not use original single-object label
+BL025,raised_object,bollard,pilot_qualified,accepted,yes,Two flexible bollards annotated; visual and YOLO-format validation passed,Use corrected V16.76 BL025 label for training; do not use original single-object label
+TC024,raised_object,traffic_cone,pilot_qualified,accepted,yes,Traffic cone correctly localized,No immediate annotation correction identified
+TC025,raised_object,traffic_cone,pilot_qualified,conditional,no,Additional traffic cone visible,Review annotation completeness or correct bounding box
+BC023,raised_object,bicycle,pilot_qualified,conditional,no,Overlapping bicycles require annotation review,Review annotation completeness or correct bounding box
+BL026,raised_object,bollard,pilot_qualified,conditional,no,Additional bollard visible,Review annotation completeness or correct bounding box
+TC026,raised_object,traffic_cone,pilot_qualified,accepted,yes,Traffic cone correctly localized,No immediate annotation correction identified
+TC027,raised_object,traffic_cone,pilot_qualified,accepted,yes,Traffic cone correctly localized,No immediate annotation correction identified
+BC026,raised_object,bicycle,pilot_qualified,conditional,no,Additional bicycles visible,Review annotation completeness or correct bounding box
+CH027,raised_object,chair,pilot_qualified,accepted,yes,Chair correctly localized,No immediate annotation correction identified
+CH028,raised_object,chair,pilot_qualified,accepted,yes,Chair is correctly localized,none
+SC027,raised_object,suitcase,pilot_qualified,accepted,yes,Rolling suitcase correctly localized,No immediate annotation correction identified
+SC028,raised_object,suitcase,pilot_qualified,accepted,yes,Distant suitcase is correctly localized,none
+SC029,raised_object,suitcase,pilot_qualified,accepted,yes,Suitcase is correctly localized,none
+PH027,ground_hazard,pothole,pilot_qualified,accepted,yes,Large pothole correctly localized,No immediate annotation correction identified
+PH031,ground_hazard,pothole,pilot_qualified,accepted,yes,Road cavity correctly localized,No immediate annotation correction identified

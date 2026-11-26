@@ -1,0 +1,9 @@
+image_id,category,subtype,original_status,review_decision,review_reason,required_action,training_eligible,review_date
+P011,flat_marking,pedestrian_crossing,pilot_qualified,accepted,Crossing stripes are adequately boxed,none,yes,2026-11-22
+P017,shadow,tree_shadow,pilot_qualified,conditional,Tree shadow class is correct; annotation is not exhaustive,check_annotation_completeness,no,2026-11-22
+P020,shadow,vehicle_shadow,pilot_qualified,hold,Large shadow is visible but vehicle origin is unverified,verify_class,no,2026-11-22
+P022,ground_hazard,pothole,qualified,conditional,Foreground pothole is plausible; additional road damage may need annotation,check_annotation_completeness,no,2026-11-22
+OD022,ground_hazard,open_drain,pilot_qualified,conditional,Water-filled roadside channel; structure partly obscured,refine_box_and_verify_class,no,2026-11-22
+CH028,raised_object,chair,pilot_qualified,accepted,Chair is correctly localized,none,yes,2026-11-22
+SC028,raised_object,suitcase,pilot_qualified,accepted,Distant suitcase is correctly localized,none,yes,2026-11-22
+SC029,raised_object,suitcase,pilot_qualified,accepted,Suitcase is correctly localized,none,yes,2026-11-22
