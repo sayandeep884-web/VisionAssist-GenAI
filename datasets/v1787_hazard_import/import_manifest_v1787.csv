@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,filename,image_file,source_page_url,photographer,license,license_url,scene_group,sha256,width,height,box_count,status,training_eligible
+BP026,ground_hazard,broken_pavement,BP026.jpg,datasets\v1787_hazard_import\images\ground_hazard\broken_pavement\BP026.jpg,https://commons.wikimedia.org/wiki/File:2008-06-28_Broken_sidewalk.jpg,Ildar Sagdejev (Specious),CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0,commons_ab7936ca4471ddd6,7ed3eaf86da1180f0f7a142563fa2904182c1742051f68ae5f997be2b64d1d49,1280,853,1,imported_annotation_accepted,no

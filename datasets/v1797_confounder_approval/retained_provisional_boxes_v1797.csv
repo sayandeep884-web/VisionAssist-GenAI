@@ -1,0 +1,6 @@
+image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+SL021,flat_marking,stop_line,1280,960,SL021_B01,75,350,785,435,retained_provisional
+SL021,flat_marking,stop_line,1280,960,SL021_B02,745,152,1005,185,retained_provisional
+SL021,flat_marking,bicycle_symbol,1280,960,SL021_B03,780,222,1095,360,retained_provisional
+SL021,flat_marking,pedestrian_crossing,1280,960,SL021_B04,0,0,930,212,retained_provisional
+RA021,flat_marking,road_arrow,1280,960,RA021_B01,265,435,503,528,retained_provisional

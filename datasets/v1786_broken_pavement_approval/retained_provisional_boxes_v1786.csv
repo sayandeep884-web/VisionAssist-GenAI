@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+BP033,ground_hazard,broken_pavement,1280,1707,1,0,0,1180,1707,retained_provisional

@@ -1,0 +1,11 @@
+﻿image_id,category,subtype,image_file,integrity,historical_review,historical_training_eligible,current_training_eligible
+P014,flat_marking,bicycle_symbol,datasets\v1355_hazard_collection\images\flat_marking\bicycle_symbol\datasets\v1355_hazard_collection\images\flat_marking\bicycle_symbol\P014.jpg,MISSING,accepted,yes,not_verified
+P015,flat_marking,painted_text,datasets\v1355_hazard_collection\images\flat_marking\painted_text\datasets\v1355_hazard_collection\images\flat_marking\painted_text\P015.jpg,MISSING,accepted,yes,not_verified
+P011,flat_marking,pedestrian_crossing,datasets\v1355_hazard_collection\images\flat_marking\pedestrian_crossing\datasets\v1355_hazard_collection\images\flat_marking\pedestrian_crossing\P011.jpg,MISSING,accepted,yes,not_verified
+P012,flat_marking,road_arrow,datasets\v1355_hazard_collection\images\flat_marking\road_arrow\datasets\v1355_hazard_collection\images\flat_marking\road_arrow\P012.jpg,MISSING,accepted,yes,not_verified
+P013,flat_marking,stop_line,datasets\v1355_hazard_collection\images\flat_marking\stop_line\datasets\v1355_hazard_collection\images\flat_marking\stop_line\P013.jpg,MISSING,hold,no,not_verified
+P019,shadow,building_shadow,datasets\v1355_hazard_collection\images\shadow\building_shadow\datasets\v1355_hazard_collection\images\shadow\building_shadow\P019.jpg,MISSING,conditional,no,not_verified
+P016,shadow,person_shadow,datasets\v1355_hazard_collection\images\shadow\person_shadow\datasets\v1355_hazard_collection\images\shadow\person_shadow\P016.jpg,MISSING,accepted,yes,not_verified
+P018,shadow,pole_shadow,datasets\v1355_hazard_collection\images\shadow\pole_shadow\datasets\v1355_hazard_collection\images\shadow\pole_shadow\P018.jpg,MISSING,accepted,yes,not_verified
+P017,shadow,tree_shadow,datasets\v1355_hazard_collection\images\shadow\tree_shadow\datasets\v1355_hazard_collection\images\shadow\tree_shadow\P017.jpg,MISSING,conditional,no,not_verified
+P020,shadow,vehicle_shadow,datasets\v1355_hazard_collection\images\shadow\vehicle_shadow\datasets\v1355_hazard_collection\images\shadow\vehicle_shadow\P020.jpg,MISSING,hold,no,not_verified

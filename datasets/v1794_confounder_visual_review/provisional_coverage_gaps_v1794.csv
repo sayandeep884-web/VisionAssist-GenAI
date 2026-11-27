@@ -1,0 +1,11 @@
+﻿subtype,additional_target,selected_for_annotation,provisional_shortfall,new_approved_images
+stop_line,2,2,0,0
+building_shadow,2,0,2,0
+tree_shadow,2,1,1,0
+vehicle_shadow,2,0,2,0
+bicycle_symbol,1,2,0,0
+painted_text,1,1,0,0
+pedestrian_crossing,1,1,0,0
+road_arrow,1,2,0,0
+person_shadow,1,0,1,0
+pole_shadow,1,0,1,0

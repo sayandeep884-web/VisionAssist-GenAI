@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,filename,image_file,source_page_url,photographer,license,license_url,scene_group,sha256,width,height,box_count,status,training_eligible
+PH054,ground_hazard,pothole,PH054.jpg,datasets\v1780_hazard_import\images\ground_hazard\pothole\PH054.jpg,https://commons.wikimedia.org/wiki/File:Pothole_in_Moor_Road_-_geograph.org.uk_-_8279450.jpg,Hugh Venables,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0,commons_2d26d803c473ab4c,9a7a99e14ed70350707b04d0e6eb5c4edb65ea27b9d0f8d3b52e7664bd2970b9,1280,841,1,imported_annotation_accepted,no

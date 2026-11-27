@@ -1,0 +1,13 @@
+﻿image_id,subtype,review_decision,import_eligible,training_eligible,reason
+SL023,stop_line,conditional,no,no,Mixed text and arrow markings; stop line ambiguous
+BS021,building_shadow,rejected,no,no,Architecture dominates; insufficient ground shadow
+BS022,building_shadow,conditional,no,no,Mixed building and tree shadows
+BS023,building_shadow,conditional,no,no,Ground shadow casting source uncertain
+TS022,tree_shadow,conditional,no,no,Unresolved near-duplicate flag with dHash distance zero
+VS021,vehicle_shadow,conditional,no,no,Apparent vehicle shadow predominantly on wall
+VS024,vehicle_shadow,rejected,no,no,Fallen tree trunks rather than vehicle shadows
+BYS021,bicycle_symbol,conditional,no,no,Bicycle symbol crossed out by yellow markings
+PC021,pedestrian_crossing,rejected,no,no,Tram marking rather than pedestrian crossing
+PLS021,pole_shadow,conditional,no,no,Predominantly tree shadows; pole shadow unclear
+PLS022,pole_shadow,conditional,no,no,Signpost shadow on grass; limited walkway relevance
+PLS023,pole_shadow,rejected,no,no,No sufficiently distinct pole shadow visible

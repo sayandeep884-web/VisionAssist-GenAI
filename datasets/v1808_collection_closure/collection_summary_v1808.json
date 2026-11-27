@@ -1,0 +1,44 @@
+{
+  "registered_manifests": 11,
+  "registered_images": 76,
+  "original_registered_images": 56,
+  "controlled_imports": 20,
+  "hash_verified_images": 76,
+  "represented_subtypes": 20,
+  "categories": {
+    "ground_hazard": 39,
+    "raised_object": 21,
+    "flat_marking": 10,
+    "shadow": 6
+  },
+  "subtypes": {
+    "pothole": 7,
+    "broken_pavement": 7,
+    "uneven_bricks": 10,
+    "open_drain": 8,
+    "water_or_puddle": 7,
+    "bicycle": 3,
+    "bollard": 6,
+    "traffic_cone": 5,
+    "suitcase": 4,
+    "chair": 3,
+    "pedestrian_crossing": 2,
+    "road_arrow": 2,
+    "stop_line": 1,
+    "bicycle_symbol": 3,
+    "painted_text": 2,
+    "person_shadow": 1,
+    "tree_shadow": 2,
+    "pole_shadow": 1,
+    "building_shadow": 1,
+    "vehicle_shadow": 1
+  },
+  "verified_provenance_exceptions": 1,
+  "public_redistribution_blocked_ids": [
+    "OD021"
+  ],
+  "collection_status": "pilot_collection_closed",
+  "training_readiness": "pending_final_audit",
+  "new_training_approvals": 0,
+  "integrity_issues": 0
+}

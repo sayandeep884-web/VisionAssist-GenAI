@@ -1,0 +1,11 @@
+﻿category,subtype,registered_images,historically_accepted,pilot_target,proposed_additional_images,training_ready
+flat_marking,stop_line,1,0,2,2,not_verified
+shadow,building_shadow,1,0,2,2,not_verified
+shadow,tree_shadow,1,0,2,2,not_verified
+shadow,vehicle_shadow,1,0,2,2,not_verified
+flat_marking,bicycle_symbol,1,1,2,1,not_verified
+flat_marking,painted_text,1,1,2,1,not_verified
+flat_marking,pedestrian_crossing,1,1,2,1,not_verified
+flat_marking,road_arrow,1,1,2,1,not_verified
+shadow,person_shadow,1,1,2,1,not_verified
+shadow,pole_shadow,1,1,2,1,not_verified

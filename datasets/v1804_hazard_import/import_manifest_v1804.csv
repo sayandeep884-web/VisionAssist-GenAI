@@ -1,0 +1,2 @@
+image_id,category,subtype,filename,image_file,source_page_url,photographer,license,license_url,scene_group,sha256,width,height,box_count,status,training_eligible
+TS027,shadow,tree_shadow,TS027.jpg,datasets\v1804_hazard_import\images\shadow\tree_shadow\TS027.jpg,https://commons.wikimedia.org/wiki/File:Perspective_Pathway_(216065767).jpeg,Harry Small,CC BY 3.0,https://creativecommons.org/licenses/by/3.0,commons_4bc19e7534b1510d,8884e7bc22672fedda6b4ff4aa9fd9a843a0392611dd920c426c995f407fd155,1280,1912,4,imported_annotation_accepted,no

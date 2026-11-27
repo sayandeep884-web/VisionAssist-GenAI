@@ -1,0 +1,5 @@
+﻿proposed_class_id,proposed_class_name,images,bounding_boxes,scene_groups,coverage_status
+0,ground_hazard,31,35,28,limited_pilot
+1,raised_object,18,26,18,limited_pilot
+2,flat_marking,9,11,9,limited_pilot
+3,shadow,2,2,2,very_sparse

@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status,image_file,scene_group
+BP026,ground_hazard,broken_pavement,1280,853,1,350,505,700,605,annotation_accepted,datasets\v1787_hazard_import\images\ground_hazard\broken_pavement\BP026.jpg,commons_ab7936ca4471ddd6

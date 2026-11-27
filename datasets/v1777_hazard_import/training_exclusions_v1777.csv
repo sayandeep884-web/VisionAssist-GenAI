@@ -1,0 +1,10 @@
+﻿image_id,review_decision,import_eligible,training_eligible,reason
+PH032,conditional,no,no,Gravel-filled depression; class uncertain
+PH034,conditional,no,no,Warning post partially obstructs pothole; raised-object annotation review required
+PH035,conditional,no,no,Multiple small depressions and water-filled hazards
+PH048,conditional,no,no,Exposed paving blocks; ambiguous pothole boundaries
+PH049,conditional,no,no,Extensive surrounding pavement damage; annotation completeness uncertain
+PH051,conditional,no,no,Water obscures pothole boundaries
+PH053,rejected,no,no,Appears filled or repaired
+PH057,conditional,no,no,Additional distant potential pothole; water and pavement damage ambiguity
+PH058,conditional,no,no,Diffuse surface damage; isolated pothole unclear

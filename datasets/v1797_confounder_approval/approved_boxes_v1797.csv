@@ -1,0 +1,8 @@
+image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+BYS022,flat_marking,bicycle_symbol,1000,800,BYS022_B01,118,427,330,480,annotation_accepted
+BYS023,flat_marking,bicycle_symbol,1280,1707,BYS023_B01,335,315,1170,1480,annotation_accepted
+PT022,flat_marking,painted_text,1280,960,PT022_B01,368,418,935,555,annotation_accepted
+PT022,flat_marking,road_arrow,1280,960,PT022_B02,587,282,648,304,annotation_accepted
+PC022,flat_marking,pedestrian_crossing,1280,853,PC022_B01,0,202,1250,722,annotation_accepted
+RA023,flat_marking,road_arrow,1280,714,RA023_B01,295,25,1028,212,annotation_accepted
+RA023,flat_marking,road_arrow,1280,714,RA023_B02,12,160,1265,685,annotation_accepted

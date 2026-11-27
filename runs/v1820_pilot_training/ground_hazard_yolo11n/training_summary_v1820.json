@@ -1,0 +1,25 @@
+{
+  "version": "V18.20",
+  "base_model": "models\\yolo11n.pt",
+  "dataset": "datasets\\v1819_final_pilot_dataset\\data.yaml",
+  "maximum_epochs": 50,
+  "batch_size": 2,
+  "image_size": 640,
+  "device": "cpu",
+  "cpu_threads": 2,
+  "random_seed": 42,
+  "training_images": 32,
+  "validation_images": 7,
+  "reserved_test_images": 7,
+  "training_minutes": 3.74,
+  "best_model": "runs\\v1820_pilot_training\\ground_hazard_yolo11n\\weights\\best.pt",
+  "best_model_sha256": "d41925d875626bc730161d2e971599d4658edd368171b0c5fb21d89f8f975e48",
+  "last_model": "runs\\v1820_pilot_training\\ground_hazard_yolo11n\\weights\\last.pt",
+  "results_csv": "runs\\v1820_pilot_training\\ground_hazard_yolo11n\\results.csv",
+  "class_mapping": {
+    "0": "ground_hazard"
+  },
+  "protected_file_integrity": "PASS",
+  "independent_test_completed": false,
+  "deployment_approved": false
+}

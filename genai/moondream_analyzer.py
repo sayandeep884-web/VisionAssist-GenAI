@@ -79,14 +79,14 @@ Do not return JSON.
             "keep_alive": "10m",
             "options": {
                 "temperature": 0.1,
-                "num_predict": 180
+                "num_predict": 120
             }
         }
 
         response = requests.post(
             OLLAMA_URL,
             json=payload,
-            timeout=90
+            timeout=(2, 30)
         )
 
         response.raise_for_status()

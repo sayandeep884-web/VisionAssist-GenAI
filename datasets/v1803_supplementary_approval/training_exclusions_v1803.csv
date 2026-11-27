@@ -1,0 +1,25 @@
+image_id,decision,import_eligible,training_eligible,reason
+SL025,rejected,no,no,No clear stop line
+SL026,excluded_before_review,no,no,Construction-focused scene
+BS025,excluded_before_review,no,no,Tree shadow rather than building shadow
+BS026,excluded_before_review,no,no,Likely person shadow
+BS027,rejected,no,no,Aerial perspective
+BS028,rejected,no,no,Wall shadow
+BS029,excluded_before_review,no,no,Ferris wheel rather than building shadow
+TS025,conditional,no,no,Mixed barriers and shadows
+TS026,excluded_before_review,no,no,Artificial street-light shadows
+TS028,conditional,no,no,Mixed shadows and damaged pavement
+TS029,rejected,no,no,No isolated tree shadow
+VS025,rejected,no,no,No vehicle shadow
+VS026,rejected,no,no,Tree shadows on grass
+VS027,conditional,no,no,Uncertain shadow source
+VS028,rejected,no,no,Headlight illumination
+VS029,conditional,no,no,Vehicle shadow not separable
+PS025,rejected,no,no,Plant-focused image
+PS026,excluded_before_review,no,no,Elephant-focused scene
+PS027,rejected,no,no,No identifiable person shadow
+PS028,rejected,no,no,No identifiable person shadow
+PLS025,conditional,no,no,Mixed shadow sources
+PLS026,rejected,no,no,No isolated pole shadow
+PLS027,rejected,no,no,Architectural shadows
+PLS028,conditional,no,no,Overlapping railing and pole shadows

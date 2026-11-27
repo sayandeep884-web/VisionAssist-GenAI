@@ -44,147 +44,162 @@ def create_fallback_response(navigation):
 
 def validate_response(response, navigation):
     """
-    Validates both obstacle position and movement direction.
-    Rejects ambiguous, incorrect, or conflicting instructions.
+    Conservative allowlist-based voice instruction validator.
+
+    Only explicitly approved sentence structures are accepted.
+    All other generated responses trigger deterministic fallback.
     """
 
-    if not response or not isinstance(response, str):
+    if not isinstance(response, str) or not response.strip():
         return False
 
-    response_lower = response.lower().strip()
-    direction = navigation.get("direction")
+    if len(response) > 160:
+        return False
 
-    closest_detection = navigation.get("closest_detection")
+    if "\n" in response or "\r" in response:
+        return False
 
-    obstacle_position = (
-        closest_detection.get("position")
-        if closest_detection
-        else None
+    text = response.strip()
+
+    # Allow a single pair of surrounding quotation marks.
+    if (
+        len(text) >= 2
+        and text[0] == text[-1]
+        and text[0] in ['"', "'"]
+    ):
+        text = text[1:-1].strip()
+
+    if not text.isascii():
+        return False
+
+    text = re.sub(
+        r"[ \t]+",
+        " ",
+        text.lower()
     )
 
-    # Basic quality checks
-    if len(response.split()) > 12:
+    if len(text.split()) > 10:
         return False
 
-    forbidden_phrases = [
-        "never change",
-        "verified direction",
-        "system prompt",
-        "instruction:",
-        "direction:",
-        "urgency:",
-        "reason:"
-    ]
+    direction = navigation.get("direction")
+    urgency = navigation.get("urgency")
 
-    for phrase in forbidden_phrases:
-        if phrase in response_lower:
-            return False
+    closest = navigation.get(
+        "closest_detection"
+    ) or {}
 
-    # Obstacle position validation
-    position_patterns = {
-        "left": [
-            r"\bon\s+(?:(?:your|the)\s+)?left\b",
-            r"\bto\s+(?:your\s+)?left\b",
-            r"\bleft\s+side\b",
-            r"\bobstacle\s+(?:detected\s+)?(?:on\s+)?(?:your\s+|the\s+)?left\b"
-        ],
-        "right": [
-            r"\bon\s+(?:(?:your|the)\s+)?right\b",
-            r"\bto\s+(?:your\s+)?right\b",
-            r"\bright\s+side\b",
-            r"\bobstacle\s+(?:detected\s+)?(?:on\s+)?(?:your\s+|the\s+)?right\b"
-        ],
-        "center": [
-            r"\bahead\b",
-            r"\bin\s+front(?:\s+of\s+you)?\b",
-            r"\bin\s+the\s+center\b",
-            r"\bin\s+the\s+centre\b"
-        ]
+    position = closest.get("position")
+
+    obstacle = str(
+        closest.get("object", "obstacle")
+    ).strip().lower()
+
+    # Only safe literal object names are included in patterns.
+    if not re.fullmatch(
+        r"[a-z]+(?:[ -][a-z]+){0,3}",
+        obstacle
+    ):
+        obstacle = "obstacle"
+
+    forbidden_object_words = {
+        "left", "right", "stop", "forward",
+        "backward", "move", "turn", "go",
+        "not", "never", "then", "clear",
+        "safe", "walk", "run", "continue"
     }
 
-    # Movement direction validation
-    movement_patterns = {
-        "right": r"\b(move|turn|go)\s+(to the\s+)?right\b",
-        "left": r"\b(move|turn|go)\s+(to the\s+)?left\b",
-        "stop": r"\bstop\b",
-        "forward": r"\b(continue forward|move forward|go forward|go straight|walk straight)\b"
-    }
+    if forbidden_object_words.intersection(
+        re.findall(r"[a-z]+", obstacle)
+    ):
+        obstacle = "obstacle"
 
-    if direction in ["left", "right", "stop"]:
+    object_pattern = (
+        r"(?:obstacle|"
+        + re.escape(obstacle)
+        + r")"
+    )
 
-        if not obstacle_position:
-            return False
+    # Reject unsupported or inconsistent navigation inputs.
+    if direction == "right" and position != "left":
+        return False
 
-        if obstacle_position not in position_patterns:
-            return False
+    if direction == "left" and position != "right":
+        return False
 
-        # Verify expected obstacle position
-        expected_position = position_patterns[obstacle_position]
+    if direction == "stop" and position != "center":
+        return False
 
-        if not any(
-            re.search(pattern, response_lower)
-            for pattern in expected_position
-        ):
-            return False
+    if direction not in {"left", "right", "stop"}:
+        return False
 
-        # Reject contradictory obstacle positions
-        for position, patterns in position_patterns.items():
+    patterns = []
 
-            if position == obstacle_position:
-                continue
+    if direction in {"left", "right"}:
 
-            if any(
-                re.search(pattern, response_lower)
-                for pattern in patterns
-            ):
-                return False
+        side = position
 
-    # Direction-specific validation
-    if direction == "right":
+        obstacle_clause = (
+            rf"(?:{object_pattern})"
+            rf"(?: detected)?"
+            rf" on (?:your |the )?{side}"
+        )
 
-        if not re.search(movement_patterns["right"], response_lower):
-            return False
+        if urgency == "high":
 
-        if re.search(movement_patterns["left"], response_lower):
-            return False
+            movement = (
+                rf"(?:please )?"
+                rf"(?:move|turn) {direction}"
+                rf"(?: now| immediately)"
+            )
 
-        if re.search(movement_patterns["stop"], response_lower):
-            return False
+        else:
 
-    elif direction == "left":
+            movement = (
+                rf"(?:please )?"
+                rf"(?:move|turn) {direction}"
+                rf"(?: now| immediately)?"
+            )
 
-        if not re.search(movement_patterns["left"], response_lower):
-            return False
-
-        if re.search(movement_patterns["right"], response_lower):
-            return False
-
-        if re.search(movement_patterns["stop"], response_lower):
-            return False
+        patterns.extend([
+            rf"{obstacle_clause}[.,;] {movement}[.!]?",
+            rf"{movement}[.,;] {obstacle_clause}[.!]?",
+            rf"{movement}[.,;] avoid (?:the )?"
+            rf"{object_pattern} on (?:your |the )?"
+            rf"{side}[.!]?"
+        ])
 
     elif direction == "stop":
 
-        if not re.search(movement_patterns["stop"], response_lower):
-            return False
+        obstacle_clause = (
+            rf"{object_pattern}"
+            rf"(?: detected)?"
+            rf" (?:ahead|in front of you|"
+            rf"in the center|in the centre)"
+        )
 
-        if (
-            re.search(movement_patterns["left"], response_lower)
-            or re.search(movement_patterns["right"], response_lower)
-        ):
-            return False
+        if urgency == "high":
 
-    elif direction == "forward":
+            stop_clause = (
+                r"(?:please )?stop"
+                r"(?: now| immediately)"
+            )
 
-        if not re.search(movement_patterns["forward"], response_lower):
-            return False
+        else:
 
-        if any(word in response_lower for word in ["left", "right", "stop"]):
-            return False
+            stop_clause = (
+                r"(?:please )?stop"
+                r"(?: now| immediately)?"
+            )
 
-    else:
-        return False
+        patterns.extend([
+            rf"{stop_clause}[.,;] {obstacle_clause}[.!]?",
+            rf"{obstacle_clause}[.,;] {stop_clause}[.!]?"
+        ])
 
-    return True
+    return any(
+        re.fullmatch(pattern, text)
+        for pattern in patterns
+    )
 
 
 def generate_navigation_response(navigation, metadata=None):
@@ -281,7 +296,7 @@ Generate the instruction now.
         response = requests.post(
             OLLAMA_URL,
             json=payload,
-            timeout=30
+            timeout=(2, 5)
         )
 
         response.raise_for_status()

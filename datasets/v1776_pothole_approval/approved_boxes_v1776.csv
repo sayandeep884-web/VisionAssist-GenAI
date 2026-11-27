@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+PH056,ground_hazard,pothole,1280,889,1,440,480,720,620,annotation_accepted

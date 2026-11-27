@@ -14,6 +14,9 @@ from computer_vision.midas_depth import estimate_depth
 from computer_vision.density_checker import classify_scene
 from computer_vision.navigation import make_navigation_decision
 from computer_vision.alert_manager import AlertManager
+from computer_vision.ground_hazard_shadow_worker import (
+    GroundHazardShadowWorker
+)
 
 from genai.response_generator import generate_navigation_response
 from genai.moondream_analyzer import analyze_scene
@@ -29,6 +32,26 @@ moondream_executor = ThreadPoolExecutor(max_workers=1)
 
 # Prevent simultaneous CSV read/write operations.
 csv_lock = threading.Lock()
+
+# Prevent unbounded background task accumulation.
+moondream_slot = threading.BoundedSemaphore(1)
+
+MOONDREAM_ROW_WAIT_SECONDS = 45
+
+
+def cleanup_capture(image_path):
+
+    try:
+        if os.path.exists(image_path):
+            os.remove(image_path)
+
+    except OSError as error:
+
+        print(
+            "[Capture Cleanup] Could not remove image:",
+            error
+        )
+
 
 
 # =====================================================
@@ -293,48 +316,74 @@ def run_moondream_background(
 
     try:
 
-        print(
-            "\n[Background] Moondream analysis started."
+        try:
+
+            print(
+                "\n[Background] Moondream analysis started."
+            )
+
+            moondream_info = analyze_scene(image_path)
+
+        except Exception as error:
+
+            print(
+                "[Background] Moondream failed:",
+                error
+            )
+
+            moondream_info = {
+                "status": "failed",
+                "description": "",
+                "possible_hazards": [],
+                "uncertainties": [],
+                "latency": 0.0
+            }
+
+        if not row_saved_event.wait(
+            timeout=MOONDREAM_ROW_WAIT_SECONDS
+        ):
+
+            print(
+                "[Background] Evaluation row wait timed out."
+            )
+
+            return
+
+        row_timestamp = timestamp_holder.get(
+            "timestamp"
         )
 
-        moondream_info = analyze_scene(image_path)
+        if not row_timestamp:
+
+            print(
+                "[Background] Main analysis failed. "
+                "CSV update skipped."
+            )
+
+            return
+
+        update_moondream_log(
+            row_timestamp,
+            moondream_info
+        )
+
+        print("\nBackground Moondream Result")
+        print("-----------------------")
+        print("Status:", moondream_info["status"])
+        print("Description:", moondream_info["description"])
+        print("Latency:", moondream_info["latency"], "s")
 
     except Exception as error:
 
         print(
-            "\n[Background] Moondream failed:",
+            "[Background] Moondream worker error:",
             error
         )
 
-        moondream_info = {
-            "status": "failed",
-            "description": "",
-            "possible_hazards": [],
-            "uncertainties": [],
-            "latency": 0.0
-        }
-
     finally:
 
-        row_saved_event.wait()
-
-    update_moondream_log(
-        timestamp_holder["timestamp"],
-        moondream_info
-    )
-
-    print("\nBackground Moondream Result")
-    print("-----------------------")
-    print("Status:", moondream_info["status"])
-    print("Description:", moondream_info["description"])
-    print("Latency:", moondream_info["latency"], "s")
-    print("Evaluation CSV updated.")
-
-    try:
-        if os.path.exists(image_path):
-            os.remove(image_path)
-    except OSError:
-        pass
+        cleanup_capture(image_path)
+        moondream_slot.release()
 
 
 # =====================================================
@@ -343,314 +392,360 @@ def run_moondream_background(
 
 def analyze_frame(image_path, alert_manager=None):
 
-    total_start = time.perf_counter()
+    try:
 
-    # -------------------------------------------------
-    # YOLO OBJECT DETECTION
-    # -------------------------------------------------
+        total_start = time.perf_counter()
 
-    print("\nYOLO Object Detection")
-    print("-----------------------")
+        # -------------------------------------------------
+        # YOLO OBJECT DETECTION
+        # -------------------------------------------------
 
-    start = time.perf_counter()
+        print("\nYOLO Object Detection")
+        print("-----------------------")
 
-    detections = detect_objects(image_path)
+        start = time.perf_counter()
 
-    yolo_time = time.perf_counter() - start
+        detections = detect_objects(image_path)
 
-    # -------------------------------------------------
-    # MIDAS DEPTH ESTIMATION
-    # -------------------------------------------------
+        yolo_time = time.perf_counter() - start
 
-    print("\nMiDaS Depth Estimation")
-    print("-----------------------")
+        # -------------------------------------------------
+        # MIDAS DEPTH ESTIMATION
+        # -------------------------------------------------
 
-    start = time.perf_counter()
+        print("\nMiDaS Depth Estimation")
+        print("-----------------------")
 
-    depth_map = estimate_depth(image_path)
+        start = time.perf_counter()
 
-    midas_time = time.perf_counter() - start
+        depth_map = estimate_depth(image_path)
 
-    # -------------------------------------------------
-    # SCENE CLASSIFICATION
-    # -------------------------------------------------
+        midas_time = time.perf_counter() - start
 
-    print("\nScene Classification")
-    print("-----------------------")
+        # -------------------------------------------------
+        # SCENE CLASSIFICATION
+        # -------------------------------------------------
 
-    start = time.perf_counter()
+        print("\nScene Classification")
+        print("-----------------------")
 
-    scene_info = classify_scene(
-        depth_map,
-        detections
-    )
+        start = time.perf_counter()
 
-    scene_time = time.perf_counter() - start
+        scene_info = classify_scene(
+            depth_map,
+            detections
+        )
 
-    # -------------------------------------------------
-    # START MOONDREAM IN BACKGROUND
-    # -------------------------------------------------
+        scene_time = time.perf_counter() - start
 
-    print("\nMoondream Scene Analysis")
-    print("-----------------------")
+        # -------------------------------------------------
+        # START MOONDREAM IN BACKGROUND
+        # -------------------------------------------------
 
-    print(
-        "Moondream is running independently in the background."
-    )
+        print("\nMoondream Scene Analysis")
+        print("-----------------------")
 
-    moondream_info = {
-        "status": "pending",
-        "description": "",
-        "possible_hazards": [],
-        "uncertainties": [],
-        "latency": 0.0
-    }
+        print(
+            "Moondream is running independently in the background."
+        )
 
-    row_saved_event = threading.Event()
-    timestamp_holder = {}
+        moondream_info = {
+            "status": "pending",
+            "description": "",
+            "possible_hazards": [],
+            "uncertainties": [],
+            "latency": 0.0
+        }
 
-    moondream_future = moondream_executor.submit(
-        run_moondream_background,
-        image_path,
-        row_saved_event,
-        timestamp_holder
-    )
+        row_saved_event = threading.Event()
+        timestamp_holder = {}
 
-    # -------------------------------------------------
-    # DETERMINISTIC NAVIGATION
-    # -------------------------------------------------
+    except BaseException:
 
-    print("\nDeterministic Navigation")
-    print("-----------------------")
+        cleanup_capture(image_path)
+        raise
 
-    start = time.perf_counter()
+    moondream_submitted = False
 
-    navigation = make_navigation_decision(
-        detections,
-        depth_map
-    )
+    if moondream_slot.acquire(blocking=False):
 
-    navigation_time = time.perf_counter() - start
+        try:
 
-    # -------------------------------------------------
-    # QWEN GENAI RESPONSE GENERATION
-    # -------------------------------------------------
+            moondream_executor.submit(
+                run_moondream_background,
+                image_path,
+                row_saved_event,
+                timestamp_holder
+            )
 
-    print("\nQwen GenAI Response Generation")
-    print("-----------------------")
+            moondream_submitted = True
 
-    start = time.perf_counter()
+        except Exception as error:
 
-    response_metadata = {}
+            moondream_slot.release()
 
-    response = generate_navigation_response(
-        navigation,
-        response_metadata
-    )
-
-    qwen_time = time.perf_counter() - start
-
-    print(
-        "Qwen Status:",
-        response_metadata.get("qwen_status")
-    )
-
-    print(
-        "Fallback Used:",
-        response_metadata.get("fallback_used")
-    )
-
-    # -------------------------------------------------
-    # PRINT NAVIGATION RESULT
-    # -------------------------------------------------
-
-    print("\nNavigation Decision")
-    print("-----------------------")
-
-    print(
-        "Direction:",
-        navigation["direction"]
-    )
-
-    print(
-        "Urgency:",
-        navigation["urgency"]
-    )
-
-    print(
-        "Reason:",
-        navigation["reason"]
-    )
-
-    # -------------------------------------------------
-    # PRINT SCENE INFORMATION
-    # -------------------------------------------------
-
-    print("\nScene Information")
-    print("-----------------------")
-
-    print(
-        "Scene type:",
-        scene_info["scene_type"]
-    )
-
-    print(
-        "Near-field ratio:",
-        scene_info["near_ratio"]
-    )
-
-    print(
-        "Person count:",
-        scene_info["person_count"]
-    )
-
-    # -------------------------------------------------
-    # PRINT YOLO INFORMATION
-    # -------------------------------------------------
-
-    print("\nVerified YOLO Information")
-    print("-----------------------")
-
-    if detections:
-
-        for detection in detections:
+            moondream_info["status"] = "failed"
 
             print(
-                f'- {detection["object"]} '
-                f'(confidence {detection["confidence"]}, '
-                f'{detection["position"]})'
+                "[Background] Submission failed:",
+                error
             )
 
     else:
 
-        print("- No objects detected")
+        moondream_info["status"] = "skipped_busy"
 
-    # -------------------------------------------------
-    # PRINT GENAI RESPONSE
-    # -------------------------------------------------
+        print(
+            "[Background] Moondream busy. "
+            "Additional request skipped."
+        )
 
-    print("\nGenAI Response")
-    print("-----------------------")
+    try:
 
-    print(response)
+        # -------------------------------------------------
+        # DETERMINISTIC NAVIGATION
+        # -------------------------------------------------
 
-    # -------------------------------------------------
-    # TEXT TO SPEECH
-    # -------------------------------------------------
-
-    print("\nText-to-Speech")
-    print("-----------------------")
-
-    if (
-        alert_manager is None
-        or alert_manager.should_alert(navigation)
-    ):
+        print("\nDeterministic Navigation")
+        print("-----------------------")
 
         start = time.perf_counter()
 
-        speak(response)
-
-        tts_time = time.perf_counter() - start
-
-    else:
-
-        print(
-            "Alert Manager: speech suppressed."
+        navigation = make_navigation_decision(
+            detections,
+            depth_map
         )
 
-        tts_time = 0
+        navigation_time = time.perf_counter() - start
 
-    # -------------------------------------------------
-    # PERFORMANCE CALCULATION
-    # -------------------------------------------------
+        # -------------------------------------------------
+        # QWEN GENAI RESPONSE GENERATION
+        # -------------------------------------------------
 
-    # Moondream is excluded because it runs independently.
-    total_ai_time = (
-        yolo_time
-        + midas_time
-        + scene_time
-        + navigation_time
-        + qwen_time
-    )
+        print("\nQwen GenAI Response Generation")
+        print("-----------------------")
 
-    # Time until navigation speech is completed.
-    total_time = time.perf_counter() - total_start
+        start = time.perf_counter()
 
-    # -------------------------------------------------
-    # SAVE EVALUATION RESULTS
-    # -------------------------------------------------
+        response_metadata = {}
 
-    row_timestamp = log_evaluation(
-        detections,
-        navigation,
-        scene_info,
-        moondream_info,
-        response_metadata,
-        yolo_time,
-        midas_time,
-        scene_time,
-        0.0,  # Moondream is still running.
-        navigation_time,
-        qwen_time,
-        tts_time,
-        total_ai_time,
-        total_time
-    )
-    timestamp_holder["timestamp"] = row_timestamp
-    row_saved_event.set()
+        response = generate_navigation_response(
+            navigation,
+            response_metadata
+        )
 
-    # Allow the background worker to update this CSV row.
-    # The event prevents a race if Moondream finishes early.
-    # The worker needs the actual timestamp, so start a
-    # separate wrapper with the correct timestamp below.
+        qwen_time = time.perf_counter() - start
 
-    # -------------------------------------------------
-    # PERFORMANCE REPORT
-    # -------------------------------------------------
+        print(
+            "Qwen Status:",
+            response_metadata.get("qwen_status")
+        )
 
-    print("\nPerformance / Latency")
-    print("-----------------------")
+        print(
+            "Fallback Used:",
+            response_metadata.get("fallback_used")
+        )
 
-    print(
-        f"YOLO                 : {yolo_time:.3f} s"
-    )
+        # -------------------------------------------------
+        # PRINT NAVIGATION RESULT
+        # -------------------------------------------------
 
-    print(
-        f"MiDaS                : {midas_time:.3f} s"
-    )
+        print("\nNavigation Decision")
+        print("-----------------------")
 
-    print(
-        f"Scene Classification : {scene_time:.3f} s"
-    )
+        print(
+            "Direction:",
+            navigation["direction"]
+        )
 
-    print(
-        "Moondream            : Running in background"
-    )
+        print(
+            "Urgency:",
+            navigation["urgency"]
+        )
 
-    print(
-        f"Navigation           : {navigation_time:.3f} s"
-    )
+        print(
+            "Reason:",
+            navigation["reason"]
+        )
 
-    print(
-        f"Qwen GenAI           : {qwen_time:.3f} s"
-    )
+        # -------------------------------------------------
+        # PRINT SCENE INFORMATION
+        # -------------------------------------------------
 
-    print(
-        f"TTS                  : {tts_time:.3f} s"
-    )
+        print("\nScene Information")
+        print("-----------------------")
 
-    print("-----------------------")
+        print(
+            "Scene type:",
+            scene_info["scene_type"]
+        )
 
-    print(
-        f"AI Processing        : {total_ai_time:.3f} s"
-    )
+        print(
+            "Near-field ratio:",
+            scene_info["near_ratio"]
+        )
 
-    print(
-        f"Total End-to-End     : {total_time:.3f} s"
-    )
+        print(
+            "Person count:",
+            scene_info["person_count"]
+        )
 
-    # Note: The background task continues independently.
-    return row_timestamp
+        # -------------------------------------------------
+        # PRINT YOLO INFORMATION
+        # -------------------------------------------------
+
+        print("\nVerified YOLO Information")
+        print("-----------------------")
+
+        if detections:
+
+            for detection in detections:
+
+                print(
+                    f'- {detection["object"]} '
+                    f'(confidence {detection["confidence"]}, '
+                    f'{detection["position"]})'
+                )
+
+        else:
+
+            print("- No objects detected")
+
+        # -------------------------------------------------
+        # PRINT GENAI RESPONSE
+        # -------------------------------------------------
+
+        print("\nGenAI Response")
+        print("-----------------------")
+
+        print(response)
+
+        # -------------------------------------------------
+        # TEXT TO SPEECH
+        # -------------------------------------------------
+
+        print("\nText-to-Speech")
+        print("-----------------------")
+
+        if (
+            alert_manager is None
+            or alert_manager.should_alert(navigation)
+        ):
+
+            start = time.perf_counter()
+
+            speak(response)
+
+            tts_time = time.perf_counter() - start
+
+        else:
+
+            print(
+                "Alert Manager: speech suppressed."
+            )
+
+            tts_time = 0
+
+        # -------------------------------------------------
+        # PERFORMANCE CALCULATION
+        # -------------------------------------------------
+
+        # Moondream is excluded because it runs independently.
+        total_ai_time = (
+            yolo_time
+            + midas_time
+            + scene_time
+            + navigation_time
+            + qwen_time
+        )
+
+        # Time until navigation speech is completed.
+        total_time = time.perf_counter() - total_start
+
+        # -------------------------------------------------
+        # SAVE EVALUATION RESULTS
+        # -------------------------------------------------
+
+        row_timestamp = log_evaluation(
+            detections,
+            navigation,
+            scene_info,
+            moondream_info,
+            response_metadata,
+            yolo_time,
+            midas_time,
+            scene_time,
+            0.0,  # Moondream is still running.
+            navigation_time,
+            qwen_time,
+            tts_time,
+            total_ai_time,
+            total_time
+        )
+        timestamp_holder["timestamp"] = row_timestamp
+        row_saved_event.set()
+
+        # Allow the background worker to update this CSV row.
+        # The event prevents a race if Moondream finishes early.
+        # The worker needs the actual timestamp, so start a
+        # separate wrapper with the correct timestamp below.
+
+        # -------------------------------------------------
+        # PERFORMANCE REPORT
+        # -------------------------------------------------
+
+        print("\nPerformance / Latency")
+        print("-----------------------")
+
+        print(
+            f"YOLO                 : {yolo_time:.3f} s"
+        )
+
+        print(
+            f"MiDaS                : {midas_time:.3f} s"
+        )
+
+        print(
+            f"Scene Classification : {scene_time:.3f} s"
+        )
+
+        print(
+            "Moondream            :",
+            moondream_info["status"]
+        )
+
+        print(
+            f"Navigation           : {navigation_time:.3f} s"
+        )
+
+        print(
+            f"Qwen GenAI           : {qwen_time:.3f} s"
+        )
+
+        print(
+            f"TTS                  : {tts_time:.3f} s"
+        )
+
+        print("-----------------------")
+
+        print(
+            f"AI Processing        : {total_ai_time:.3f} s"
+        )
+
+        print(
+            f"Total End-to-End     : {total_time:.3f} s"
+        )
+
+        # Note: The background task continues independently.
+        return row_timestamp
+
+    finally:
+
+        row_saved_event.set()
+
+        if not moondream_submitted:
+            cleanup_capture(image_path)
+
 
 
 # =====================================================
@@ -671,6 +766,19 @@ def main():
 
     alert_manager = None
 
+    shadow_worker = GroundHazardShadowWorker(
+        enabled=(
+            os.environ.get(
+                "VISIONASSIST_SHADOW_MODE", "0"
+            ) == "1"
+        )
+    )
+
+    print(
+        "Ground Hazard Shadow Mode:",
+        "ENABLED" if shadow_worker.enabled else "DISABLED"
+    )
+
     print(
         "VisionAssist camera started."
     )
@@ -683,67 +791,92 @@ def main():
         "Press Q to quit."
     )
 
-    while True:
+    try:
 
-        ret, frame = camera.read()
+        while True:
 
-        if not ret:
+            ret, frame = camera.read()
 
-            print(
-                "Could not read camera frame."
-            )
+            if not ret:
 
-            break
+                print(
+                    "Could not read camera frame."
+                )
 
-        frame = cv2.flip(frame, 1)
+                break
 
-        cv2.imshow(
-            "VisionAssist Camera",
-            frame
-        )
+            frame = cv2.flip(frame, 1)
 
-        key = cv2.waitKey(1) & 0xFF
-
-        # SPACE -> CAPTURE
-        if key == 32:
-
-            unique_name = datetime.now().strftime(
-                "camera_frame_%Y%m%d_%H%M%S_%f.jpg"
-            )
-
-            image_path = unique_name
-
-            success = cv2.imwrite(
-                image_path,
+            cv2.imshow(
+                "VisionAssist Camera",
                 frame
             )
 
-            if not success:
+            key = cv2.waitKey(1) & 0xFF
 
-                print("Could not save captured image.")
-                continue
+            # SPACE -> CAPTURE
+            if key == 32:
 
-            print(
-                "\nImage captured."
-            )
+                unique_name = datetime.now().strftime(
+                    "camera_frame_%Y%m%d_%H%M%S_%f.jpg"
+                )
 
-            analyze_frame(
-                image_path,
-                alert_manager
-            )
+                image_path = unique_name
 
-            print(
-                "\nReady for next capture."
-            )
+                success = cv2.imwrite(
+                    image_path,
+                    frame
+                )
 
-        # Q -> QUIT
-        elif key == ord("q"):
+                if not success:
 
-            break
+                    print("Could not save captured image.")
+                    continue
 
-    camera.release()
+                print(
+                    "\nImage captured."
+                )
 
-    cv2.destroyAllWindows()
+                row_timestamp = analyze_frame(
+                    image_path,
+                    alert_manager
+                )
+
+                # Experimental inference is submitted only
+                # after navigation and speech have completed.
+                # The worker owns a separate frame copy.
+
+                shadow_status = shadow_worker.submit(
+                    frame,
+                    row_timestamp
+                )
+
+                if shadow_worker.enabled:
+                    print(
+                        "[Ground Hazard Shadow] Submission:",
+                        shadow_status
+                    )
+
+                print(
+                    "\nReady for next capture."
+                )
+
+            # Q -> QUIT
+            elif key == ord("q"):
+
+                break
+
+    finally:
+
+        shadow_worker.close()
+
+        moondream_executor.shutdown(
+            wait=False,
+            cancel_futures=True
+        )
+
+        camera.release()
+        cv2.destroyAllWindows()
 
 
 # =====================================================

@@ -1,0 +1,17 @@
+image_id,decision,import_eligible,training_eligible,reason
+SL021,conditional,no,no,Stop-line semantics and completeness uncertain
+SL022,conditional,no,no,Complex overlapping road markings
+SL023,conditional,no,no,Mixed text and arrow markings; stop line ambiguous
+BS021,rejected,no,no,Architecture dominates; insufficient ground shadow
+BS022,conditional,no,no,Mixed building and tree shadows
+BS023,conditional,no,no,Ground shadow casting source uncertain
+TS021,conditional,no,no,Diffuse shadow boundaries and mixed obstacles
+TS022,conditional,no,no,Near-duplicate review unresolved
+VS021,conditional,no,no,Apparent vehicle shadow predominantly on wall
+VS024,rejected,no,no,Fallen tree trunks rather than vehicle shadows
+BYS021,conditional,no,no,Bicycle symbol crossed out by yellow markings
+PC021,rejected,no,no,Tram marking rather than pedestrian crossing
+RA021,conditional,no,no,Additional painted lettering requires annotation
+PLS021,conditional,no,no,Predominantly tree shadows; pole shadow unclear
+PLS022,conditional,no,no,Signpost shadow on grass; limited walkway relevance
+PLS023,rejected,no,no,No sufficiently distinct pole shadow visible

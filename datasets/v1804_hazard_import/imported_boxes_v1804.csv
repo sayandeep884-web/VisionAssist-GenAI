@@ -1,0 +1,5 @@
+image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status,image_file,scene_group
+TS027,shadow,tree_shadow,1280,1912,TS027_B01,175,1125,1040,1260,annotation_accepted,datasets\v1804_hazard_import\images\shadow\tree_shadow\TS027.jpg,commons_4bc19e7534b1510d
+TS027,shadow,tree_shadow,1280,1912,TS027_B02,450,1048,790,1085,annotation_accepted,datasets\v1804_hazard_import\images\shadow\tree_shadow\TS027.jpg,commons_4bc19e7534b1510d
+TS027,shadow,tree_shadow,1280,1912,TS027_B03,530,1010,730,1030,annotation_accepted,datasets\v1804_hazard_import\images\shadow\tree_shadow\TS027.jpg,commons_4bc19e7534b1510d
+TS027,shadow,tree_shadow,1280,1912,TS027_B04,565,985,705,1000,annotation_accepted,datasets\v1804_hazard_import\images\shadow\tree_shadow\TS027.jpg,commons_4bc19e7534b1510d

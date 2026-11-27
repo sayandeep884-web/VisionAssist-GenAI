@@ -1,0 +1,6 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status
+PH034,ground_hazard,pothole,1280,960,1,480,340,885,575,provisional
+PH049,ground_hazard,pothole,1280,960,1,80,310,465,510,provisional
+PH049,ground_hazard,pothole,1280,960,2,570,540,905,795,provisional
+PH056,ground_hazard,pothole,1280,889,1,440,480,720,620,provisional
+PH057,ground_hazard,pothole,1280,960,1,400,520,810,740,provisional

@@ -1,0 +1,8 @@
+﻿image_id,decision,import_eligible,training_eligible,reason
+BP028,conditional,no,no,Extensive structural collapse with water and ambiguous pavement hazard boundaries
+BP029,conditional,no,no,Surface cracks; significant displacement unclear
+BP030,conditional,no,no,Visible surface cracks but significant vertical displacement cannot be confirmed
+BP033,conditional,no,no,Continuous fractured pavement with excessive bounding box coverage; retain for possible future segmentation annotation
+BP035,conditional,no,no,Widespread cracks with ambiguous hazard boundaries
+BP037,rejected,no,no,Eroded muddy footpath; not broken pavement
+BP040,conditional,no,no,Coastal path erosion and collapsed fencing

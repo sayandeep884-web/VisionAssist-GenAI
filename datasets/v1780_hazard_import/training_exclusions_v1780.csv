@@ -1,0 +1,2 @@
+﻿image_id,review_decision,import_eligible,training_eligible,reason
+PH055,conditional,no,no,Multiple damaged and repaired regions; annotation completeness uncertain

@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,image_width,image_height,box_id,x1,y1,x2,y2,status,image_file,scene_group
+PH056,ground_hazard,pothole,1280,889,1,440,480,720,620,annotation_accepted,datasets\v1777_hazard_import\images\ground_hazard\pothole\PH056.jpg,commons_a3abadba5be618fd

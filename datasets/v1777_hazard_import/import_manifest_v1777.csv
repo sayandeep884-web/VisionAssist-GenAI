@@ -1,0 +1,2 @@
+﻿image_id,category,subtype,filename,image_file,source_page_url,photographer,license,license_url,scene_group,sha256,width,height,box_count,status,training_eligible
+PH056,ground_hazard,pothole,PH056.jpg,datasets\v1777_hazard_import\images\ground_hazard\pothole\PH056.jpg,"https://commons.wikimedia.org/wiki/File:Pothole,_Barton_Road,_Torquay_-_geograph.org.uk_-_4901743.jpg",Derek Harper,CC BY-SA 2.0,https://creativecommons.org/licenses/by-sa/2.0,commons_a3abadba5be618fd,ab09786c206d374ab678a1e0821598942dc9df32bb65514826da4e8e69c482c4,1280,889,1,imported_annotation_accepted,no
