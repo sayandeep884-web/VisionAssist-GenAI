@@ -20,7 +20,7 @@ from computer_vision.ground_hazard_shadow_worker import (
 
 from genai.response_generator import generate_navigation_response
 from genai.moondream_analyzer import analyze_scene
-from genai.tts import speak
+from genai.tts import speak, TTSError
 
 
 # =====================================================
@@ -390,6 +390,42 @@ def run_moondream_background(
 # ANALYZE CAPTURED FRAME
 # =====================================================
 
+
+def select_warning_response(navigation, metadata):
+
+    # This restricted prototype has no verified
+    # movement authorization.
+
+    if not isinstance(navigation, dict):
+        navigation = {}
+
+    closest = navigation.get("closest_detection")
+
+    if (
+        navigation.get("direction") == "stop"
+        and navigation.get("urgency") == "high"
+        and isinstance(closest, dict)
+        and closest.get("position") == "center"
+        and "path not verified" not in str(
+            navigation.get("reason", "")
+        ).lower()
+    ):
+
+        response = "Stop. Obstacle ahead."
+
+    else:
+
+        response = "Stop. Path not verified."
+
+    metadata.update({
+        "qwen_status": "skipped",
+        "fallback_used": True,
+        "warning_source": "deterministic_priority"
+    })
+
+    return response
+
+
 def analyze_frame(image_path, alert_manager=None):
 
     try:
@@ -522,16 +558,24 @@ def analyze_frame(image_path, alert_manager=None):
         # QWEN GENAI RESPONSE GENERATION
         # -------------------------------------------------
 
-        print("\nQwen GenAI Response Generation")
+        print("\nPriority Safety Warning Generation")
         print("-----------------------")
 
         start = time.perf_counter()
 
         response_metadata = {}
 
-        response = generate_navigation_response(
+        response = select_warning_response(
             navigation,
             response_metadata
+        )
+
+        print(
+            "Deterministic warning priority: ACTIVE"
+        )
+
+        print(
+            "Qwen bypassed for immediate warning."
         )
 
         qwen_time = time.perf_counter() - start
@@ -615,7 +659,7 @@ def analyze_frame(image_path, alert_manager=None):
         # PRINT GENAI RESPONSE
         # -------------------------------------------------
 
-        print("\nGenAI Response")
+        print("\nSafety Voice Response")
         print("-----------------------")
 
         print(response)
@@ -627,24 +671,44 @@ def analyze_frame(image_path, alert_manager=None):
         print("\nText-to-Speech")
         print("-----------------------")
 
-        if (
-            alert_manager is None
-            or alert_manager.should_alert(navigation)
-        ):
+        tts_error = None
 
-            start = time.perf_counter()
+        # All warnings in this restricted prototype
+        # are deterministic STOP instructions.
+        # Do not suppress these warnings.
+
+        start = time.perf_counter()
+
+        try:
 
             speak(response)
 
-            tts_time = time.perf_counter() - start
+            response_metadata["tts_status"] = "completed"
 
-        else:
+        except TTSError as error:
+
+            tts_error = error
+
+            response_metadata["tts_status"] = "failed"
 
             print(
-                "Alert Manager: speech suppressed."
+                "[CRITICAL] Audio warning delivery failed."
             )
 
-            tts_time = 0
+            print(
+                "[CRITICAL] Do not rely on this system."
+            )
+
+            navigation = dict(navigation)
+
+            navigation["reason"] = (
+                str(navigation.get("reason", ""))
+                + " | TTS_FAILED"
+            )
+
+        finally:
+
+            tts_time = time.perf_counter() - start
 
         # -------------------------------------------------
         # PERFORMANCE CALCULATION
@@ -737,6 +801,17 @@ def analyze_frame(image_path, alert_manager=None):
         )
 
         # Note: The background task continues independently.
+        print(
+            "TTS Status:",
+            response_metadata.get("tts_status")
+        )
+
+        if tts_error is not None:
+
+            raise TTSError(
+                "Audio warning failed; session halted."
+            ) from tts_error
+
         return row_timestamp
 
     finally:
@@ -837,10 +912,18 @@ def main():
                     "\nImage captured."
                 )
 
-                row_timestamp = analyze_frame(
-                    image_path,
-                    alert_manager
-                )
+                try:
+                    row_timestamp = analyze_frame(
+                        image_path,
+                        alert_manager
+                    )
+
+                except TTSError as error:
+                    print(
+                        "[CRITICAL] Camera session stopped:",
+                        error
+                    )
+                    break
 
                 # Experimental inference is submitted only
                 # after navigation and speech have completed.
@@ -872,7 +955,7 @@ def main():
 
         moondream_executor.shutdown(
             wait=False,
-            cancel_futures=True
+            cancel_futures=False
         )
 
         camera.release()

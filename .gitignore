@@ -53,3 +53,8 @@ runs/**/*.webp
 
 # Large experiment archives
 *.zip
+# Temporary live camera captures
+camera_frame_*.jpg
+
+# Private raw evaluation logs
+/docs/evaluation_results_v2.csv
