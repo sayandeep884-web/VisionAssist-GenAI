@@ -401,6 +401,29 @@ def select_warning_response(navigation, metadata):
 
     closest = navigation.get("closest_detection")
 
+    import os
+    if (
+        os.getenv("VISIONASSIST_EXPERIMENTAL_NAV") == "1"
+        and navigation.get("mode") == "experimental_directional"
+    ):
+        direction = navigation.get("direction", "stop")
+        reason = navigation.get("reason", "")
+        if direction == "forward":
+            response = "Experimental: move forward."
+        elif direction == "left":
+            response = "Experimental: move left."
+        elif direction == "right":
+            response = "Experimental: move right."
+        else:
+            response = "Experimental: stop. All zones blocked."
+        metadata.update({
+            "qwen_status": "skipped",
+            "fallback_used": True,
+            "warning_source": "experimental_directional",
+            "experimental_reason": reason,
+        })
+        return response
+
     if (
         navigation.get("direction") == "stop"
         and navigation.get("urgency") == "high"
@@ -547,10 +570,20 @@ def analyze_frame(image_path, alert_manager=None):
 
         start = time.perf_counter()
 
-        navigation = make_navigation_decision(
-            detections,
-            depth_map
-        )
+        import os
+        if os.getenv("VISIONASSIST_EXPERIMENTAL_NAV") == "1":
+            from computer_vision.navigation_experimental import (
+                make_experimental_navigation_decision,
+            )
+            navigation = make_experimental_navigation_decision(
+                detections,
+                depth_map
+            )
+        else:
+            navigation = make_navigation_decision(
+                detections,
+                depth_map
+            )
 
         navigation_time = time.perf_counter() - start
 
