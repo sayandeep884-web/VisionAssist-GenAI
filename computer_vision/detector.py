@@ -19,19 +19,19 @@ MODEL_SHA256 = (
 
 IMAGE_SIZE = 640
 DEFAULT_CONFIDENCE = 0.50
-INFERENCE_CONFIDENCE = 0.10
+INFERENCE_CONFIDENCE = 0.35
 NMS_IOU = 0.70
 MAX_DETECTIONS = 300
 DEVICE = "cpu"
 CPU_THREADS = 4
 
 CLASS_CONFIDENCE_OVERRIDES = {
-    0: 0.15,   # person
-    2: 0.25,   # car
-    24: 0.10,  # backpack
-    28: 0.10,  # suitcase
-    39: 0.15,  # bottle
-    56: 0.10   # chair
+    0: 0.35,   # person
+    2: 0.35,   # car
+    24: 0.35,  # backpack
+    28: 0.35,  # suitcase
+    39: 0.35,  # bottle
+    56: 0.35   # chair
 }
 
 EXPECTED_CLASS_NAMES = {
