@@ -21,7 +21,9 @@ from computer_vision.ground_hazard_shadow_worker import (
 from genai.response_generator import generate_navigation_response
 from genai.moondream_analyzer import analyze_scene
 from genai.tts import speak, TTSError
-
+from hazard_detector import detect_road_hazards
+HAZARD_COOLDOWN_SEC = float(os.getenv("VISIONASSIST_HAZARD_COOLDOWN", "5.0"))
+_last_hazard_alert_time = 0.0
 
 # =====================================================
 # BACKGROUND MOONDREAM EXECUTOR
@@ -586,6 +588,31 @@ def analyze_frame(image_path, alert_manager=None):
             )
 
         navigation_time = time.perf_counter() - start
+        global _last_hazard_alert_time
+        hazards_frame = cv2.imread("camera_frame.jpg")
+        if hazards_frame is not None:
+            hazards = detect_road_hazards(hazards_frame)
+            if hazards:
+                top = max(hazards, key=lambda h: h["conf"])
+                x1, y1, x2, y2 = top["box"]
+                frame_w = hazards_frame.shape[1]
+                center_x = (x1 + x2) / 2.0
+                if center_x < frame_w / 3.0:
+                    zone = "on the left"
+                elif center_x > (2.0 * frame_w) / 3.0:
+                    zone = "on the right"
+                else:
+                    zone = "ahead"
+                hazard_msg = f"Caution, {top['label'].replace('_', ' ')} {zone}."
+                print(f"[HazardLayer] {hazard_msg} (conf={top['conf']})")
+                now = time.perf_counter()
+                if now - _last_hazard_alert_time >= HAZARD_COOLDOWN_SEC:
+                    _last_hazard_alert_time = now
+                    try:
+                        speak(hazard_msg)
+                    except TTSError as tts_err:
+                        print(f"[HazardLayer] TTS skipped: {tts_err}")
+        
 
         # -------------------------------------------------
         # QWEN GENAI RESPONSE GENERATION
