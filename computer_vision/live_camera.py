@@ -417,7 +417,13 @@ def select_warning_response(navigation, metadata):
         elif direction == "right":
             response = "Experimental: move right."
         else:
-            response = "Experimental: stop. All zones blocked."
+            reason_l = str(reason).lower()
+            if "near-field" in reason_l:
+                response = "Experimental: stop. Path may be blocked."
+            elif "verify manually" in reason_l:
+                response = "Experimental: stop. Obstacle ahead, verify sides."
+            else:
+                response = "Experimental: stop. All zones blocked."
         metadata.update({
             "qwen_status": "skipped",
             "fallback_used": True,

@@ -2,11 +2,37 @@
 from computer_vision.navigation import validate_detection, find_closest_object
 
 
-def make_experimental_navigation_decision(detections, depth_map):
+def _box_occupied_zones(box, width):
+    """Return every horizontal third (left/center/right) overlapped by the box."""
+    x1, _, x2, _ = box
+    t1 = width / 3.0
+    t2 = 2.0 * width / 3.0
+    zones = set()
+    if x1 < t1:
+        zones.add("left")
+    if x1 < t2 and x2 > t1:
+        zones.add("center")
+    if x2 > t2:
+        zones.add("right")
+    return zones
+
+
+def _near_field_ratio(depth_map, threshold=700.0):
+    """Fraction of pixels in the depth map above the near-field threshold."""
+    arr = np.asarray(depth_map, dtype=float)
+    if arr.size == 0:
+        return 0.0
+    return float(np.mean(arr > threshold))
+
+
+def make_experimental_navigation_decision(
+    detections, depth_map, near_field_stop_threshold=0.30
+):
     """
-    Experimental directional navigation based on horizontal zone clearance
-    (left / center / right thirds). Does NOT replace the default fail-safe
-    stop-only mode in navigation.py.
+    Experimental directional navigation using full bounding-box overlap across
+    left / center / right thirds plus a near-field depth sanity check when YOLO
+    returns no detections. Leaves navigation.py untouched as the default
+    fail-safe stop-only baseline.
     """
     if not isinstance(detections, (list, tuple)):
         return {
@@ -24,6 +50,24 @@ def make_experimental_navigation_decision(detections, depth_map):
         }
 
     if not detections:
+        nfr = _near_field_ratio(depth_map)
+        if nfr >= near_field_stop_threshold:
+            return {
+                "direction": "stop",
+                "urgency": "high",
+                "reason": (
+                    f"experimental: no YOLO detections, but high near-field "
+                    f"depth ratio ({nfr:.2f}); path not clear"
+                ),
+                "closest_object": None,
+                "closest_detection": None,
+                "depth": None,
+                "suggested_direction": "stop",
+                "occupied_zones": [],
+                "path_verified": False,
+                "movement_authorized": False,
+                "mode": "experimental_directional",
+            }
         return {
             "direction": "forward",
             "urgency": "low",
@@ -59,11 +103,17 @@ def make_experimental_navigation_decision(detections, depth_map):
             "mode": "experimental_directional",
         }
 
+    width = np.asarray(depth_map).shape[1]
     closest = find_closest_object(validated, depth_map)
-    zones = sorted({item["position"] for item in validated})
-    left_blocked = "left" in zones
-    center_blocked = "center" in zones
-    right_blocked = "right" in zones
+
+    occupied = set()
+    for item in validated:
+        occupied.update(_box_occupied_zones(item["box"], width))
+    zones = sorted(occupied)
+
+    left_blocked = "left" in occupied
+    center_blocked = "center" in occupied
+    right_blocked = "right" in occupied
 
     if not center_blocked:
         if left_blocked and right_blocked:
@@ -82,15 +132,15 @@ def make_experimental_navigation_decision(detections, depth_map):
         if not left_blocked and right_blocked:
             direction = "left"
             urgency = "medium"
-            reason = f"experimental: {closest['object']} ahead, left zone clear"
+            reason = f"experimental: {closest['object']} blocking center/right, left clear"
         elif left_blocked and not right_blocked:
             direction = "right"
             urgency = "medium"
-            reason = f"experimental: {closest['object']} ahead, right zone clear"
+            reason = f"experimental: {closest['object']} blocking center/left, right clear"
         elif not left_blocked and not right_blocked:
-            direction = "right"
-            urgency = "medium"
-            reason = f"experimental: {closest['object']} ahead, side zones clear (defaulting right)"
+            direction = "stop"
+            urgency = "high"
+            reason = f"experimental: {closest['object']} ahead (both sides appear clear; verify manually)"
         else:
             direction = "stop"
             urgency = "high"
